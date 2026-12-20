@@ -14,9 +14,18 @@ It's free, has no ads and needs no account. Your searches are not stored.
 | Europcar | Working | "Open at the firm" takes you straight to the same search. |
 | Enterprise | Working | "Open at the firm" takes you straight to the same search. |
 | Hertz | Partly | Its site lists only a few offices: Istanbul, Istanbul Airport, Izmir, Çorlu, Tekirdağ. |
+| Ziraat Filo | Working | 31 branches. "Open the firm's site" opens the home page. |
+| WindyCar | Working | 26 branches. "Open at the firm" takes you straight to the same search. |
+| Praticar | Working | 27 branches. "Open at the firm" takes you straight to the same search. |
+| Green Motion | Working | 30 branches. "Open the firm's site" opens the home page. |
+| Auto Home | Working | 7 branches. Shows the campaign price the site offers every visitor with one click. |
+| Zenta Mobility | Working | 2 branches in Ankara. "Open at the firm" takes you straight to the same search. |
+| Pandora | Working | 28 airports. The site prices only in euros; the price is converted to lira at that day's Central Bank selling rate, and the euro price is shown on the card. |
 | Garenta | Link | Its prices can't be read (its API blocks automated requests), but **Open this search at Garenta** opens Garenta's results for the same place and dates. |
 | Avis | Not working | Its site blocks automated requests with a verification page; a link to its site is shown. |
 | Budget | Not working | Same reason. |
+| Rentgo | Not working | Same reason. |
+| Everyday | Missing | No official website could be found. |
 
 "Working" means it was tested with a real search on 20 Dec 2026. Companies change their sites, so a source can break. When that happens only that company shows "Not available right now"; the rest keep working.
 
@@ -38,7 +47,7 @@ It's free, has no ads and needs no account. Your searches are not stored.
 2. Pick the pick-up and return date and time. If you like, add the **Driver's age** and how long the licence has been held; cars you can't rent are hidden.
 3. Press **Get prices**. Each branch's cars are added as soon as they arrive.
 4. Narrow the list under **Filter and sort** by gear, highest total price, highest deposit, daily mileage, car class, fuel, company and branch. A car whose company doesn't state a value isn't hidden by that filter; its card says "Not shown by the firm".
-5. Press **Open at the firm** on the car you like. For Sixt and Hertz the button reads **Open the firm's site** and opens the company's home page, where you'll need to search once more.
+5. Press **Open at the firm** on the car you like. For Sixt, Hertz, Ziraat Filo, Green Motion, Auto Home and Pandora the button reads **Open the firm's site** and opens the company's home page, where you'll need to search once more.
 
 Change the language and theme at the top right. Your choice is saved only in your browser.
 
@@ -46,8 +55,8 @@ Change the language and theme at the top right. Your choice is saved only in you
 
 - No cookies, analytics or tracking. Your language and theme choice is kept in your browser's local storage.
 - When you search, your browser sends only the place and dates to the price server (Cloudflare Workers). The server doesn't store them anywhere.
-- The price server contacts `www.sixt.com.tr`, `www.europcar.com.tr`, `www.enterprise.com.tr` and `www.hertz.com.tr`. The companies see a search coming from a Cloudflare server, not your IP address or browser details.
-- Car photos load straight from the companies' servers: `www.sixt.com.tr`, `rentocloud.ams3.digitaloceanspaces.com` (Europcar), `website-car-images.enterprise.com.tr` and `static.hertz.com.tr`. Those servers see your IP address; this site's address isn't sent.
+- The price server contacts `www.sixt.com.tr`, `www.europcar.com.tr`, `www.enterprise.com.tr`, `www.hertz.com.tr`, `api.ziraatfilo.com.tr`, `www.windycar.com.tr`, `apigw.praticar.com`, `greenmotion.com.tr`, `booking.greenmotion.com.tr`, `www.autohome.com.tr`, `www.zentamobility.com` and `www.pandorarentacar.com`, plus `www.tcmb.gov.tr` for the euro rate used for Pandora. The companies see a search coming from a Cloudflare server, not your IP address or browser details.
+- Car photos load straight from the companies' servers: `www.sixt.com.tr`, `rentocloud.ams3.digitaloceanspaces.com` (Europcar), `website-car-images.enterprise.com.tr` `static.hertz.com.tr`, `cdn.ziraatfilo.com.tr`, `www.windycar.com.tr`, `s3.garenta.com.tr` (Praticar), `gmvrl.fusemetrix.com` (Green Motion), `cdn.garajlar.com` (Auto Home), `www.zentamobility.com` and `www.pandorarentacar.com`. Those servers see your IP address; this site's address isn't sent.
 - **Open at the firm** takes you to the company's own site; from there its privacy terms apply.
 - The server only answers requests from this site's address. That doesn't fully stop non-browser tools from calling it; it keeps other websites from using it.
 

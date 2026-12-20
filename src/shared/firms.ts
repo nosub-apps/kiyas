@@ -25,6 +25,7 @@ export const FIRMS: FirmInfo[] = [
 export const UNSUPPORTED_FIRMS = [
   { name: 'Avis', website: 'https://www.avis.com.tr/' },
   { name: 'Budget', website: 'https://www.budget.com.tr/' },
+  { name: 'Rentgo', website: 'https://www.rentgo.com/' },
 ];
 
 export function firmName(id: FirmId): string {

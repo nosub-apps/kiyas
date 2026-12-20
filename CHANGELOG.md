@@ -4,13 +4,13 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/), sürüm numa
 
 ## [Yayımlanmadı]
 
+### Eklenenler
+
+- Yeni firmalar: Ziraat Filo (31 şube), WindyCar (26), Praticar (27), Green Motion (30), Auto Home (7), Zenta Mobility (2), Pandora (28 havalimanı; avro fiyat TCMB kuruyla TL'ye çevrilir). Toplam 513 şube.
+- Rentgo satırında firmanın sitesine bağlantı (site otomatik istekleri doğrulama sayfasıyla engelliyor).
 - Vites seçimi arama formunda; sonuçlar baştan seçilen vitese göre listelenir.
 - Filtre paneli geniş ekranda kendi içinde kayar, sayfa yerinde kalır.
 - Tarih alanı ve takvim sitenin diline uyar: Türkçede 27.12.2026 ve Pazartesi'yle başlayan hafta, İngilizcede Dec 27, 2026.
-- Ziraat Filo fiyatları (31 şube).
-
-### Eklenenler
-
 - Şube seçimi: şehir, havalimanı ya da şube adı yazılarak aranır; bir şehrin tamamı, bir havalimanı, şehirdeki bütün şubeler ya da tek tek şubeler birlikte seçilebilir. Tüm firmaların tüm şubeleri listede (362 şube).
 - Araç fotoğrafı, aşan km ücreti (Sixt, Enterprise), günlük fiyat ve ehliyet süresi kartta.
 - Sürücü yaşı ve ehliyet süresi arama formunda; uymayan araçlar gizlenir.

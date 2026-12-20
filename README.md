@@ -14,9 +14,18 @@ Kurumsal araç kiralama firmalarının fiyatlarını tek sayfada karşılaştır
 | Europcar | Çalışıyor | "Firmada aç" doğrudan aynı arama sonucunu açar. |
 | Enterprise | Çalışıyor | "Firmada aç" doğrudan aynı arama sonucunu açar. |
 | Hertz | Kısmen | Sitede yalnızca birkaç ofis var: İstanbul, İstanbul Havalimanı, İzmir, Çorlu, Tekirdağ. |
+| Ziraat Filo | Çalışıyor | 31 şube. "Firmanın sitesini aç" ana sayfayı açar. |
+| WindyCar | Çalışıyor | 26 şube. "Firmada aç" doğrudan aynı arama sonucunu açar. |
+| Praticar | Çalışıyor | 27 şube. "Firmada aç" doğrudan aynı arama sonucunu açar. |
+| Green Motion | Çalışıyor | 30 şube. "Firmanın sitesini aç" ana sayfayı açar. |
+| Auto Home | Çalışıyor | 7 şube. Sitenin herkese tek tıkla sunduğu kampanya fiyatı gösterilir. |
+| Zenta Mobility | Çalışıyor | Ankara'da 2 şube. "Firmada aç" doğrudan aynı arama sonucunu açar. |
+| Pandora | Çalışıyor | 28 havalimanı. Site yalnızca avro fiyat verir; fiyat o günün TCMB döviz satış kuruyla TL'ye çevrilir, avro fiyatı kartta yazar. |
 | Garenta | Bağlantı | Fiyatı okunamıyor (API'si otomatik istekleri engelliyor), ama **Bu aramayı Garenta'da aç** düğmesi aynı yer ve tarihle Garenta'nın sonuç sayfasını açar. |
 | Avis | Çalışmıyor | Site otomatik istekleri bir doğrulama sayfasıyla engelliyor; sitesine bağlantı verilir. |
 | Budget | Çalışmıyor | Aynı nedenle. |
+| Rentgo | Çalışmıyor | Aynı nedenle. |
+| Everyday | Yok | Resmî bir site bulunamadı. |
 
 "Çalışıyor", 2026-12-20'de gerçek aramayla denendi demektir. Firmalar sitelerini değiştirdikçe bir kaynak bozulabilir; o zaman yalnızca o firma "Şu an alınamadı" diye görünür, diğerleri çalışmaya devam eder.
 
@@ -38,7 +47,7 @@ Kurumsal araç kiralama firmalarının fiyatlarını tek sayfada karşılaştır
 2. Alış ve iade tarihini ve saatini seçin. İsterseniz **Sürücü yaşı** ve **Ehliyet süresi**ni de girin; size uymayan araçlar gizlenir.
 3. **Fiyatları getir**'e basın. Her şubenin sonucu geldikçe listeye eklenir.
 4. **Filtrele ve sırala** bölümünden vites, en yüksek toplam fiyat, en yüksek depozito, günlük kilometre, araç sınıfı, yakıt, firma ve şube seçin. Bir bilgiyi vermeyen firmanın aracı o filtreyle gizlenmez; kartında "Firma göstermiyor" yazar.
-5. Beğendiğiniz aracın **Firmada aç** düğmesine basın. Sixt ve Hertz'de düğme **Firmanın sitesini aç** olur ve ana sayfayı açar; aramayı orada bir kez daha yapmanız gerekir.
+5. Beğendiğiniz aracın **Firmada aç** düğmesine basın. Sixt, Hertz, Ziraat Filo, Green Motion, Auto Home ve Pandora'da düğme **Firmanın sitesini aç** olur ve ana sayfayı açar; aramayı orada bir kez daha yapmanız gerekir.
 
 Dil ve tema sağ üstten değiştirilir. Seçiminiz yalnızca tarayıcınızda saklanır.
 
@@ -46,8 +55,8 @@ Dil ve tema sağ üstten değiştirilir. Seçiminiz yalnızca tarayıcınızda s
 
 - Çerez, analitik ve izleme kodu yok. Dil ve tema seçimi tarayıcınızın yerel depolamasında durur.
 - Arama yaptığınızda tarayıcınız yalnızca fiyat sunucusuna (Cloudflare Workers) seçtiğiniz konumu ve tarihleri gönderir. Sunucu bunları hiçbir yere kaydetmez.
-- Fiyat sunucusu şu adreslere istek atar: `www.sixt.com.tr`, `www.europcar.com.tr`, `www.enterprise.com.tr`, `www.hertz.com.tr`. Firmalar bir Cloudflare sunucusundan gelen arama görür; sizin IP adresinizi ve tarayıcı bilgilerinizi görmez.
-- Araç fotoğrafları doğrudan firmaların sunucularından yüklenir: `www.sixt.com.tr`, `rentocloud.ams3.digitaloceanspaces.com` (Europcar), `website-car-images.enterprise.com.tr`, `static.hertz.com.tr`. Bu sunucular IP adresinizi görür; sitemizin adresi gönderilmez.
+- Fiyat sunucusu şu adreslere istek atar: `www.sixt.com.tr`, `www.europcar.com.tr`, `www.enterprise.com.tr`, `www.hertz.com.tr`, `api.ziraatfilo.com.tr`, `www.windycar.com.tr`, `apigw.praticar.com`, `greenmotion.com.tr`, `booking.greenmotion.com.tr`, `www.autohome.com.tr`, `www.zentamobility.com`, `www.pandorarentacar.com`; Pandora'nın avro fiyatı için `www.tcmb.gov.tr` (döviz kuru). Firmalar bir Cloudflare sunucusundan gelen arama görür; sizin IP adresinizi ve tarayıcı bilgilerinizi görmez.
+- Araç fotoğrafları doğrudan firmaların sunucularından yüklenir: `www.sixt.com.tr`, `rentocloud.ams3.digitaloceanspaces.com` (Europcar), `website-car-images.enterprise.com.tr`, `static.hertz.com.tr`, `cdn.ziraatfilo.com.tr`, `www.windycar.com.tr`, `s3.garenta.com.tr` (Praticar), `gmvrl.fusemetrix.com` (Green Motion), `cdn.garajlar.com` (Auto Home), `www.zentamobility.com`, `www.pandorarentacar.com`. Bu sunucular IP adresinizi görür; sitemizin adresi gönderilmez.
 - **Firmada aç**'a bastığınızda doğrudan firmanın sitesine gidersiniz; oradan sonrası firmanın gizlilik koşullarına tabidir.
 - Sunucu yalnızca bu sitenin adresinden gelen istekleri kabul eder. Bu, tarayıcı dışı araçların sunucuyu kullanmasını tamamen engellemez; amaç sunucunun başka sitelerce kullanılmasını önlemektir.
 
