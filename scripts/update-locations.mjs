@@ -82,6 +82,19 @@ async function windycar() {
     });
 }
 
+// Praticar runs on the same booking platform as Garenta, but its API answers plain requests.
+// Its search reads the branch's referenceId as branchId and its id as locationId.
+async function praticar() {
+  const { data } = await getJson('https://apigw.praticar.com/GetBranchesData');
+  return data
+    .filter((b) => b.countryISOCode === 'TR')
+    .map((b) => {
+      const name = b.name.replace(/\s+/g, ' ').trim();
+      return branch('praticar', { branchId: b.referenceId, locationId: b.id, name }, name,
+        provinceOf(b.parentGroupName, name), Boolean(b.iataCode), b.location?.lat, b.location?.lon);
+    });
+}
+
 // Garenta's API rejects scripted requests, so its list comes from a snapshot taken in a browser.
 // Garenta is only linked to, never queried; it never creates a location on its own.
 function garenta() {
@@ -94,7 +107,7 @@ function garenta() {
 
 /** Stable id of one branch; the site and the Worker both address branches by it. */
 function keyOf(firm, ref) {
-  const id = firm === 'enterprise' ? ref.slug : firm === 'garenta' ? ref.locationId : ref.id;
+  const id = firm === 'enterprise' ? ref.slug : firm === 'garenta' || firm === 'praticar' ? ref.locationId : ref.id;
   return `${firm}:${id}`;
 }
 
@@ -111,7 +124,7 @@ function slug(text) {
 }
 
 async function main() {
-  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo, windycar };
+  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo, windycar, praticar };
   const all = [];
   for (const [firm, load] of Object.entries(loaders)) {
     const list = await load();

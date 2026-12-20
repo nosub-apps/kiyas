@@ -14,6 +14,7 @@ export const FIRMS: FirmInfo[] = [
   { id: 'hertz', name: 'Hertz', website: 'https://www.hertz.com.tr/' },
   { id: 'ziraatfilo', name: 'Ziraat Filo', website: 'https://www.ziraatfilo.com.tr/' },
   { id: 'windycar', name: 'WindyCar', website: 'https://www.windycar.com.tr/' },
+  { id: 'praticar', name: 'Praticar', website: 'https://www.praticar.com/' },
 ];
 
 /** Firms whose prices can't be read because their sites block automated requests. */

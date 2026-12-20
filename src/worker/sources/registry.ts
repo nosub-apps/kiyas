@@ -3,6 +3,7 @@ import { enterpriseSource } from './enterprise';
 import { europcarSource } from './europcar';
 import { hertzSource } from './hertz';
 import type { Source } from './source';
+import { praticarSource } from './praticar';
 import { sixtSource } from './sixt';
 import { windycarSource } from './windycar';
 import { ziraatfiloSource } from './ziraatfilo';
@@ -14,4 +15,5 @@ export const SOURCES: Record<FirmId, Source> = {
   hertz: hertzSource,
   ziraatfilo: ziraatfiloSource,
   windycar: windycarSource,
+  praticar: praticarSource,
 };

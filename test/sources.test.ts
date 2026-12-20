@@ -7,6 +7,7 @@ import { enterpriseSearchUrl, parseEnterpriseOffers } from '../src/worker/source
 import { parseHertzOffers } from '../src/worker/sources/hertz';
 import { parseZiraatVehicles, ziraatDate } from '../src/worker/sources/ziraatfilo';
 import { parseWindycarOffers, windycarSearchUrl } from '../src/worker/sources/windycar';
+import { parsePraticarVehicles, praticarDate, praticarSearchUrl } from '../src/worker/sources/praticar';
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 
@@ -227,5 +228,47 @@ describe('windycar', () => {
 
   it('returns nothing for a page without cars', () => {
     expect(parseWindycarOffers('<html>Belirttiğiniz kriterlere göre maalesef hiçbir araç bulunamadı.</html>', url)).toEqual([]);
+  });
+});
+
+describe('praticar', () => {
+  const branch = { branchId: 'eef52d6d-ed3c-430c-a097-662e5a4c628f', locationId: 'bd1ba3d6-9c38-4c43-cd5f-08de6e1539bb', name: 'Ankara YHT Gar' };
+  const url = praticarSearchUrl(branch, { pickup: '2026-12-27T12:00', dropoff: '2026-12-30T12:00' });
+  const offers = parsePraticarVehicles(JSON.parse(fixture('praticar-search.json')), url);
+
+  it('sends the clock time the way the site does', () => {
+    expect(praticarDate('2026-12-27T09:30')).toBe('27.12.2026 09:30');
+  });
+
+  it('links to the same search on the site', () => {
+    expect(url).toBe(
+      'https://www.praticar.com/ara?branchId=eef52d6d-ed3c-430c-a097-662e5a4c628f&locationId=bd1ba3d6-9c38-4c43-cd5f-08de6e1539bb&startTime=1798362000&endTime=1798621200',
+    );
+  });
+
+  it('reads price, limits, extra km fee and photo of a car', () => {
+    expect(offers).toHaveLength(3);
+    expect(offers[0]).toMatchObject({
+      firm: 'praticar',
+      model: 'RENAULT CLIO veya benzeri',
+      carClass: 'Ekonomi · Hatchback',
+      gear: 'automatic',
+      fuel: 'petrol',
+      totalPrice: 4896,
+      listPrice: 6995,
+      deposit: 4500,
+      minDriverAge: 21,
+      minLicenseYears: 1,
+      mileage: { km: 500, per: 'day' },
+      extraKmPrice: 3.9,
+      url,
+      urlNeedsNewSearch: false,
+    });
+    expect(offers[0].imageUrl).toMatch(/^https:\/\/s3\.garenta\.com\.tr\//);
+    expect(offers[1]).toMatchObject({ gear: 'manual', fuel: 'diesel' });
+  });
+
+  it('returns nothing when the branch is closed at that time', () => {
+    expect(parsePraticarVehicles({ data: null, isSucceed: true, message: 'Alış şube seçilen tarih ve saatte çalışmamaktadır.' }, url)).toEqual([]);
   });
 });

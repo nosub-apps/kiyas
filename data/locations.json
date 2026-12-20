@@ -42,6 +42,12 @@
           "name": "İstanbul Havalimanı",
           "key": "windycar:37"
         },
+        "praticar": {
+          "branchId": "4f002341-6301-4602-9bcf-6a2271b0e59b",
+          "locationId": "b349f22b-388d-4c62-e716-08de7e9de2dd",
+          "name": "İstanbul Havalimanı",
+          "key": "praticar:b349f22b-388d-4c62-e716-08de7e9de2dd"
+        },
         "garenta": {
           "branchId": "30e4350a-84e2-47de-afb0-a1347454080e",
           "locationId": "0661ed1e-48d2-428a-6535-08dd394ce1b3",
@@ -86,6 +92,12 @@
           "name": "İstanbul Sabiha Gökçen Havalimanı",
           "key": "windycar:18"
         },
+        "praticar": {
+          "branchId": "08bd11e1-ee4f-4194-b3f4-3febede87fbc",
+          "locationId": "b3d0ceb2-bb36-44b3-4ae3-08de624446d5",
+          "name": "İstanbul Sabiha Gökçen Havalimanı",
+          "key": "praticar:b3d0ceb2-bb36-44b3-4ae3-08de624446d5"
+        },
         "garenta": {
           "branchId": "63a5fbea-c454-49ce-abde-253335d9275d",
           "locationId": "8d272132-0ac9-4c06-6537-08dd394ce1b3",
@@ -129,6 +141,12 @@
           "id": "17",
           "name": "Ankara Esenboğa Havalimanı",
           "key": "windycar:17"
+        },
+        "praticar": {
+          "branchId": "70901cd0-9b6b-4ff5-8c30-6f8ec9901a03",
+          "locationId": "0cdbf631-b46e-4b63-17d6-08de7dbac9c5",
+          "name": "Ankara Esenboğa Havalimanı",
+          "key": "praticar:0cdbf631-b46e-4b63-17d6-08de7dbac9c5"
         },
         "garenta": {
           "branchId": "f90006d7-c77f-4589-9a9a-4fe3123a1123",
@@ -178,6 +196,12 @@
           "id": "19",
           "name": "İzmir Adnan Menderes Havalimanı",
           "key": "windycar:19"
+        },
+        "praticar": {
+          "branchId": "7a1223bb-2370-4663-9b62-251f8225d1d6",
+          "locationId": "80577c32-d2ca-4897-6ef8-08de5d945e4a",
+          "name": "İzmir Adnan Menderes Havalimanı",
+          "key": "praticar:80577c32-d2ca-4897-6ef8-08de5d945e4a"
         },
         "garenta": {
           "branchId": "9a26d34d-384f-4311-885f-a3e6b64f7fda",
@@ -414,6 +438,12 @@
           "name": "Gaziantep Havalimanı",
           "key": "ziraatfilo:c1b648b2-e3b5-4a96-9955-01471283c6bd"
         },
+        "praticar": {
+          "branchId": "14bf2168-539a-4fcf-89f4-795e7a0d57ec",
+          "locationId": "5d2037c6-d02d-4930-b074-08de6d431838",
+          "name": "Gaziantep Havalimanı",
+          "key": "praticar:5d2037c6-d02d-4930-b074-08de6d431838"
+        },
         "garenta": {
           "branchId": "09c8b0ec-e882-4cd3-afa0-9478f7c6d81b",
           "locationId": "5ffccdc1-4d9b-4510-6531-08dd394ce1b3",
@@ -457,6 +487,12 @@
           "id": "31",
           "name": "Trabzon Havalimanı",
           "key": "windycar:31"
+        },
+        "praticar": {
+          "branchId": "b18a55ef-5ad0-40d4-a405-7bc4fffaf202",
+          "locationId": "c5c7231a-320a-49da-17d8-08de7dbac9c5",
+          "name": "Trabzon Havalimanı",
+          "key": "praticar:c5c7231a-320a-49da-17d8-08de7dbac9c5"
         },
         "garenta": {
           "branchId": "eb3b175f-fcad-46ea-ba9a-3a3ac1121e7f",
@@ -502,6 +538,12 @@
           "name": "Kayseri Erkilet Havalimanı",
           "key": "windycar:13"
         },
+        "praticar": {
+          "branchId": "953e957a-075d-484d-9e76-563f6db3d030",
+          "locationId": "d78aa32d-5258-49b8-b007-08df3e49b029",
+          "name": "Kayseri Havalimanı",
+          "key": "praticar:d78aa32d-5258-49b8-b007-08df3e49b029"
+        },
         "garenta": {
           "branchId": "aa379038-1e1c-4410-a0bb-d0f4a1ea247e",
           "locationId": "6750df5a-8320-4b61-653d-08dd394ce1b3",
@@ -535,6 +577,12 @@
           "id": "fed37a5e-7576-4135-9a9d-f8acff32fd2a",
           "name": "Diyarbakır Havalimanı",
           "key": "ziraatfilo:fed37a5e-7576-4135-9a9d-f8acff32fd2a"
+        },
+        "praticar": {
+          "branchId": "a8fe0e9b-98d9-4134-b8ef-2a8082de0da3",
+          "locationId": "ed2027ef-aa6e-4a2a-3214-08de622970c2",
+          "name": "Diyarbakır Havalimanı",
+          "key": "praticar:ed2027ef-aa6e-4a2a-3214-08de622970c2"
         },
         "garenta": {
           "branchId": "bc926975-1a01-4846-9139-fc2864e17be4",
@@ -976,6 +1024,12 @@
           "name": "Ordu Giresun Havalimanı (OGU)",
           "key": "enterprise:ordu-havalimani-arac-kiralama"
         },
+        "praticar": {
+          "branchId": "135dc016-474b-4b19-a8fa-3f585de1f48b",
+          "locationId": "06d6c9c4-0d8e-4493-17d7-08de7dbac9c5",
+          "name": "Ordu Giresun Havalimanı",
+          "key": "praticar:06d6c9c4-0d8e-4493-17d7-08de7dbac9c5"
+        },
         "garenta": {
           "branchId": "8246c8c3-998d-4528-bb6a-97074d41c867",
           "locationId": "e88ebd18-a0a8-47d7-8a6d-08ded77fcc80",
@@ -1039,6 +1093,12 @@
           "id": "030fTUBNizmu7ezlOGvpWHpx4bLwSsTlE5ApcjWXquHIl8JT8qQVBFb_ee7zPkvP",
           "name": "Batman Havalimanı",
           "key": "europcar:030fTUBNizmu7ezlOGvpWHpx4bLwSsTlE5ApcjWXquHIl8JT8qQVBFb_ee7zPkvP"
+        },
+        "praticar": {
+          "branchId": "fcbb6b27-9300-48dd-a2f6-0d7330065c6d",
+          "locationId": "e96ada0e-03e4-4638-959c-08de4c4f8660",
+          "name": "Batman Havalimanı",
+          "key": "praticar:e96ada0e-03e4-4638-959c-08de4c4f8660"
         },
         "garenta": {
           "branchId": "a89a6fe5-ee1e-4162-8998-71e92bfb41be",
@@ -1155,6 +1215,12 @@
           "name": "Adana",
           "key": "ziraatfilo:d5e41686-f5f7-427e-93e0-71ed65545a2f"
         },
+        "praticar": {
+          "branchId": "d34ee702-8967-475f-9d59-03351bf5c11f",
+          "locationId": "e40d7c6f-6414-439f-27c6-08df3e23e1ad",
+          "name": "Adana Şehir",
+          "key": "praticar:e40d7c6f-6414-439f-27c6-08df3e23e1ad"
+        },
         "garenta": {
           "branchId": "aae1263b-afe1-4b64-b27d-3d2f7f0073df",
           "locationId": "a2ae3120-15c5-44e9-cce0-08df4bb83df9",
@@ -1198,6 +1264,12 @@
           "id": "49",
           "name": "Ankara Yüksek Hızlı Tren Garı Şubesi",
           "key": "windycar:49"
+        },
+        "praticar": {
+          "branchId": "eef52d6d-ed3c-430c-a097-662e5a4c628f",
+          "locationId": "bd1ba3d6-9c38-4c43-cd5f-08de6e1539bb",
+          "name": "Ankara YHT Gar",
+          "key": "praticar:bd1ba3d6-9c38-4c43-cd5f-08de6e1539bb"
         },
         "garenta": {
           "branchId": "0dec6706-1a6d-43cc-984b-37451ca446cd",
@@ -1342,6 +1414,12 @@
           "name": "Bursa Nilüfer",
           "key": "windycar:83"
         },
+        "praticar": {
+          "branchId": "0b5383b5-8e87-4b38-8991-1e038279f045",
+          "locationId": "70463bcf-ff33-40d5-959b-08de4c4f8660",
+          "name": "Bursa Nilüfer",
+          "key": "praticar:70463bcf-ff33-40d5-959b-08de4c4f8660"
+        },
         "garenta": {
           "branchId": "c2833731-0cba-40d8-aa9a-dc8b2269f0d6",
           "locationId": "415d4f87-919e-462d-817d-08dd41c1c474",
@@ -1407,6 +1485,12 @@
           "id": "af68fad0-40a9-482e-bfbd-6c3dfa9017a2",
           "name": "Denizli",
           "key": "ziraatfilo:af68fad0-40a9-482e-bfbd-6c3dfa9017a2"
+        },
+        "praticar": {
+          "branchId": "6d701d68-f8df-4ad5-949d-eff60723d388",
+          "locationId": "ed542a32-66dd-4002-3fc4-08de67bf3132",
+          "name": "Denizli Şehir",
+          "key": "praticar:ed542a32-66dd-4002-3fc4-08de67bf3132"
         },
         "garenta": {
           "branchId": "c89e1261-284d-478c-a914-fb1e3c283bde",
@@ -1540,6 +1624,12 @@
           "name": "Gaziantep Merkez",
           "key": "enterprise:gaziantep-merkez-arac-kiralama"
         },
+        "praticar": {
+          "branchId": "97ab9a30-5e54-4c5f-929e-24717064d606",
+          "locationId": "23a4946e-6157-447d-6ef7-08de5d945e4a",
+          "name": "Gaziantep Şehir",
+          "key": "praticar:23a4946e-6157-447d-6ef7-08de5d945e4a"
+        },
         "garenta": {
           "branchId": "9ea4938e-fe1d-4e08-a18d-69d399ab87ec",
           "locationId": "02adb41a-c833-409b-653e-08dd394ce1b3",
@@ -1615,6 +1705,12 @@
           "id": "79",
           "name": "İstanbul Bostancı İDO",
           "key": "windycar:79"
+        },
+        "praticar": {
+          "branchId": "02c048c5-e5ba-4d73-8729-c2d9c71cfad9",
+          "locationId": "021cc433-25ee-402a-3fc7-08de67bf3132",
+          "name": "İstanbul Beylikdüzü Autopia",
+          "key": "praticar:021cc433-25ee-402a-3fc7-08de67bf3132"
         },
         "garenta": {
           "branchId": "a3b5fe6b-e387-4dd4-8e27-73493e1f0eab",
@@ -1704,6 +1800,23 @@
           "locationId": "019fad97-a919-429e-6a40-08de62218420",
           "name": "Kars Şehir",
           "key": "garenta:019fad97-a919-429e-6a40-08de62218420"
+        }
+      }
+    },
+    {
+      "id": "city-kayseri",
+      "kind": "city",
+      "province": "Kayseri",
+      "name": {
+        "tr": "Kayseri şehir içi",
+        "en": "Kayseri city"
+      },
+      "branches": {
+        "praticar": {
+          "branchId": "85d4d214-7765-4d10-ab87-3941e8f2eed1",
+          "locationId": "34224485-af33-4546-06e8-08deaf2bc367",
+          "name": "Kayseri Şehir",
+          "key": "praticar:34224485-af33-4546-06e8-08deaf2bc367"
         }
       }
     },
@@ -1814,6 +1927,12 @@
           "slug": "malatya-park-avm-arac-kiralama",
           "name": "MalatyaPark AVM",
           "key": "enterprise:malatya-park-avm-arac-kiralama"
+        },
+        "praticar": {
+          "branchId": "fd9aa848-5554-49ec-962d-d98a66be5bec",
+          "locationId": "e83a95d1-b943-4942-95bd-08de8a40d094",
+          "name": "Malatya Şehir",
+          "key": "praticar:e83a95d1-b943-4942-95bd-08de8a40d094"
         },
         "garenta": {
           "branchId": "74bb37e8-a954-43e0-bb60-7423142631aa",
@@ -2062,6 +2181,12 @@
           "name": "Şanlıurfa Şehir",
           "key": "europcar:xFU6v91E-uheAkIkuvuPhQxTrrc1tBSGPK4TN-nR79bsAoouQqqkaPPju1zbGJet"
         },
+        "praticar": {
+          "branchId": "b2ec76cf-e1cd-444c-ad19-84667626d61c",
+          "locationId": "64a93bbd-469b-49f7-bc06-08df1a26879a",
+          "name": "Şanlıurfa Şehir",
+          "key": "praticar:64a93bbd-469b-49f7-bc06-08df1a26879a"
+        },
         "garenta": {
           "branchId": "b6d32183-18f2-478c-b500-e1e7ab490c25",
           "locationId": "e5c37308-ffea-47bf-ccd5-08dd394d6572",
@@ -2095,6 +2220,12 @@
           "id": "28",
           "name": "Çorlu Tekirdag (CRL60)",
           "key": "hertz:28"
+        },
+        "praticar": {
+          "branchId": "07f00c57-451f-47e4-bf3b-2527454b82e3",
+          "locationId": "7c75b23a-5b51-4f6c-a683-08dec54d5bb7",
+          "name": "Tekirdağ Çorlu Trend Arena AVM",
+          "key": "praticar:7c75b23a-5b51-4f6c-a683-08dec54d5bb7"
         },
         "garenta": {
           "branchId": "ee1c20b3-3628-4a2d-a0d7-6650b78cfc27",
@@ -2140,6 +2271,12 @@
           "slug": "yalova-merkez-arac-kiralama",
           "name": "Yalova Merkez",
           "key": "enterprise:yalova-merkez-arac-kiralama"
+        },
+        "praticar": {
+          "branchId": "c18b048b-4eb6-474c-a524-4fa67e4a6b9d",
+          "locationId": "f5894423-0d99-425e-460d-08de8b3cbac0",
+          "name": "Yalova Şehir",
+          "key": "praticar:f5894423-0d99-425e-460d-08de8b3cbac0"
         },
         "garenta": {
           "branchId": "007ff55b-48ee-4e2d-93c8-7e5ac8a788b9",
@@ -2218,6 +2355,18 @@
       "ref": {
         "branchId": "aae1263b-afe1-4b64-b27d-3d2f7f0073df",
         "locationId": "a2ae3120-15c5-44e9-cce0-08df4bb83df9",
+        "name": "Adana Şehir"
+      }
+    },
+    {
+      "key": "praticar:e40d7c6f-6414-439f-27c6-08df3e23e1ad",
+      "firm": "praticar",
+      "name": "Adana Şehir",
+      "province": "Adana",
+      "airport": null,
+      "ref": {
+        "branchId": "d34ee702-8967-475f-9d59-03351bf5c11f",
+        "locationId": "e40d7c6f-6414-439f-27c6-08df3e23e1ad",
         "name": "Adana Şehir"
       }
     },
@@ -2403,6 +2552,18 @@
       "ref": {
         "branchId": "f90006d7-c77f-4589-9a9a-4fe3123a1123",
         "locationId": "e208de65-f7f7-4414-6524-08dd394ce1b3",
+        "name": "Ankara Esenboğa Havalimanı"
+      }
+    },
+    {
+      "key": "praticar:0cdbf631-b46e-4b63-17d6-08de7dbac9c5",
+      "firm": "praticar",
+      "name": "Ankara Esenboğa Havalimanı",
+      "province": "Ankara",
+      "airport": "ESB",
+      "ref": {
+        "branchId": "70901cd0-9b6b-4ff5-8c30-6f8ec9901a03",
+        "locationId": "0cdbf631-b46e-4b63-17d6-08de7dbac9c5",
         "name": "Ankara Esenboğa Havalimanı"
       }
     },
@@ -2595,6 +2756,18 @@
       "ref": {
         "branchId": "f1e26c1d-517e-45b5-9314-88fef5b9456c",
         "locationId": "20133725-cf4e-41d6-6528-08dd394ce1b3",
+        "name": "Ankara YHT Gar"
+      }
+    },
+    {
+      "key": "praticar:bd1ba3d6-9c38-4c43-cd5f-08de6e1539bb",
+      "firm": "praticar",
+      "name": "Ankara YHT Gar",
+      "province": "Ankara",
+      "airport": null,
+      "ref": {
+        "branchId": "eef52d6d-ed3c-430c-a097-662e5a4c628f",
+        "locationId": "bd1ba3d6-9c38-4c43-cd5f-08de6e1539bb",
         "name": "Ankara YHT Gar"
       }
     },
@@ -3065,6 +3238,18 @@
       }
     },
     {
+      "key": "praticar:e96ada0e-03e4-4638-959c-08de4c4f8660",
+      "firm": "praticar",
+      "name": "Batman Havalimanı",
+      "province": "Batman",
+      "airport": "BAL",
+      "ref": {
+        "branchId": "fcbb6b27-9300-48dd-a2f6-0d7330065c6d",
+        "locationId": "e96ada0e-03e4-4638-959c-08de4c4f8660",
+        "name": "Batman Havalimanı"
+      }
+    },
+    {
       "key": "europcar:in0mgXbHxVQ5k4UYYQjaceuBYkgcAnwFfUyH83ntETQlyuiSK_ugqKe2io-javOT",
       "firm": "europcar",
       "name": "Bingöl Havalimanı",
@@ -3153,6 +3338,18 @@
       "airport": null,
       "ref": {
         "slug": "bursa-nilufer-arac-kiralama",
+        "name": "Bursa Nilüfer"
+      }
+    },
+    {
+      "key": "praticar:70463bcf-ff33-40d5-959b-08de4c4f8660",
+      "firm": "praticar",
+      "name": "Bursa Nilüfer",
+      "province": "Bursa",
+      "airport": null,
+      "ref": {
+        "branchId": "0b5383b5-8e87-4b38-8991-1e038279f045",
+        "locationId": "70463bcf-ff33-40d5-959b-08de4c4f8660",
         "name": "Bursa Nilüfer"
       }
     },
@@ -3350,6 +3547,18 @@
       }
     },
     {
+      "key": "praticar:ed542a32-66dd-4002-3fc4-08de67bf3132",
+      "firm": "praticar",
+      "name": "Denizli Şehir",
+      "province": "Denizli",
+      "airport": null,
+      "ref": {
+        "branchId": "6d701d68-f8df-4ad5-949d-eff60723d388",
+        "locationId": "ed542a32-66dd-4002-3fc4-08de67bf3132",
+        "name": "Denizli Şehir"
+      }
+    },
+    {
       "key": "europcar:N3V5ycKD83u3ro1Z7pNnT-R65ncpEcfzKwuMCIZiyWd4fZpVOahhRcmGkFPfURLf",
       "firm": "europcar",
       "name": "Diyarbakır Havalimanı",
@@ -3369,6 +3578,18 @@
       "ref": {
         "branchId": "bc926975-1a01-4846-9139-fc2864e17be4",
         "locationId": "95b93919-c5a8-4614-94b9-08dec53adc98",
+        "name": "Diyarbakır Havalimanı"
+      }
+    },
+    {
+      "key": "praticar:ed2027ef-aa6e-4a2a-3214-08de622970c2",
+      "firm": "praticar",
+      "name": "Diyarbakır Havalimanı",
+      "province": "Diyarbakır",
+      "airport": "DIY",
+      "ref": {
+        "branchId": "a8fe0e9b-98d9-4134-b8ef-2a8082de0da3",
+        "locationId": "ed2027ef-aa6e-4a2a-3214-08de622970c2",
         "name": "Diyarbakır Havalimanı"
       }
     },
@@ -3718,6 +3939,18 @@
       }
     },
     {
+      "key": "praticar:5d2037c6-d02d-4930-b074-08de6d431838",
+      "firm": "praticar",
+      "name": "Gaziantep Havalimanı",
+      "province": "Gaziantep",
+      "airport": "GZT",
+      "ref": {
+        "branchId": "14bf2168-539a-4fcf-89f4-795e7a0d57ec",
+        "locationId": "5d2037c6-d02d-4930-b074-08de6d431838",
+        "name": "Gaziantep Havalimanı"
+      }
+    },
+    {
       "key": "sixt:9e9db4a6-a172-4f7c-aaf5-7263e3549d42",
       "firm": "sixt",
       "name": "Gaziantep Havalimanı",
@@ -3794,6 +4027,18 @@
       "ref": {
         "branchId": "9ea4938e-fe1d-4e08-a18d-69d399ab87ec",
         "locationId": "02adb41a-c833-409b-653e-08dd394ce1b3",
+        "name": "Gaziantep Şehir"
+      }
+    },
+    {
+      "key": "praticar:23a4946e-6157-447d-6ef7-08de5d945e4a",
+      "firm": "praticar",
+      "name": "Gaziantep Şehir",
+      "province": "Gaziantep",
+      "airport": null,
+      "ref": {
+        "branchId": "97ab9a30-5e54-4c5f-929e-24717064d606",
+        "locationId": "23a4946e-6157-447d-6ef7-08de5d945e4a",
         "name": "Gaziantep Şehir"
       }
     },
@@ -4036,6 +4281,18 @@
       }
     },
     {
+      "key": "praticar:021cc433-25ee-402a-3fc7-08de67bf3132",
+      "firm": "praticar",
+      "name": "İstanbul Beylikdüzü Autopia",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "branchId": "02c048c5-e5ba-4d73-8729-c2d9c71cfad9",
+        "locationId": "021cc433-25ee-402a-3fc7-08de67bf3132",
+        "name": "İstanbul Beylikdüzü Autopia"
+      }
+    },
+    {
       "key": "windycar:79",
       "firm": "windycar",
       "name": "İstanbul Bostancı İDO",
@@ -4055,6 +4312,18 @@
       "ref": {
         "slug": "cevahir-halic-avm-arac-kiralama",
         "name": "İstanbul Cevahir Haliç Avm"
+      }
+    },
+    {
+      "key": "praticar:5391b472-734e-466c-8cea-08dee0c7f058",
+      "firm": "praticar",
+      "name": "İstanbul Çekmeköy",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "branchId": "97d7e360-f3e8-4bb2-a184-5f1457425230",
+        "locationId": "5391b472-734e-466c-8cea-08dee0c7f058",
+        "name": "İstanbul Çekmeköy"
       }
     },
     {
@@ -4208,6 +4477,18 @@
       }
     },
     {
+      "key": "praticar:b349f22b-388d-4c62-e716-08de7e9de2dd",
+      "firm": "praticar",
+      "name": "İstanbul Havalimanı",
+      "province": "İstanbul",
+      "airport": "IST",
+      "ref": {
+        "branchId": "4f002341-6301-4602-9bcf-6a2271b0e59b",
+        "locationId": "b349f22b-388d-4c62-e716-08de7e9de2dd",
+        "name": "İstanbul Havalimanı"
+      }
+    },
+    {
       "key": "sixt:9a9c419f-7db8-403e-b9a6-2bc08270309f",
       "firm": "sixt",
       "name": "İstanbul Havalimanı",
@@ -4345,6 +4626,18 @@
       }
     },
     {
+      "key": "praticar:531cb0d0-67a1-4c39-125a-08df33fb924d",
+      "firm": "praticar",
+      "name": "İstanbul Kadıköy Tepe Nautilus AVM",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "branchId": "b7241751-f372-46e5-a264-a137a66eb9e8",
+        "locationId": "531cb0d0-67a1-4c39-125a-08df33fb924d",
+        "name": "İstanbul Kadıköy Tepe Nautilus AVM"
+      }
+    },
+    {
       "key": "europcar:k6y2rYsmi8FEeZtttweQQfscuF0JuQnUni5wvYjrWfsswXBEslGR-0Hq-KNmw0Nh",
       "firm": "europcar",
       "name": "İstanbul Kartal",
@@ -4376,6 +4669,18 @@
       "airport": null,
       "ref": {
         "slug": "kartal-anatolium-marmara-avm-arac-kiralama",
+        "name": "İstanbul Kartal Anatolium Marmara AVM"
+      }
+    },
+    {
+      "key": "praticar:e72fdb99-64e4-4274-460c-08de8b3cbac0",
+      "firm": "praticar",
+      "name": "İstanbul Kartal Anatolium Marmara AVM",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "branchId": "e74c1d4f-b8cc-4716-9e2b-646b41425d96",
+        "locationId": "e72fdb99-64e4-4274-460c-08de8b3cbac0",
         "name": "İstanbul Kartal Anatolium Marmara AVM"
       }
     },
@@ -4549,6 +4854,18 @@
       }
     },
     {
+      "key": "praticar:b3d0ceb2-bb36-44b3-4ae3-08de624446d5",
+      "firm": "praticar",
+      "name": "İstanbul Sabiha Gökçen Havalimanı",
+      "province": "İstanbul",
+      "airport": "SAW",
+      "ref": {
+        "branchId": "08bd11e1-ee4f-4194-b3f4-3febede87fbc",
+        "locationId": "b3d0ceb2-bb36-44b3-4ae3-08de624446d5",
+        "name": "İstanbul Sabiha Gökçen Havalimanı"
+      }
+    },
+    {
       "key": "windycar:18",
       "firm": "windycar",
       "name": "İstanbul Sabiha Gökçen Havalimanı",
@@ -4679,6 +4996,18 @@
       }
     },
     {
+      "key": "praticar:5dbbc200-7215-41ae-8ce9-08dee0c7f058",
+      "firm": "praticar",
+      "name": "İstanbul Şişli",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "branchId": "5ddf2730-e7f1-4a60-827e-eddc7cda0c17",
+        "locationId": "5dbbc200-7215-41ae-8ce9-08dee0c7f058",
+        "name": "İstanbul Şişli"
+      }
+    },
+    {
       "key": "garenta:0b2fe799-060d-4de4-6543-08dd394ce1b3",
       "firm": "garenta",
       "name": "İstanbul Şişli Astoria AVM",
@@ -4758,6 +5087,18 @@
         "branchId": "eb0d6259-b69e-46fa-a51e-379d0350f3a8",
         "locationId": "1b910597-e30c-4745-651b-08dd394ce1b3",
         "name": "İstanbul Ümraniye Canpark AVM"
+      }
+    },
+    {
+      "key": "praticar:60e823a7-0afa-4066-f504-08ded05b469a",
+      "firm": "praticar",
+      "name": "İstanbul Ümraniye Limonlu Bahçe",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "branchId": "a7bb1795-da38-459c-9ced-df5c863952b7",
+        "locationId": "60e823a7-0afa-4066-f504-08ded05b469a",
+        "name": "İstanbul Ümraniye Limonlu Bahçe"
       }
     },
     {
@@ -4863,6 +5204,18 @@
       }
     },
     {
+      "key": "praticar:e3b077f6-623f-44f4-3fc6-08de67bf3132",
+      "firm": "praticar",
+      "name": "İstanbul Yenibosna Airport AVM",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "branchId": "22c007af-ec6f-4d7e-b277-908d35230105",
+        "locationId": "e3b077f6-623f-44f4-3fc6-08de67bf3132",
+        "name": "İstanbul Yenibosna Airport AVM"
+      }
+    },
+    {
       "key": "sixt:0fc9ab76-43e4-4dd6-8797-0b074c2cc7de",
       "firm": "sixt",
       "name": "İstanbul Yenibosna Airport AVM",
@@ -4942,6 +5295,18 @@
       "ref": {
         "branchId": "9a26d34d-384f-4311-885f-a3e6b64f7fda",
         "locationId": "ca4d6321-e276-43d8-cce1-08dd394d6572",
+        "name": "İzmir Adnan Menderes Havalimanı"
+      }
+    },
+    {
+      "key": "praticar:80577c32-d2ca-4897-6ef8-08de5d945e4a",
+      "firm": "praticar",
+      "name": "İzmir Adnan Menderes Havalimanı",
+      "province": "İzmir",
+      "airport": "ADB",
+      "ref": {
+        "branchId": "7a1223bb-2370-4663-9b62-251f8225d1d6",
+        "locationId": "80577c32-d2ca-4897-6ef8-08de5d945e4a",
         "name": "İzmir Adnan Menderes Havalimanı"
       }
     },
@@ -5355,6 +5720,18 @@
       }
     },
     {
+      "key": "praticar:d78aa32d-5258-49b8-b007-08df3e49b029",
+      "firm": "praticar",
+      "name": "Kayseri Havalimanı",
+      "province": "Kayseri",
+      "airport": "ASR",
+      "ref": {
+        "branchId": "953e957a-075d-484d-9e76-563f6db3d030",
+        "locationId": "d78aa32d-5258-49b8-b007-08df3e49b029",
+        "name": "Kayseri Havalimanı"
+      }
+    },
+    {
       "key": "sixt:480ab93a-3a3d-4982-bd0c-4905f91b9d49",
       "firm": "sixt",
       "name": "Kayseri Havalimanı",
@@ -5387,6 +5764,18 @@
       "ref": {
         "slug": "kayseri-havalimani-arac-kiralama",
         "name": "Kayseri Havalimanı (ASR)"
+      }
+    },
+    {
+      "key": "praticar:34224485-af33-4546-06e8-08deaf2bc367",
+      "firm": "praticar",
+      "name": "Kayseri Şehir",
+      "province": "Kayseri",
+      "airport": null,
+      "ref": {
+        "branchId": "85d4d214-7765-4d10-ab87-3941e8f2eed1",
+        "locationId": "34224485-af33-4546-06e8-08deaf2bc367",
+        "name": "Kayseri Şehir"
       }
     },
     {
@@ -5698,6 +6087,18 @@
       "ref": {
         "branchId": "74bb37e8-a954-43e0-bb60-7423142631aa",
         "locationId": "e8f20903-b1dc-4993-a74d-08de11657a05",
+        "name": "Malatya Şehir"
+      }
+    },
+    {
+      "key": "praticar:e83a95d1-b943-4942-95bd-08de8a40d094",
+      "firm": "praticar",
+      "name": "Malatya Şehir",
+      "province": "Malatya",
+      "airport": null,
+      "ref": {
+        "branchId": "fd9aa848-5554-49ec-962d-d98a66be5bec",
+        "locationId": "e83a95d1-b943-4942-95bd-08de8a40d094",
         "name": "Malatya Şehir"
       }
     },
@@ -6330,6 +6731,18 @@
       }
     },
     {
+      "key": "praticar:06d6c9c4-0d8e-4493-17d7-08de7dbac9c5",
+      "firm": "praticar",
+      "name": "Ordu Giresun Havalimanı",
+      "province": "Ordu",
+      "airport": "OGU",
+      "ref": {
+        "branchId": "135dc016-474b-4b19-a8fa-3f585de1f48b",
+        "locationId": "06d6c9c4-0d8e-4493-17d7-08de7dbac9c5",
+        "name": "Ordu Giresun Havalimanı"
+      }
+    },
+    {
       "key": "enterprise:ordu-havalimani-arac-kiralama",
       "firm": "enterprise",
       "name": "Ordu Giresun Havalimanı (OGU)",
@@ -6673,6 +7086,18 @@
       }
     },
     {
+      "key": "praticar:64a93bbd-469b-49f7-bc06-08df1a26879a",
+      "firm": "praticar",
+      "name": "Şanlıurfa Şehir",
+      "province": "Şanlıurfa",
+      "airport": null,
+      "ref": {
+        "branchId": "b2ec76cf-e1cd-444c-ad19-84667626d61c",
+        "locationId": "64a93bbd-469b-49f7-bc06-08df1a26879a",
+        "name": "Şanlıurfa Şehir"
+      }
+    },
+    {
       "key": "sixt:84a227ac-0e31-4811-bb30-a6c6ac173154",
       "firm": "sixt",
       "name": "Çorlu Merkez",
@@ -6743,6 +7168,18 @@
       }
     },
     {
+      "key": "praticar:7c75b23a-5b51-4f6c-a683-08dec54d5bb7",
+      "firm": "praticar",
+      "name": "Tekirdağ Çorlu Trend Arena AVM",
+      "province": "Tekirdağ",
+      "airport": null,
+      "ref": {
+        "branchId": "07f00c57-451f-47e4-bf3b-2527454b82e3",
+        "locationId": "7c75b23a-5b51-4f6c-a683-08dec54d5bb7",
+        "name": "Tekirdağ Çorlu Trend Arena AVM"
+      }
+    },
+    {
       "key": "garenta:8b24c988-89a7-40c1-ccd1-08dd394d6572",
       "firm": "garenta",
       "name": "Tekirdağ Tekira AVM",
@@ -6763,6 +7200,18 @@
       "ref": {
         "branchId": "eb3b175f-fcad-46ea-ba9a-3a3ac1121e7f",
         "locationId": "e3079428-1189-4279-652e-08dd394ce1b3",
+        "name": "Trabzon Havalimanı"
+      }
+    },
+    {
+      "key": "praticar:c5c7231a-320a-49da-17d8-08de7dbac9c5",
+      "firm": "praticar",
+      "name": "Trabzon Havalimanı",
+      "province": "Trabzon",
+      "airport": "TZX",
+      "ref": {
+        "branchId": "b18a55ef-5ad0-40d4-a405-7bc4fffaf202",
+        "locationId": "c5c7231a-320a-49da-17d8-08de7dbac9c5",
         "name": "Trabzon Havalimanı"
       }
     },
@@ -6936,6 +7385,18 @@
       "ref": {
         "branchId": "007ff55b-48ee-4e2d-93c8-7e5ac8a788b9",
         "locationId": "0527aaf3-1eef-4bd0-6549-08dd394ce1b3",
+        "name": "Yalova Şehir"
+      }
+    },
+    {
+      "key": "praticar:f5894423-0d99-425e-460d-08de8b3cbac0",
+      "firm": "praticar",
+      "name": "Yalova Şehir",
+      "province": "Yalova",
+      "airport": null,
+      "ref": {
+        "branchId": "c18b048b-4eb6-474c-a524-4fa67e4a6b9d",
+        "locationId": "f5894423-0d99-425e-460d-08de8b3cbac0",
         "name": "Yalova Şehir"
       }
     },

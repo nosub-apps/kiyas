@@ -1,0 +1,273 @@
+{
+ "data": {
+  "vehicles": [
+   {
+    "priceInfo": {
+     "dailyPrice": 1632,
+     "dailyPriceStr": "₺ 1.632",
+     "dropPrice": 0,
+     "dropPriceStr": "₺ 0",
+     "netPrice": 6995,
+     "netPriceStr": "₺ 6.995",
+     "discountedPrice": 4896,
+     "discountedPriceStr": "₺ 4.896",
+     "upsellPrice": 206,
+     "upsellPriceStr": "₺ 206",
+     "upsellDiscountedPrice": 144,
+     "upsellDiscountedPriceStr": "₺ 144",
+     "savings": 2099,
+     "savingsStr": "₺ 2.099",
+     "hasCampaign": false,
+     "rentCampaignType": null,
+     "clubDiscountDescription": null,
+     "campaignIds": []
+    },
+    "vehicleInfo": {
+     "vehicleGroupId": "85242874-c442-c731-6fff-02fdea002380",
+     "upsellVehicleGroupId": "2519fff6-d58f-678c-a2c9-020aa200d957",
+     "vehicleDescription": "RENAULT CLIO",
+     "image": "https://s3.garenta.com.tr/vehicledocuments/vehicleGroupImage/2025/3/6/0e1b251f-e4c8-4d6c-8146-57fec51a5754/3a7077e9-b843-4c9f-8c44-5e85ad631b35.png",
+     "transmissionType": 1,
+     "transmissionTypeStr": "Otomatik",
+     "fuelType": 1,
+     "fuelTypeStr": "Benzin",
+     "carCase": 1,
+     "segment": 1,
+     "defaultPassengerQuantity": 5,
+     "segmentStr": "Ekonomi",
+     "currency": "TRY",
+     "vehicleGroupName": "B1",
+     "findex": 800,
+     "minAge": 21,
+     "minLicenseAge": 1,
+     "minYoungAge": 20,
+     "minYoungLicenseAge": 1,
+     "guaranteeAmount": 4500.0,
+     "guaranteeAmountStr": "₺ 4.500,0",
+     "maxKm": 500,
+     "maxReturnKm": null,
+     "excessKmPrice": 3.9,
+     "excessKmPriceStr": "₺ 3,9",
+     "eventInfo": {
+      "vehicleFullName": "RENAULT CLIO",
+      "brand": "RENAULT"
+     },
+     "hasCustomerLoyaltySegmented": false,
+     "hasCustomerLoyaltySegmentFreeGuarantee": false,
+     "customerLoyaltySegmentId": null
+    },
+    "carDetails": [
+     {
+      "text": "Min. sürücü yaşı",
+      "value": "21 yaş"
+     },
+     {
+      "text": "Min. genç sürücü yaşı",
+      "value": "20 yaş"
+     },
+     {
+      "text": "Min ehliyet yılı",
+      "value": "1 yıl"
+     },
+     {
+      "text": "Min genç ehliyet yılı",
+      "value": "1 yıl"
+     },
+     {
+      "text": "Günlük km limiti",
+      "value": "500 km"
+     },
+     {
+      "text": "Teminat Tutarı",
+      "value": "₺ 4.500"
+     }
+    ],
+    "assuranceRestriction": false,
+    "mandatoryProductIds": [],
+    "isSelected": false,
+    "hidePayLater": false,
+    "hidePayNow": false,
+    "payNow": false
+   },
+   {
+    "priceInfo": {
+     "dailyPrice": 1824,
+     "dailyPriceStr": "₺ 1.824",
+     "dropPrice": 0,
+     "dropPriceStr": "₺ 0",
+     "netPrice": 7818,
+     "netPriceStr": "₺ 7.818",
+     "discountedPrice": 5472,
+     "discountedPriceStr": "₺ 5.472",
+     "upsellPrice": 618,
+     "upsellPriceStr": "₺ 618",
+     "upsellDiscountedPrice": 432,
+     "upsellDiscountedPriceStr": "₺ 432",
+     "savings": 2346,
+     "savingsStr": "₺ 2.346",
+     "hasCampaign": false,
+     "rentCampaignType": null,
+     "clubDiscountDescription": null,
+     "campaignIds": []
+    },
+    "vehicleInfo": {
+     "vehicleGroupId": "6f23f225-bb5b-3dc0-a5b4-08ee52003599",
+     "upsellVehicleGroupId": "7c333188-c89e-57d5-4292-0af49e000308",
+     "vehicleDescription": "CITROEN Berlingo",
+     "image": "https://s3.garenta.com.tr/vehicledocuments/vehicleGroupImage/2025/10/21/73d177b6-6216-47f9-be70-efb10960bb25/ab60b3ed-e60b-45dd-92b0-4c9ba92d84dc.png",
+     "transmissionType": 3,
+     "transmissionTypeStr": "Manuel",
+     "fuelType": 2,
+     "fuelTypeStr": "Dizel",
+     "carCase": 15,
+     "segment": 1,
+     "defaultPassengerQuantity": 5,
+     "segmentStr": "Ekonomi",
+     "currency": "TRY",
+     "vehicleGroupName": "X8",
+     "findex": 800,
+     "minAge": 21,
+     "minLicenseAge": 1,
+     "minYoungAge": 20,
+     "minYoungLicenseAge": 1,
+     "guaranteeAmount": 4500.0,
+     "guaranteeAmountStr": "₺ 4.500,0",
+     "maxKm": 500,
+     "maxReturnKm": null,
+     "excessKmPrice": 3.9,
+     "excessKmPriceStr": "₺ 3,9",
+     "eventInfo": {
+      "vehicleFullName": "CITROEN Berlingo",
+      "brand": "FORD"
+     },
+     "hasCustomerLoyaltySegmented": false,
+     "hasCustomerLoyaltySegmentFreeGuarantee": false,
+     "customerLoyaltySegmentId": null
+    },
+    "carDetails": [
+     {
+      "text": "Min. sürücü yaşı",
+      "value": "21 yaş"
+     },
+     {
+      "text": "Min. genç sürücü yaşı",
+      "value": "20 yaş"
+     },
+     {
+      "text": "Min ehliyet yılı",
+      "value": "1 yıl"
+     },
+     {
+      "text": "Min genç ehliyet yılı",
+      "value": "1 yıl"
+     },
+     {
+      "text": "Günlük km limiti",
+      "value": "500 km"
+     },
+     {
+      "text": "Teminat Tutarı",
+      "value": "₺ 4.500"
+     }
+    ],
+    "assuranceRestriction": false,
+    "mandatoryProductIds": [],
+    "isSelected": false,
+    "hidePayLater": false,
+    "hidePayNow": false,
+    "payNow": false
+   },
+   {
+    "priceInfo": {
+     "dailyPrice": 2112,
+     "dailyPriceStr": "₺ 2.112",
+     "dropPrice": 0,
+     "dropPriceStr": "₺ 0",
+     "netPrice": 9052,
+     "netPriceStr": "₺ 9.052",
+     "discountedPrice": 6336,
+     "discountedPriceStr": "₺ 6.336",
+     "upsellPrice": 2880,
+     "upsellPriceStr": "₺ 2.880",
+     "upsellDiscountedPrice": 2016,
+     "upsellDiscountedPriceStr": "₺ 2.016",
+     "savings": 2716,
+     "savingsStr": "₺ 2.716",
+     "hasCampaign": false,
+     "rentCampaignType": null,
+     "clubDiscountDescription": null,
+     "campaignIds": []
+    },
+    "vehicleInfo": {
+     "vehicleGroupId": "45d9f594-f9fe-a4c4-02b9-0ec2180013c5",
+     "upsellVehicleGroupId": "83b0b146-041e-bd5f-f990-0103440098ee",
+     "vehicleDescription": "FIAT EGEA CROSS",
+     "image": "https://s3.garenta.com.tr/vehicledocuments/vehicleGroupImage/2025/2/12/65077f99-f87c-4d06-a80f-0338263e20d5/52cad32a-1e4e-4a74-b93a-cddd3e09d4b1.png",
+     "transmissionType": 1,
+     "transmissionTypeStr": "Otomatik",
+     "fuelType": 2,
+     "fuelTypeStr": "Dizel",
+     "carCase": 9,
+     "segment": 1,
+     "defaultPassengerQuantity": 5,
+     "segmentStr": "Ekonomi",
+     "currency": "TRY",
+     "vehicleGroupName": "U2",
+     "findex": 800,
+     "minAge": 21,
+     "minLicenseAge": 1,
+     "minYoungAge": 20,
+     "minYoungLicenseAge": 1,
+     "guaranteeAmount": 4500.0,
+     "guaranteeAmountStr": "₺ 4.500,0",
+     "maxKm": 500,
+     "maxReturnKm": null,
+     "excessKmPrice": 3.9,
+     "excessKmPriceStr": "₺ 3,9",
+     "eventInfo": {
+      "vehicleFullName": "FIAT EGEA CROSS",
+      "brand": "FIAT"
+     },
+     "hasCustomerLoyaltySegmented": false,
+     "hasCustomerLoyaltySegmentFreeGuarantee": false,
+     "customerLoyaltySegmentId": null
+    },
+    "carDetails": [
+     {
+      "text": "Min. sürücü yaşı",
+      "value": "21 yaş"
+     },
+     {
+      "text": "Min. genç sürücü yaşı",
+      "value": "20 yaş"
+     },
+     {
+      "text": "Min ehliyet yılı",
+      "value": "1 yıl"
+     },
+     {
+      "text": "Min genç ehliyet yılı",
+      "value": "1 yıl"
+     },
+     {
+      "text": "Günlük km limiti",
+      "value": "500 km"
+     },
+     {
+      "text": "Teminat Tutarı",
+      "value": "₺ 4.500"
+     }
+    ],
+    "assuranceRestriction": false,
+    "mandatoryProductIds": [],
+    "isSelected": false,
+    "hidePayLater": false,
+    "hidePayNow": false,
+    "payNow": false
+   }
+  ],
+  "duration": 3
+ },
+ "isSucceed": true,
+ "message": null
+}

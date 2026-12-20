@@ -13,9 +13,9 @@ export function segmentOf(carClass: string, model = ''): Segment {
   if (/mpv|\bvan\b|commercial|ticari|minibus|8\+1|transporter|trafic|custom|ulysse/.test(all)) return 'van';
   if (/suv|crossover|4x4|jeep/.test(c)) return 'suv';
   if (/premium|luks|luxury|prestij|prestige|elite\b|\bvip\b/.test(c)) return 'premium';
-  if (/ekonomik|economy|\bmini\b/.test(c)) return 'economy';
+  if (/ekonomi|economy|\bmini\b/.test(c)) return 'economy';
   if (/kompakt|compact/.test(c)) return 'compact';
-  if (/\borta\b|intermediate|midsize/.test(c)) return 'midsize';
+  if (/\borta\b|intermediate|midsize|konfor/.test(c)) return 'midsize';
   if (/standart|standard|full ?size|\bust\b|business/.test(c)) return 'fullsize';
   if (/suv|duster|qashqai|captur|puma|juke|2008|3008|austral|tucson|t-roc/.test(all)) return 'suv';
   return 'other';
