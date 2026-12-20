@@ -8,9 +8,11 @@ import { parseHertzOffers } from '../src/worker/sources/hertz';
 import { parseZiraatVehicles, ziraatDate } from '../src/worker/sources/ziraatfilo';
 import { parseWindycarOffers, windycarSearchUrl } from '../src/worker/sources/windycar';
 import { parsePraticarVehicles, praticarDate, praticarSearchUrl } from '../src/worker/sources/praticar';
-import { acrissClass, greenMotionQuoteForm, parseGreenMotionVehicles } from '../src/worker/sources/greenmotion';
+import { acrissClass } from '../src/shared/vehicle-terms';
+import { greenMotionQuoteForm, parseGreenMotionVehicles } from '../src/worker/sources/greenmotion';
 
 import { autoHomeSearchForm, parseAutoHomeCars } from '../src/worker/sources/autohome';
+import { parseZentaCars, zentaSearchUrl } from '../src/worker/sources/zenta';
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 
@@ -350,5 +352,43 @@ describe('autohome', () => {
 
   it('returns nothing for an unexpected answer', () => {
     expect(parseAutoHomeCars({ cevap: '0', mesaj: 'Hata' })).toEqual([]);
+  });
+});
+
+describe('zenta', () => {
+  const url = zentaSearchUrl('3', { pickup: '2027-01-10T10:00', dropoff: '2027-01-13T09:30' });
+  const offers = parseZentaCars(JSON.parse(fixture('zenta-cars.json')), url);
+
+  it('builds the results page address the site redirects to', () => {
+    expect(url).toBe('https://www.zentamobility.com/AracSecimi.Aspx?Pickup_ID=3&Pickup_Date=10.01.2027&Pickup_Time=10%3A00&PickOff_Date=13.01.2027&PickOff_Time=09%3A30&Arac_Tipi_Ara=Hepsi&Currency=TL&Lng_X=TR&Kampanya_Kodu=&Drop_Off_ID=3');
+  });
+
+  it('reads price, limits and picture of a car', () => {
+    expect(offers).toHaveLength(3);
+    expect(offers[0]).toMatchObject({
+      firm: 'zenta',
+      model: 'Citroen C4X veya benzeri',
+      carClass: 'Kompakt',
+      gear: 'automatic',
+      fuel: 'petrol',
+      totalPrice: 6900,
+      listPrice: 8280,
+      currency: 'TRY',
+      deposit: 7000,
+      minDriverAge: 25,
+      minLicenseYears: 3,
+      mileage: { km: 1200, per: 'rental' },
+      urlNeedsNewSearch: false,
+    });
+    expect(offers[0].imageUrl).toBe('https://www.zentamobility.com/Files/img/Car-Images/bcbd6e51-5a1d-4aab-aa3c-225dde1139e7-.png');
+  });
+
+  it('falls back to the ACRISS code and skips placeholder pictures', () => {
+    expect(offers[1]).toMatchObject({ model: 'Dacia Logan veya benzeri', fuel: 'lpg', imageUrl: null });
+    expect(offers[2]).toMatchObject({ model: 'Renault Clio 6 veya benzeri', gear: 'automatic', fuel: 'petrol' });
+  });
+
+  it('returns nothing for an unexpected answer', () => {
+    expect(parseZentaCars(null, url)).toEqual([]);
   });
 });

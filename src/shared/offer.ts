@@ -1,4 +1,4 @@
-export type FirmId = 'sixt' | 'europcar' | 'enterprise' | 'hertz' | 'ziraatfilo' | 'windycar' | 'praticar' | 'greenmotion' | 'autohome';
+export type FirmId = 'sixt' | 'europcar' | 'enterprise' | 'hertz' | 'ziraatfilo' | 'windycar' | 'praticar' | 'greenmotion' | 'autohome' | 'zenta';
 
 export type Gear = 'manual' | 'automatic' | 'unknown';
 export type Fuel = 'petrol' | 'diesel' | 'hybrid' | 'electric' | 'lpg' | 'unknown';

@@ -139,6 +139,18 @@ async function autohome() {
   return [...seen.values()];
 }
 
+// Zenta Mobility's offices are the options of the pickup list on its home page.
+async function zenta() {
+  const res = await fetch('https://www.zentamobility.com/', { headers: { 'User-Agent': UA } });
+  if (!res.ok) throw new Error(`zenta -> ${res.status}`);
+  const html = await res.text();
+  const select = /<select [^>]*id="Cikis"[\s\S]*?<\/select>/.exec(html)?.[0] ?? '';
+  return [...select.matchAll(/<option[^>]*value="(\d+)"[^>]*>([^<]+)/g)].map(([, id, raw]) => {
+    const name = raw.replace(/\s+/g, ' ').trim();
+    return branch('zenta', { id, name }, name, provinceOf(name), /havaliman/i.test(name));
+  });
+}
+
 function keyOf(firm, ref) {
   const id = firm === 'enterprise' ? ref.slug : firm === 'garenta' || firm === 'praticar' ? ref.locationId : ref.id;
   return `${firm}:${id}`;
@@ -157,7 +169,7 @@ function slug(text) {
 }
 
 async function main() {
-  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo, windycar, praticar, greenmotion, autohome };
+  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo, windycar, praticar, greenmotion, autohome, zenta };
   const all = [];
   for (const [firm, load] of Object.entries(loaders)) {
     const list = await load();

@@ -163,6 +163,11 @@
           "name": "Ankara Esenboğa Havalimanı",
           "key": "greenmotion:57911"
         },
+        "zenta": {
+          "id": "1",
+          "name": "ANKARA ESENBOĞA HAVALİMANI",
+          "key": "zenta:1"
+        },
         "garenta": {
           "branchId": "f90006d7-c77f-4589-9a9a-4fe3123a1123",
           "locationId": "e208de65-f7f7-4414-6524-08dd394ce1b3",
@@ -1379,6 +1384,11 @@
           "name": "ANKARA YHT GAR",
           "airport": false,
           "key": "autohome:L014"
+        },
+        "zenta": {
+          "id": "3",
+          "name": "ANKARA TREN GARI",
+          "key": "zenta:3"
         },
         "garenta": {
           "branchId": "0dec6706-1a6d-43cc-984b-37451ca446cd",
@@ -2780,6 +2790,17 @@
       }
     },
     {
+      "key": "zenta:1",
+      "firm": "zenta",
+      "name": "ANKARA ESENBOĞA HAVALİMANI",
+      "province": "Ankara",
+      "airport": "ESB",
+      "ref": {
+        "id": "1",
+        "name": "ANKARA ESENBOĞA HAVALİMANI"
+      }
+    },
+    {
       "key": "enterprise:ankara-golbasi-arac-kiralama",
       "firm": "enterprise",
       "name": "Ankara Gölbaşı",
@@ -2911,6 +2932,17 @@
       "ref": {
         "id": "WbJMf2WXjpuGyUl3NwA4RzLgAenCbdXwaNGsJm6edqxGUgDq9umXGPZUfYBaMhMj",
         "name": "Ankara Tren Garı"
+      }
+    },
+    {
+      "key": "zenta:3",
+      "firm": "zenta",
+      "name": "ANKARA TREN GARI",
+      "province": "Ankara",
+      "airport": null,
+      "ref": {
+        "id": "3",
+        "name": "ANKARA TREN GARI"
       }
     },
     {

@@ -8,6 +8,7 @@ import type { Source } from './source';
 import { praticarSource } from './praticar';
 import { sixtSource } from './sixt';
 import { windycarSource } from './windycar';
+import { zentaSource } from './zenta';
 import { ziraatfiloSource } from './ziraatfilo';
 
 export const SOURCES: Record<FirmId, Source> = {
@@ -20,4 +21,5 @@ export const SOURCES: Record<FirmId, Source> = {
   praticar: praticarSource,
   greenmotion: greenmotionSource,
   autohome: autohomeSource,
+  zenta: zentaSource,
 };

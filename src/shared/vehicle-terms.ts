@@ -76,3 +76,20 @@ export function parseAmount(text: string | number | null | undefined): number | 
   const value = Number(normal);
   return Number.isFinite(value) ? value : null;
 }
+
+// ACRISS letters, named the way Turkish rental sites name the classes.
+const ACRISS_SIZE: Record<string, string> = { M: 'Mini', N: 'Mini', E: 'Ekonomik', H: 'Ekonomik', C: 'Kompakt', D: 'Kompakt', I: 'Orta', J: 'Orta', S: 'Standart', R: 'Standart', F: 'Büyük', G: 'Büyük', P: 'Premium', U: 'Premium', L: 'Lüks', W: 'Lüks' };
+const ACRISS_BODY: Record<string, string> = { F: 'SUV', G: 'Crossover', J: 'SUV', W: 'Station Wagon', V: 'Van', M: 'MPV', K: 'Ticari', T: 'Cabrio' };
+
+export function acrissClass(code: string | undefined): string {
+  const c = (code ?? '').toUpperCase();
+  return [ACRISS_SIZE[c[0]], ACRISS_BODY[c[1]]].filter(Boolean).join(' · ');
+}
+
+/** Third letter of an ACRISS/SIPP code: A, B and D are automatic, M, N and C manual. */
+export function gearFromAcriss(code: string | null | undefined): Gear {
+  const letter = (code ?? '').trim().toUpperCase()[2];
+  if (letter === 'A' || letter === 'B' || letter === 'D') return 'automatic';
+  if (letter === 'M' || letter === 'N' || letter === 'C') return 'manual';
+  return 'unknown';
+}
