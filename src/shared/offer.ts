@@ -1,0 +1,58 @@
+export type FirmId = 'sixt' | 'europcar' | 'enterprise' | 'hertz';
+
+export type Gear = 'manual' | 'automatic' | 'unknown';
+export type Fuel = 'petrol' | 'diesel' | 'hybrid' | 'electric' | 'lpg' | 'unknown';
+
+export interface Offer {
+  firm: FirmId;
+  model: string;
+  carClass: string;
+  gear: Gear;
+  fuel: Fuel;
+  /** Lowest total price the firm's own page shows to everyone (online payment discount included). */
+  totalPrice: number;
+  /** Undiscounted total the page shows next to it, if any. */
+  listPrice: number | null;
+  currency: string;
+  deposit: number | null;
+  /** Damage excess (muafiyet) the driver still pays with the included cover. */
+  excess: number | null;
+  minDriverAge: number | null;
+  minLicenseYears: number | null;
+  /** Kilometre allowance, per day or for the whole rental. */
+  mileage: { km: number; per: 'day' | 'rental' } | null;
+  included: string[];
+  notIncluded: string[];
+  url: string;
+  /** True when the firm's page cannot be opened with the search already filled in. */
+  urlNeedsNewSearch: boolean;
+}
+
+export interface SearchQuery {
+  locationId: string;
+  /** Local Turkish time, `YYYY-MM-DDTHH:mm`. */
+  pickup: string;
+  dropoff: string;
+}
+
+export type FirmResult =
+  | { firm: FirmId; status: 'ok'; offers: Offer[] }
+  | { firm: FirmId; status: 'no-branch' }
+  | { firm: FirmId; status: 'no-offers'; message?: string }
+  | { firm: FirmId; status: 'error'; message: string };
+
+export function emptyDetails(): Pick<
+  Offer,
+  'listPrice' | 'deposit' | 'excess' | 'minDriverAge' | 'minLicenseYears' | 'mileage' | 'included' | 'notIncluded'
+> {
+  return {
+    listPrice: null,
+    deposit: null,
+    excess: null,
+    minDriverAge: null,
+    minLicenseYears: null,
+    mileage: null,
+    included: [],
+    notIncluded: [],
+  };
+}

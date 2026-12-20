@@ -1,1 +1,90 @@
-# kiyas
+# Kıyas
+
+[English](README.en.md)
+
+Kurumsal araç kiralama firmalarının fiyatlarını tek sayfada karşılaştırır. Yeri ve tarihleri bir kez girersiniz; Kıyas her firmanın kendi sitesindeki arama sonucunu okur ve hepsini tek listede gösterir. Kiralamayı firmanın sitesinde yaparsınız.
+
+Ücretsiz, reklamsız, hesap gerektirmez. Aramalarınız kaydedilmez.
+
+## Desteklenen firmalar
+
+| Firma | Durum | Not |
+|---|---|---|
+| Sixt | Çalışıyor | Sixt'in sitesi şu an 30.12.2026'dan sonraki iade tarihleri için fiyat vermiyor; bu aramalarda "araç yok" görünür. |
+| Europcar | Çalışıyor | "Firmada aç" doğrudan aynı arama sonucunu açar. |
+| Enterprise | Çalışıyor | "Firmada aç" doğrudan aynı arama sonucunu açar. |
+| Hertz | Kısmen | Sitede yalnızca birkaç ofis var: İstanbul, İstanbul Havalimanı, İzmir, Çorlu, Tekirdağ. |
+| Garenta | Çalışmıyor | Site otomatik istekleri bir doğrulama sayfasıyla engelliyor. |
+| Avis | Çalışmıyor | Aynı nedenle. |
+| Budget | Çalışmıyor | Aynı nedenle. |
+
+"Çalışıyor", 2026-12-20'de gerçek aramayla denendi demektir. Firmalar sitelerini değiştirdikçe bir kaynak bozulabilir; o zaman yalnızca o firma "Şu an alınamadı" diye görünür, diğerleri çalışmaya devam eder.
+
+## Fiyatlar hakkında
+
+- Gösterilen tutar, firmanın sitesinde herkese açık en düşük toplam fiyattır (çoğunlukla "şimdi öde" indirimi dahil). Firma indirimsiz fiyatı da veriyorsa üstü çizili gösterilir.
+- Kredi kartı, üyelik ya da kampanya koduyla açılan indirimler burada görünmez. Bu kodlar kişiye özel olduğu ve giriş gerektirdiği için okunamaz.
+- Depozito, muafiyet (hasar sorumluluğu), en düşük sürücü yaşı, ehliyet yılı, kilometre sınırı ve fiyata dahil olan ya da olmayan hizmetler firma sonuç sayfasında veriyorsa gösterilir; vermiyorsa "Firma göstermiyor" yazar.
+- Ek sigorta ve ek sürücü ücretleri firmaların bir sonraki rezervasyon adımında çıkar; şimdilik okunmuyor.
+
+## Nasıl kullanılır
+
+1. Alış ve iade yerini seçin. Havalimanları ve şehir içi konumlar ayrı listededir. Araç aynı yere iade edilir.
+2. Alış ve iade tarihini ve saatini seçin.
+3. **Fiyatları getir**'e basın. Her firmanın sonucu geldikçe listeye eklenir.
+4. Sol taraftaki **Filtrele ve sırala** bölümünden vites, yakıt, araç sınıfı ve firma seçin.
+5. Beğendiğiniz aracın **Firmada aç** düğmesine basın. Sixt ve Hertz'de düğme **Firmanın sitesini aç** olur ve ana sayfayı açar; aramayı orada bir kez daha yapmanız gerekir.
+
+Dil ve tema sağ üstten değiştirilir. Seçiminiz yalnızca tarayıcınızda saklanır.
+
+## Gizlilik
+
+- Çerez, analitik ve izleme kodu yok. Dil ve tema seçimi tarayıcınızın yerel depolamasında durur.
+- Arama yaptığınızda tarayıcınız yalnızca fiyat sunucusuna (Cloudflare Workers) seçtiğiniz konumu ve tarihleri gönderir. Sunucu bunları hiçbir yere kaydetmez.
+- Fiyat sunucusu şu adreslere istek atar: `www.sixt.com.tr`, `www.europcar.com.tr`, `www.enterprise.com.tr`, `www.hertz.com.tr`. Firmalar bir Cloudflare sunucusundan gelen arama görür; sizin IP adresinizi ve tarayıcı bilgilerinizi görmez.
+- **Firmada aç**'a bastığınızda doğrudan firmanın sitesine gidersiniz; oradan sonrası firmanın gizlilik koşullarına tabidir.
+- Sunucu yalnızca bu sitenin adresinden gelen istekleri kabul eder. Bu, tarayıcı dışı araçların sunucuyu kullanmasını tamamen engellemez; amaç sunucunun başka sitelerce kullanılmasını önlemektir.
+
+## Varsayımlar
+
+- Her şehir içi konum, firmanın o şehirdeki merkez şubesiyle sorgulanır. Başka bir şubedeki fiyat farklı olabilir; şube adı sonuçların üstünde yazar.
+- Farklı yere iade şimdilik yok.
+- Saatler Türkiye saatidir.
+
+## Kaynaktan derleme
+
+Node.js 22 gerekir.
+
+```bash
+npm ci
+npm run check
+```
+
+Fiyat sunucusunu ve siteyi yerelde çalıştırmak için iki ayrı terminalde:
+
+```bash
+npm run worker:dev
+```
+
+```bash
+npm run dev
+```
+
+Site `http://localhost:5173` adresinde açılır. Şube listesini firmaların sitesinden yenilemek için:
+
+```bash
+npm run locations:update
+```
+
+### Yayına alma
+
+`main`'e gelen her commit sonrası **Deploy** iş akışı çalışır: fiyat sunucusunu Cloudflare Workers'a, siteyi GitHub Pages'a yükler. Gerekenler:
+
+- Repo secret'ları: `CLOUDFLARE_API_TOKEN` ("Edit Cloudflare Workers" şablonuyla oluşturulan token) ve `CLOUDFLARE_ACCOUNT_ID`. Yoksa sunucu adımı uyarıyla atlanır.
+- Settings → Pages → Source: **GitHub Actions**.
+- İsteğe bağlı repo değişkeni `KIYAS_API_URL`: sunucu adresi otomatik bulunamazsa ya da başka bir adres kullanılacaksa.
+- Site başka bir adreste yayımlanacaksa `wrangler.toml`'daki `ALLOWED_ORIGINS`'e eklenir.
+
+## Lisans
+
+[GPLv3](LICENSE). Kıyas'ın firmalarla bir bağlantısı yoktur; marka adları yalnızca fiyatın hangi firmaya ait olduğunu göstermek için yazılır.

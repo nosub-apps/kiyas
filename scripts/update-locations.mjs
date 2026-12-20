@@ -1,0 +1,123 @@
+// Rebuilds data/locations.json from the firms' public branch lists.
+// Run: npm run locations:update  (needs network access to the firm sites)
+import { writeFileSync } from 'node:fs';
+import { AIRPORTS, HERTZ_AIRPORT_BY_NAME } from './turkey.mjs';
+import { airportBranchRank, airportOf, cityBranchRank, fold, looksLikeAirport, provinceOf } from './match.mjs';
+
+const UA =
+  'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
+
+async function getJson(url, init = {}) {
+  const res = await fetch(url, { ...init, headers: { 'User-Agent': UA, Accept: 'application/json', ...init.headers } });
+  if (!res.ok) throw new Error(`${url} -> ${res.status}`);
+  return res.json();
+}
+
+// Each loader returns { firm, ref, name, province, airport (IATA|null), isAirport }.
+function branch(firm, ref, name, province, flaggedAirport, lat, lon) {
+  const isAirport = Boolean(flaggedAirport) || looksLikeAirport(name);
+  return { firm, ref, name, province, isAirport, airport: isAirport ? airportOf(name, lat, lon, province) : null };
+}
+
+async function sixt() {
+  // The station endpoint only answers text searches, so ask for many short fragments.
+  const fragments = ['a', 'e', 'i', 'ı', 'o', 'u', 'ü', 'ö', 'an', 'ar', 'er', 'is', 'ha', 'ka', 'ma', 'sa', 'ta', 'de', 'ya', 'ko', 'me', 'si'];
+  const byId = new Map();
+  for (const q of fragments) {
+    const d = await getJson(`https://www.sixt.com.tr/station-list?city=${encodeURIComponent(q)}&loc=tr`);
+    for (const x of Object.values(d)) byId.set(x.station.id, x.station);
+  }
+  return [...byId.values()]
+    .filter((s) => fold(s.country) === 'turkiye' || fold(s.country) === 'turkey')
+    .map((s) => branch('sixt', { id: s.id, code: s.code, name: s.name, country: s.country }, s.name,
+      provinceOf(s.city, s.name), Boolean(s.airport), +s.latitude, +s.longitude));
+}
+
+async function europcar() {
+  const { data } = await getJson('https://ec-api.europcar.com.tr/api/Station');
+  return data
+    .filter((s) => s.isActive && s.stationGroup !== 'Geçici')
+    .filter((s) => +s.latitude > 35.8 && +s.latitude < 42.2 && +s.longitude > 25.6 && +s.longitude < 44.9)
+    .map((s) => branch('europcar', { id: s.id, name: s.name.trim() }, s.name.trim(),
+      provinceOf(s.city, s.name), s.stationGroup === 'Havaalanı', +s.latitude, +s.longitude));
+}
+
+async function enterprise() {
+  const { data } = await getJson('https://www.enterprise.com.tr/location/searchdomesticlocation?languageId=&isCaravan=false', {
+    headers: { 'X-Requested-With': 'XMLHttpRequest' },
+  });
+  return data.map((s) =>
+    branch('enterprise', { slug: s.value, name: s.text }, s.text, provinceOf(s.text), s.isAirportLocation, s.latitude, s.longitude),
+  );
+}
+
+async function hertz() {
+  const data = await getJson('https://www.hertz.com.tr/AjaxHandler.ashx?hCase=GetOffices');
+  return data.map((o) => {
+    const name = o.Value.replace(/\s+/g, ' ').trim();
+    const folded = fold(name);
+    const airport = HERTZ_AIRPORT_BY_NAME.find(([re]) => re.test(folded))?.[1] ?? null;
+    return { firm: 'hertz', ref: { id: String(o.Key), name }, name, province: provinceOf(name), airport, isAirport: Boolean(airport) };
+  });
+}
+
+function pick(branches, rank) {
+  return [...branches].sort((a, b) => rank(a.name) - rank(b.name) || a.name.localeCompare(b.name, 'tr'))[0];
+}
+
+function slug(text) {
+  return fold(text).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+async function main() {
+  const loaders = { sixt, europcar, enterprise, hertz };
+  const all = [];
+  for (const [firm, load] of Object.entries(loaders)) {
+    const list = await load();
+    console.log(`${firm}: ${list.length} sube`);
+    all.push(...list);
+  }
+
+  const locations = [];
+  for (const a of AIRPORTS) {
+    const branches = {};
+    for (const firm of Object.keys(loaders)) {
+      const candidates = all.filter((b) => b.firm === firm && b.airport === a.iata);
+      if (candidates.length) branches[firm] = pick(candidates, airportBranchRank).ref;
+    }
+    if (Object.keys(branches).length) {
+      locations.push({
+        id: a.iata.toLowerCase(),
+        kind: 'airport',
+        province: a.province,
+        name: { tr: `${a.tr} (${a.iata})`, en: `${a.en} (${a.iata})` },
+        branches,
+      });
+    }
+  }
+
+  const provinces = [...new Set(all.filter((b) => !b.isAirport && b.province).map((b) => b.province))];
+  for (const p of provinces.sort((x, y) => x.localeCompare(y, 'tr'))) {
+    const branches = {};
+    for (const firm of Object.keys(loaders)) {
+      const candidates = all.filter((b) => b.firm === firm && !b.isAirport && b.province === p);
+      if (candidates.length) branches[firm] = pick(candidates, cityBranchRank).ref;
+    }
+    locations.push({
+      id: `city-${slug(p)}`,
+      kind: 'city',
+      province: p,
+      name: { tr: `${p} şehir içi`, en: `${p.replace('İ', 'I')} city` },
+      branches,
+    });
+  }
+
+  const unmatched = all.filter((b) => (b.isAirport && !b.airport) || (!b.isAirport && !b.province)).map((b) => `${b.firm}: ${b.name}`);
+  if (unmatched.length) console.log('Eslesmeyen subeler:\n  ' + unmatched.join('\n  '));
+
+  const out = { updated: new Date().toISOString().slice(0, 10), locations };
+  writeFileSync(new URL('../data/locations.json', import.meta.url), JSON.stringify(out, null, 2) + '\n');
+  console.log(`${locations.length} konum yazildi`);
+}
+
+await main();

@@ -1,0 +1,7 @@
+name = "kiyas"
+main = "src/worker/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Only these origins get an answer. Local dev is allowed so that `npm run dev` works.
+ALLOWED_ORIGINS = "https://nosub-apps.github.io,http://localhost:5173,http://127.0.0.1:5173"

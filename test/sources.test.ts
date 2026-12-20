@@ -1,0 +1,128 @@
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { parseSixtOffers } from '../src/worker/sources/sixt';
+import { europcarOffers, europcarSearchUrl, parseEuropcarVehicles } from '../src/worker/sources/europcar';
+import { enterpriseSearchUrl, parseEnterpriseOffers } from '../src/worker/sources/enterprise';
+import { parseHertzOffers } from '../src/worker/sources/hertz';
+
+const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
+
+describe('sixt', () => {
+  const offers = parseSixtOffers(fixture('sixt-offerselect.html'));
+
+  it('reads every car on the offer page', () => {
+    expect(offers).toHaveLength(8);
+  });
+
+  it('reads price, discount, deposit and limits of a car', () => {
+    expect(offers[0]).toMatchObject({
+      firm: 'sixt',
+      model: 'Fiat Egea, Fiat Egea Sedan veya benzeri',
+      carClass: 'Orta · Sedan',
+      gear: 'manual',
+      fuel: 'diesel',
+      totalPrice: 5721,
+      listPrice: 10896,
+      deposit: 4500,
+      excess: 11500,
+      minDriverAge: 25,
+      minLicenseYears: 3,
+      mileage: { km: 3000, per: 'rental' },
+      urlNeedsNewSearch: true,
+    });
+  });
+
+  it('returns nothing for a page without offers', () => {
+    expect(parseSixtOffers('<html><body>Bakım</body></html>')).toEqual([]);
+  });
+});
+
+describe('europcar', () => {
+  it('reads the vehicle list from the page data', () => {
+    const props = parseEuropcarVehicles(fixture('europcar-vehicles.html'));
+    expect(props?.vehicles).toHaveLength(25);
+    const offers = europcarOffers(props!, 'https://example.test/');
+    expect(offers[0]).toMatchObject({
+      firm: 'europcar',
+      model: 'Toyota Corolla Otomatik veya Benzeri',
+      gear: 'automatic',
+      fuel: 'petrol',
+      totalPrice: 7425,
+      listPrice: 10023.77,
+      deposit: 4500,
+      minDriverAge: 23,
+      minLicenseYears: 2,
+      urlNeedsNewSearch: false,
+    });
+  });
+
+  it('reports a page without page data as changed', () => {
+    expect(parseEuropcarVehicles('<html></html>')).toBeNull();
+  });
+
+  it('packs the search into the id parameter the way the site does', async () => {
+    const url = await europcarSearchUrl('abc', '2027-01-10T10:00', '2027-01-13T10:00', new Uint8Array(16));
+    expect(url).toMatch(/^https:\/\/www\.europcar\.com\.tr\/rezervasyon\/araclar\?id=[A-Za-z0-9_-]+$/);
+    // Decrypt with Node to prove the round trip.
+    const { createDecipheriv } = await import('node:crypto');
+    const raw = Buffer.from(url.split('id=')[1].replace(/-/g, '+').replace(/_/g, '/'), 'base64');
+    const key = Buffer.from('2B7E151628AED2A6ABF7158809CF4F3CEF4359D8D580AA4F7F036D6F04FC6A94', 'hex');
+    const d = createDecipheriv('aes-256-cbc', key, raw.subarray(0, 16));
+    const plain = Buffer.concat([d.update(raw.subarray(16)), d.final()]).toString();
+    expect(JSON.parse(plain)).toEqual({
+      pickupLocation: 'abc',
+      pickupDateTime: '2027-01-10T10:00:00',
+      dropoffDateTime: '2027-01-13T10:00:00',
+    });
+  });
+});
+
+describe('enterprise', () => {
+  const offers = parseEnterpriseOffers(fixture('enterprise-results.html'), 'https://example.test/');
+
+  it('reads every priced car', () => {
+    expect(offers).toHaveLength(22);
+  });
+
+  it('reads price, provision, age and mileage', () => {
+    expect(offers[0]).toMatchObject({
+      firm: 'enterprise',
+      model: 'Hyundai i20 Benzinli Otomatik veya Benzeri',
+      carClass: 'Ekonomik',
+      gear: 'automatic',
+      fuel: 'unknown',
+      totalPrice: 5562,
+      listPrice: 7416,
+      deposit: 5000,
+      minDriverAge: 21,
+      minLicenseYears: 1,
+      mileage: { km: 500, per: 'day' },
+    });
+    expect(offers[0].notIncluded).toContain('Ek sürücü');
+  });
+
+  it('builds a search link that opens the same results', () => {
+    expect(enterpriseSearchUrl('taksim-arac-kiralama', '2027-01-10T10:00', '2027-01-13T10:00')).toBe(
+      'https://www.enterprise.com.tr/rezervasyon/arasonuc/taksim-arac-kiralama?dropOffLocation=taksim-arac-kiralama&start=2027-01-10T10:00&end=2027-01-13T10:00&age=&campaign',
+    );
+  });
+});
+
+describe('hertz', () => {
+  const offers = parseHertzOffers(fixture('hertz-vehicles.html'));
+
+  it('reads every car with its cover lists', () => {
+    expect(offers.length).toBeGreaterThan(5);
+    expect(offers[0]).toMatchObject({
+      firm: 'hertz',
+      model: 'RENAULT Symbol Joy veya benzeri',
+      carClass: 'Ekonomik Grup',
+      gear: 'manual',
+      fuel: 'petrol',
+      totalPrice: 4387.5,
+      listPrice: 6750,
+    });
+    expect(offers[0].included).toContain('Hasar güvence bedeli (Muafiyet uygulaması)');
+    expect(offers[0].notIncluded).toContain('Ek sürücü ücreti');
+  });
+});
