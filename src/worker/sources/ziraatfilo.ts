@@ -1,6 +1,5 @@
 import { emptyDetails, type FirmResult, type Fuel, type Gear, type Offer, type SearchQuery } from '../../shared/offer';
 import type { SourceTarget } from '../../shared/locations';
-import { localToUtcMillis } from '../../shared/query-time';
 import { httpsUrl } from '../html';
 import type { Source, SourceContext } from './source';
 import { BROWSER_UA } from './source';
@@ -67,6 +66,11 @@ export function parseZiraatVehicles(json: unknown): Offer[] {
   return offers;
 }
 
+/** The API reads the clock time as Turkish time and ignores the zone suffix, so the local time goes in as is. */
+export function ziraatDate(local: string): string {
+  return `${local}:00.000Z`;
+}
+
 export const ziraatfiloSource: Source = {
   firm: 'ziraatfilo',
   async search(query: SearchQuery, target: SourceTarget, ctx: SourceContext): Promise<FirmResult> {
@@ -79,8 +83,8 @@ export const ziraatfiloSource: Source = {
         pickOffice: branch.id,
         dropOffice: branch.id,
         dropAnotherOffice: false,
-        pickDate: new Date(localToUtcMillis(query.pickup)).toISOString(),
-        dropDate: new Date(localToUtcMillis(query.dropoff)).toISOString(),
+        pickDate: ziraatDate(query.pickup),
+        dropDate: ziraatDate(query.dropoff),
         usePromoCode: false,
         promoCode: null,
         currency: 'TRY',

@@ -5,7 +5,7 @@ import { parseSixtOffers } from '../src/worker/sources/sixt';
 import { europcarOffers, europcarSearchUrl, parseEuropcarVehicles } from '../src/worker/sources/europcar';
 import { enterpriseSearchUrl, parseEnterpriseOffers } from '../src/worker/sources/enterprise';
 import { parseHertzOffers } from '../src/worker/sources/hertz';
-import { parseZiraatVehicles } from '../src/worker/sources/ziraatfilo';
+import { parseZiraatVehicles, ziraatDate } from '../src/worker/sources/ziraatfilo';
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 
@@ -177,6 +177,10 @@ describe('ziraatfilo', () => {
   it('shows the undiscounted total when the firm gives a discount', () => {
     const [o] = parseZiraatVehicles({ data: [{ price: { total_price: 900, total_discount: 100 } }] });
     expect(o.listPrice).toBe(1000);
+  });
+
+  it('sends the Turkish clock time unchanged', () => {
+    expect(ziraatDate('2026-12-27T10:00')).toBe('2026-12-27T10:00:00.000Z');
   });
 
   it('returns nothing for an unexpected answer', () => {
