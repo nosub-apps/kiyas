@@ -201,6 +201,12 @@ input[type='date'] {
   font-size: 0.9rem;
 }
 
+.firm-link {
+  margin-top: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
 .firm-branch,
 .firm-detail {
   font-size: 0.8rem;

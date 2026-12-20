@@ -27,6 +27,11 @@
         "hertz": {
           "id": "78",
           "name": "İstanbul Havalimanı - (ISB50)"
+        },
+        "garenta": {
+          "branchId": "30e4350a-84e2-47de-afb0-a1347454080e",
+          "locationId": "0661ed1e-48d2-428a-6535-08dd394ce1b3",
+          "name": "İstanbul Havalimanı"
         }
       }
     },
@@ -52,6 +57,11 @@
         "enterprise": {
           "slug": "sabiha-gokcen-havalimani-arac-kiralama",
           "name": "İstanbul Sabiha Gökçen Havalimanı (SAW)"
+        },
+        "garenta": {
+          "branchId": "63a5fbea-c454-49ce-abde-253335d9275d",
+          "locationId": "8d272132-0ac9-4c06-6537-08dd394ce1b3",
+          "name": "İstanbul Sabiha Gökçen Havalimanı"
         }
       }
     },
@@ -77,6 +87,11 @@
         "enterprise": {
           "slug": "ankara-esenboga-havalimani-arac-kiralama",
           "name": "Ankara İç Hatlar (ESB)"
+        },
+        "garenta": {
+          "branchId": "f90006d7-c77f-4589-9a9a-4fe3123a1123",
+          "locationId": "e208de65-f7f7-4414-6524-08dd394ce1b3",
+          "name": "Ankara Esenboğa Havalimanı"
         }
       }
     },
@@ -106,6 +121,11 @@
         "hertz": {
           "id": "13",
           "name": "İzmir Havalimanı - İç Hatlar (IZM50)"
+        },
+        "garenta": {
+          "branchId": "9a26d34d-384f-4311-885f-a3e6b64f7fda",
+          "locationId": "ca4d6321-e276-43d8-cce1-08dd394d6572",
+          "name": "İzmir Adnan Menderes Havalimanı"
         }
       }
     },
@@ -179,6 +199,11 @@
         "hertz": {
           "id": "4",
           "name": "Adana Havalimanı (ADA52)"
+        },
+        "garenta": {
+          "branchId": "2b26888e-f2f2-4296-b12e-44e2436a162e",
+          "locationId": "c1fe8d02-b9e7-4dfe-cce1-08df4bb83df9",
+          "name": "Çukurova Havalimanı"
         }
       }
     },
@@ -204,6 +229,11 @@
         "enterprise": {
           "slug": "dalaman-havalimani-arac-kiralama",
           "name": "Muğla Dalaman Havalimanı (DLM)"
+        },
+        "garenta": {
+          "branchId": "679da30a-c74d-460d-b0dc-4ec61001b848",
+          "locationId": "da3f5b02-fd8c-43ea-ccd6-08dd394d6572",
+          "name": "Muğla Dalaman Havalimanı"
         }
       }
     },
@@ -229,6 +259,11 @@
         "enterprise": {
           "slug": "bodrum-havalimani-arac-kiralama",
           "name": "Muğla Bodrum Havalimanı İç Hatlar (BJV)"
+        },
+        "garenta": {
+          "branchId": "465f792a-a04b-46f8-b6ac-5f6c58c5ab2a",
+          "locationId": "ec846cf9-fd98-4f52-6544-08dd394ce1b3",
+          "name": "Muğla Bodrum Milas Havalimanı"
         }
       }
     },
@@ -254,6 +289,11 @@
         "enterprise": {
           "slug": "gaziantep-havalimani-ic-hatlar-arac-kiralama",
           "name": "Gaziantep İç Hatlar (GZT)"
+        },
+        "garenta": {
+          "branchId": "09c8b0ec-e882-4cd3-afa0-9478f7c6d81b",
+          "locationId": "5ffccdc1-4d9b-4510-6531-08dd394ce1b3",
+          "name": "Gaziantep Havalimanı"
         }
       }
     },
@@ -279,6 +319,11 @@
         "enterprise": {
           "slug": "trabzon-havalimani-arac-kiralama",
           "name": "Trabzon Havalimanı (TZX)"
+        },
+        "garenta": {
+          "branchId": "eb3b175f-fcad-46ea-ba9a-3a3ac1121e7f",
+          "locationId": "e3079428-1189-4279-652e-08dd394ce1b3",
+          "name": "Trabzon Havalimanı"
         }
       }
     },
@@ -304,6 +349,11 @@
         "enterprise": {
           "slug": "kayseri-havalimani-arac-kiralama",
           "name": "Kayseri Havalimanı (ASR)"
+        },
+        "garenta": {
+          "branchId": "aa379038-1e1c-4410-a0bb-d0f4a1ea247e",
+          "locationId": "6750df5a-8320-4b61-653d-08dd394ce1b3",
+          "name": "Kayseri Havalimanı"
         }
       }
     },
@@ -324,6 +374,11 @@
         },
         "europcar": {
           "id": "dtPrt4CQtmADAfavhcjqNVY58LHFWpyNoNL_tiiyk8jFqTATRZp5tmhDvPiBIzxg",
+          "name": "Diyarbakır Havalimanı"
+        },
+        "garenta": {
+          "branchId": "bc926975-1a01-4846-9139-fc2864e17be4",
+          "locationId": "95b93919-c5a8-4614-94b9-08dec53adc98",
           "name": "Diyarbakır Havalimanı"
         }
       }
@@ -350,6 +405,11 @@
         "enterprise": {
           "slug": "erzurum-havalimani-arac-kiralama",
           "name": "Erzurum Havalimanı (ERZ)"
+        },
+        "garenta": {
+          "branchId": "e3dd37ce-707e-48e1-9d44-04b2c4930dd0",
+          "locationId": "2771ac71-ca1c-4bd6-4df3-08dd394b463d",
+          "name": "Erzurum Havalimanı"
         }
       }
     },
@@ -375,6 +435,11 @@
         "enterprise": {
           "slug": "malatya-havalimani-arac-kiralama",
           "name": "Malatya Havalimanı (MLX)"
+        },
+        "garenta": {
+          "branchId": "c997872c-954a-41f6-a18f-73b586e674ea",
+          "locationId": "0ea5f5f9-3a02-4e5b-704c-08ddfc004e43",
+          "name": "Malatya Havalimanı"
         }
       }
     },
@@ -395,6 +460,11 @@
         },
         "europcar": {
           "id": "6RTnnrErQoNgfNI7m6-y7nApRZk0fmmEYDf5u4pAaID-aGtkD9c8ufAm0l4rWY2U",
+          "name": "Mardin Havalimanı"
+        },
+        "garenta": {
+          "branchId": "bddf6c0b-e3eb-43ce-8a7b-2c9426a9efe1",
+          "locationId": "bbe021cf-5985-436e-6523-08dd394ce1b3",
           "name": "Mardin Havalimanı"
         }
       }
@@ -421,6 +491,11 @@
         "enterprise": {
           "slug": "samsun-havalimani-arac-kiralama",
           "name": "Samsun Havalimanı (SZF)"
+        },
+        "garenta": {
+          "branchId": "995a1718-eb34-40bb-8195-aefa67fe932b",
+          "locationId": "0453638e-0487-45f2-653f-08dd394ce1b3",
+          "name": "Samsun Havalimanı"
         }
       }
     },
@@ -442,6 +517,11 @@
         "enterprise": {
           "slug": "van-havalimani-arac-kiralama",
           "name": "Van Havalimanı (VAN)"
+        },
+        "garenta": {
+          "branchId": "7cb95705-35af-48c6-aec2-782ca7ae3752",
+          "locationId": "d95e8a22-7a3c-4e6a-f97a-08df4edabc14",
+          "name": "Van Havalimanı"
         }
       }
     },
@@ -467,6 +547,11 @@
         "enterprise": {
           "slug": "sanliurfa-havalimani-arac-kiralama",
           "name": "Şanlıurfa Havalimanı (GNY)"
+        },
+        "garenta": {
+          "branchId": "5063f1a7-ca4e-47a1-bb30-dd23c51e7583",
+          "locationId": "d2980375-c2c6-40e0-653c-08dd394ce1b3",
+          "name": "Şanlıurfa Havalimanı"
         }
       }
     },
@@ -486,6 +571,11 @@
         "enterprise": {
           "slug": "konya-havalimani-arac-kiralama",
           "name": "Konya Havalimanı (karşılama) (KYA)"
+        },
+        "garenta": {
+          "branchId": "a173eb80-2e9f-49ee-8a5d-f4f7eee34e3d",
+          "locationId": "e5699263-9bfe-4fe8-869e-08ddb31bc374",
+          "name": "Konya Havalimanı"
         }
       }
     },
@@ -505,6 +595,11 @@
         "enterprise": {
           "slug": "nevsehir-havalimani-arac-kiralama",
           "name": "Nevşehir Havalimanı (NAV)"
+        },
+        "garenta": {
+          "branchId": "47ff3213-4281-4b4f-80c8-7ccf267d7dc9",
+          "locationId": "25c5b9bd-83d7-4788-ccd9-08dd394d6572",
+          "name": "Nevşehir Kapadokya Havalimanı"
         }
       }
     },
@@ -524,6 +619,11 @@
         "enterprise": {
           "slug": "hatay-havalimani-arac-kiralama",
           "name": "Hatay Havalimanı (HTY)"
+        },
+        "garenta": {
+          "branchId": "7c328543-f5be-443b-8618-da3b13ea5b8c",
+          "locationId": "8a7246fa-b628-49be-7ec0-08de8e5e9d4b",
+          "name": "Hatay Havalimanı"
         }
       }
     },
@@ -562,6 +662,11 @@
         "enterprise": {
           "slug": "erzincan-arac-kiralama",
           "name": "Erzincan Havalimanı (karşılama)"
+        },
+        "garenta": {
+          "branchId": "2b92cb61-131e-4e21-a313-413500517c5a",
+          "locationId": "283b9ef4-88b2-4ca9-c3d8-08de18768ff3",
+          "name": "Erzincan Havalimanı"
         }
       }
     },
@@ -600,6 +705,11 @@
         "enterprise": {
           "slug": "balikesir-edremit-havalimani-arac-kiralama",
           "name": "Balıkesir Edremit Havalimanı"
+        },
+        "garenta": {
+          "branchId": "9fd23ae4-9c2b-459b-aaf2-3263f0b63dad",
+          "locationId": "08e35fb8-e3c6-4f07-654a-08dd394ce1b3",
+          "name": "Balıkesir Edremit Havalimanı (Karşılama)"
         }
       }
     },
@@ -649,6 +759,11 @@
         "enterprise": {
           "slug": "ordu-havalimani-arac-kiralama",
           "name": "Ordu Giresun Havalimanı (OGU)"
+        },
+        "garenta": {
+          "branchId": "8246c8c3-998d-4528-bb6a-97074d41c867",
+          "locationId": "e88ebd18-a0a8-47d7-8a6d-08ded77fcc80",
+          "name": "Ordu Giresun Havalimanı"
         }
       }
     },
@@ -698,6 +813,11 @@
         "europcar": {
           "id": "glohCWJHUUba4goc8cx1iRVOZHyuF6oeI1UhafowZSrxJ4-XhtsMZiIPx50MDnQY",
           "name": "Batman Havalimanı"
+        },
+        "garenta": {
+          "branchId": "a89a6fe5-ee1e-4162-8998-71e92bfb41be",
+          "locationId": "c96ca468-2021-4514-6515-08dd394ce1b3",
+          "name": "Batman Havalimanı"
         }
       }
     },
@@ -728,6 +848,11 @@
         "europcar": {
           "id": "gCmQKqVR3Z3nyIGKQAm2Ar9Q9Fz6SPNqO6ypT3Ap7gxGNWMrsBiy_LhGDIja1JBo",
           "name": "Kars Havalimanı"
+        },
+        "garenta": {
+          "branchId": "2ccc93ee-28aa-4fba-af3b-903046f3a349",
+          "locationId": "6f2564af-d4fe-4975-d8df-08de4cf5285f",
+          "name": "Kars Havalimanı"
         }
       }
     },
@@ -742,6 +867,11 @@
       "branches": {
         "europcar": {
           "id": "vCa7p-wRdE0jtQxw6t9MWFL022n1SXdbmFjCeQxU_yRAYN2OrANs3Z1-KUnv3hBn",
+          "name": "Muş Havalimanı"
+        },
+        "garenta": {
+          "branchId": "cce253c1-23b0-42bd-9bf0-6c4b15242e31",
+          "locationId": "150f1859-3711-4a9d-b979-08dd40597a52",
           "name": "Muş Havalimanı"
         }
       }
@@ -783,6 +913,11 @@
         "enterprise": {
           "slug": "adana-sehir-merkezi",
           "name": "Adana Şehir Merkezi"
+        },
+        "garenta": {
+          "branchId": "aae1263b-afe1-4b64-b27d-3d2f7f0073df",
+          "locationId": "a2ae3120-15c5-44e9-cce0-08df4bb83df9",
+          "name": "Adana Şehir"
         }
       }
     },
@@ -808,6 +943,11 @@
         "enterprise": {
           "slug": "ankara-balgat-arac-kiralama",
           "name": "Ankara Balgat Şehir Merkezi"
+        },
+        "garenta": {
+          "branchId": "0dec6706-1a6d-43cc-984b-37451ca446cd",
+          "locationId": "38361819-368b-474e-652d-08dd394ce1b3",
+          "name": "Ankara Atlantis AVM"
         }
       }
     },
@@ -827,6 +967,11 @@
         "enterprise": {
           "slug": "alanya-arac-kiralama",
           "name": "Antalya Alanya"
+        },
+        "garenta": {
+          "branchId": "431fa4b9-0fd3-4ed2-96b7-2af6603eddd4",
+          "locationId": "569e7ac5-1180-47c1-7c05-08dec5681a9d",
+          "name": "Alanya Şehir"
         }
       }
     },
@@ -846,6 +991,11 @@
         "enterprise": {
           "slug": "aydin-merkez-arac-kiralama",
           "name": "Aydın Merkez"
+        },
+        "garenta": {
+          "branchId": "6bf6b119-b4a0-44b3-b64f-1b28a4460292",
+          "locationId": "ed087d57-acf3-40a0-ccde-08dd394d6572",
+          "name": "Aydın Şehir"
         }
       }
     },
@@ -867,6 +1017,11 @@
         "enterprise": {
           "slug": "balikesir-ayvalik-arac-kiralama",
           "name": "Balıkesir Ayvalık"
+        },
+        "garenta": {
+          "branchId": "9fd23ae4-9c2b-459b-aaf2-3263f0b63dad",
+          "locationId": "1d0d04a0-d4ed-4530-6546-08dd394ce1b3",
+          "name": "Balıkesir Edremit Şehir"
         }
       }
     },
@@ -907,6 +1062,11 @@
         "enterprise": {
           "slug": "bursa-nilufer-arac-kiralama",
           "name": "Bursa Nilüfer"
+        },
+        "garenta": {
+          "branchId": "c2833731-0cba-40d8-aa9a-dc8b2269f0d6",
+          "locationId": "415d4f87-919e-462d-817d-08dd41c1c474",
+          "name": "Bursa Mudanya (Budo İskele)"
         }
       }
     },
@@ -926,6 +1086,11 @@
         "enterprise": {
           "slug": "canakkale-merkez-arac-kiralama",
           "name": "Çanakkale Merkez"
+        },
+        "garenta": {
+          "branchId": "0f4220f8-9bed-4e59-9908-fb3b1b5ba312",
+          "locationId": "d6186815-4783-4bd9-6532-08dd394ce1b3",
+          "name": "Çanakkale Şehir"
         }
       }
     },
@@ -951,6 +1116,11 @@
         "enterprise": {
           "slug": "denizli-merkez-arac-kiralama",
           "name": "Denizli Merkez"
+        },
+        "garenta": {
+          "branchId": "c89e1261-284d-478c-a914-fb1e3c283bde",
+          "locationId": "f186e3d7-092e-4be6-6519-08dd394ce1b3",
+          "name": "Denizli Şehir"
         }
       }
     },
@@ -966,6 +1136,11 @@
         "enterprise": {
           "slug": "elazig-merkez-arac-kiralama",
           "name": "Elazığ Elysium Park Avm"
+        },
+        "garenta": {
+          "branchId": "18e89cf5-a1ed-4d72-9fa6-abdfe4273c8c",
+          "locationId": "9c8675cd-16ab-4e25-09f5-08ddeabcbe58",
+          "name": "Elazığ Şehir"
         }
       }
     },
@@ -985,6 +1160,11 @@
         "enterprise": {
           "slug": "erzincan-merkez-arac-kiralama",
           "name": "Erzincan Merkez"
+        },
+        "garenta": {
+          "branchId": "b9d0f709-44a0-444a-a5e9-d9f38bed1428",
+          "locationId": "18eaa1a6-6439-4281-49ff-08ddafbe2cdc",
+          "name": "Erzincan Şehir"
         }
       }
     },
@@ -1000,6 +1180,11 @@
         "enterprise": {
           "slug": "erzurum-merkez-arac-kiralama",
           "name": "Erzurum Merkez"
+        },
+        "garenta": {
+          "branchId": "ab6fd346-9e98-41c5-9fa9-1872fc5f80a5",
+          "locationId": "23286abc-8c84-4393-6547-08dd394ce1b3",
+          "name": "Erzurum Şehir"
         }
       }
     },
@@ -1025,6 +1210,11 @@
         "enterprise": {
           "slug": "eskisehir-merkez-arac-kiralama",
           "name": "Eskişehir Merkez"
+        },
+        "garenta": {
+          "branchId": "d8fe7ab2-8459-467a-83f4-88ad6ca3f9fd",
+          "locationId": "13d6e93c-f74f-4437-e9c3-08dee1a8b41d",
+          "name": "Eskişehir"
         }
       }
     },
@@ -1040,6 +1230,11 @@
         "enterprise": {
           "slug": "gaziantep-merkez-arac-kiralama",
           "name": "Gaziantep Merkez"
+        },
+        "garenta": {
+          "branchId": "9ea4938e-fe1d-4e08-a18d-69d399ab87ec",
+          "locationId": "02adb41a-c833-409b-653e-08dd394ce1b3",
+          "name": "Gaziantep Şehir"
         }
       }
     },
@@ -1059,6 +1254,11 @@
         "enterprise": {
           "slug": "iskenderun-merkez-arac-kiralama",
           "name": "Hatay, İskenderun Merkez"
+        },
+        "garenta": {
+          "branchId": "d1f5a794-8023-41d4-8bb9-7e3af6f5e17e",
+          "locationId": "de00d446-e944-497c-44fb-08dd7b62967a",
+          "name": "Hatay Antakya Şehir"
         }
       }
     },
@@ -1088,6 +1288,11 @@
         "hertz": {
           "id": "43",
           "name": "İstanbul Maltepe Şubesi (IST66)"
+        },
+        "garenta": {
+          "branchId": "a3b5fe6b-e387-4dd4-8e27-73493e1f0eab",
+          "locationId": "65854052-002d-4b8a-6541-08dd394ce1b3",
+          "name": "İstanbul Taksim"
         }
       }
     },
@@ -1109,6 +1314,11 @@
         "enterprise": {
           "slug": "izmir-alsancak-arac-kiralama",
           "name": "İzmir Alsancak"
+        },
+        "garenta": {
+          "branchId": "740e671c-4894-4613-aba9-ee8eb83bfd57",
+          "locationId": "57ed0509-6454-40f5-ccd2-08dd394d6572",
+          "name": "İzmir Karşıyaka Şehir"
         }
       }
     },
@@ -1124,6 +1334,11 @@
         "enterprise": {
           "slug": "kahramanmaras-merkez-arac-kiralama",
           "name": "Kahramanmaraş Merkez"
+        },
+        "garenta": {
+          "branchId": "03ca2dd7-1167-43bd-8c18-c2d3c4fcb798",
+          "locationId": "8cad814a-bdb3-46d8-651f-08dd394ce1b3",
+          "name": "Kahramanmaraş Şehir"
         }
       }
     },
@@ -1139,6 +1354,11 @@
         "europcar": {
           "id": "XLtpFdwA1b_EigmKwDq5rMIMC4JDX5LnyJGSGnpKnLBXB5jHIg1kooAYwDwuYmnl",
           "name": "Kars"
+        },
+        "garenta": {
+          "branchId": "02ad0744-da9e-4b31-899c-b1ab6685e5bb",
+          "locationId": "019fad97-a919-429e-6a40-08de62218420",
+          "name": "Kars Şehir"
         }
       }
     },
@@ -1179,6 +1399,11 @@
         "enterprise": {
           "slug": "izmit-arac-kiralama",
           "name": "Kocaeli İzmit Şehir Merkezi"
+        },
+        "garenta": {
+          "branchId": "d443ddc4-23eb-43cf-9e04-3f3f9c63820e",
+          "locationId": "fb0b83b8-97e4-4506-6520-08dd394ce1b3",
+          "name": "Kocaeli Gebze Şehir"
         }
       }
     },
@@ -1198,6 +1423,11 @@
         "enterprise": {
           "slug": "konya-merkez-arac-kiralama",
           "name": "Konya Kentplaza AVM"
+        },
+        "garenta": {
+          "branchId": "fc6a5c4f-25d0-4ac3-8b80-ec8ff40ee0b9",
+          "locationId": "5c6176a7-716e-44a9-6526-08dd394ce1b3",
+          "name": "Konya Enntepe Mall Office AVM"
         }
       }
     },
@@ -1223,6 +1453,11 @@
         "enterprise": {
           "slug": "malatya-park-avm-arac-kiralama",
           "name": "MalatyaPark AVM"
+        },
+        "garenta": {
+          "branchId": "74bb37e8-a954-43e0-bb60-7423142631aa",
+          "locationId": "e8f20903-b1dc-4993-a74d-08de11657a05",
+          "name": "Malatya Şehir"
         }
       }
     },
@@ -1238,6 +1473,11 @@
         "enterprise": {
           "slug": "manisa-arac-kiralama",
           "name": "Manisa Şehir Merkezi"
+        },
+        "garenta": {
+          "branchId": "6463a0bb-34cf-4b5e-b3d5-8bb1d9839b05",
+          "locationId": "6f522536-23bb-4b28-6c0f-08de2b329f58",
+          "name": "Manisa Şehir"
         }
       }
     },
@@ -1263,6 +1503,11 @@
         "enterprise": {
           "slug": "mersin-sehir-arac-kiralama",
           "name": "Mersin Şehir"
+        },
+        "garenta": {
+          "branchId": "cfa3d6f0-d26d-427a-8c68-5a5e7fff7cdb",
+          "locationId": "2b3b6180-d6a1-4200-c8d9-08df0caecd8c",
+          "name": "Mersin Şehir"
         }
       }
     },
@@ -1282,6 +1527,11 @@
         "enterprise": {
           "slug": "bodrum-merkez-arac-kiralama",
           "name": "Muğla Bodrum Şehir Merkezi"
+        },
+        "garenta": {
+          "branchId": "f9c906e8-3e75-44ba-9134-23ddd8e66dbd",
+          "locationId": "bc4776a3-74b6-4850-654d-08dd394ce1b3",
+          "name": "Muğla Bodrum Şehir"
         }
       }
     },
@@ -1297,6 +1547,11 @@
         "europcar": {
           "id": "4tPoWhzlYv0x-8WTRJ8PX8oPpWWJUy_1BGcrUUcOGrmW0ww6yhQpS5R8zNlAdkr7",
           "name": "Muş"
+        },
+        "garenta": {
+          "branchId": "bdddf25f-a5a0-425f-a9c3-ab7231d3bbdb",
+          "locationId": "3c6e4ee3-6c44-4b9f-6527-08dd394ce1b3",
+          "name": "Muş Şehir"
         }
       }
     },
@@ -1352,6 +1607,11 @@
         "enterprise": {
           "slug": "sakarya-merkez-arac-kiralama",
           "name": "Adapazarı Merkez"
+        },
+        "garenta": {
+          "branchId": "260a84d1-639e-48af-879a-19508968f2fe",
+          "locationId": "56b5deca-2fec-4b39-032f-08dd4a630fa7",
+          "name": "Sakarya Hilloria AVM"
         }
       }
     },
@@ -1411,6 +1671,11 @@
         "europcar": {
           "id": "dKlvgJCDwtPSAeJPU3p7h8ihECKdSv41mwbYRFHoNkSq90pxu4vJmXuycxiXOXX9",
           "name": "Şanlıurfa Şehir"
+        },
+        "garenta": {
+          "branchId": "b6d32183-18f2-478c-b500-e1e7ab490c25",
+          "locationId": "e5c37308-ffea-47bf-ccd5-08dd394d6572",
+          "name": "Şanlıurfa Şehir"
         }
       }
     },
@@ -1436,6 +1701,11 @@
         "hertz": {
           "id": "28",
           "name": "Çorlu Tekirdag (CRL60)"
+        },
+        "garenta": {
+          "branchId": "ee1c20b3-3628-4a2d-a0d7-6650b78cfc27",
+          "locationId": "f9029878-ce0f-4cf2-4def-08dd394b463d",
+          "name": "Tekirdağ Çerkezköy Şehir"
         }
       }
     },
@@ -1472,6 +1742,11 @@
         "enterprise": {
           "slug": "yalova-merkez-arac-kiralama",
           "name": "Yalova Merkez"
+        },
+        "garenta": {
+          "branchId": "007ff55b-48ee-4e2d-93c8-7e5ac8a788b9",
+          "locationId": "0527aaf3-1eef-4bd0-6549-08dd394ce1b3",
+          "name": "Yalova Şehir"
         }
       }
     }

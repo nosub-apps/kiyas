@@ -2,6 +2,13 @@
 
 Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/), sürüm numaraları [SemVer](https://semver.org/lang/tr/).
 
+## [Yayımlanmadı]
+
+### Eklenenler
+
+- Garenta: aynı aramayı Garenta'nın sitesinde açan bağlantı (fiyatı okunamıyor).
+- Avis ve Budget satırında firmanın sitesine bağlantı.
+
 ## [0.1.0] - 2026-12-20
 
 ### Eklenenler
@@ -14,5 +21,5 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/), sürüm numa
 
 ### Bilinen eksikler
 
-- Garenta, Avis ve Budget desteklenmiyor: siteleri otomatik istekleri doğrulama sayfasıyla engelliyor.
+- Garenta, Avis ve Budget'ın fiyatları okunamıyor: siteleri otomatik istekleri doğrulama sayfasıyla engelliyor.
 - Hertz yalnızca 5 konumda (İstanbul, İstanbul Havalimanı, İzmir, Çorlu, Tekirdağ).

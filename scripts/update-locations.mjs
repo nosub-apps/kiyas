@@ -1,6 +1,6 @@
 // Rebuilds data/locations.json from the firms' public branch lists.
 // Run: npm run locations:update  (needs network access to the firm sites)
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { AIRPORTS, HERTZ_AIRPORT_BY_NAME } from './turkey.mjs';
 import { airportBranchRank, airportOf, cityBranchRank, fold, looksLikeAirport, provinceOf } from './match.mjs';
 
@@ -61,6 +61,16 @@ async function hertz() {
   });
 }
 
+// Garenta's API rejects scripted requests, so its list comes from a snapshot taken in a browser.
+// Garenta is only linked to, never queried; it never creates a location on its own.
+function garenta() {
+  const snap = JSON.parse(readFileSync(new URL('../data/snapshots/garenta-branches.json', import.meta.url), 'utf8'));
+  return snap.branches.map(([branchId, locationId, rawName, iata, citySlug, lat, lon]) => {
+    const name = rawName.trim();
+    return branch('garenta', { branchId, locationId, name }, name, provinceOf(citySlug, name), Boolean(iata), lat, lon);
+  });
+}
+
 function pick(branches, rank) {
   return [...branches].sort((a, b) => rank(a.name) - rank(b.name) || a.name.localeCompare(b.name, 'tr'))[0];
 }
@@ -77,15 +87,18 @@ async function main() {
     console.log(`${firm}: ${list.length} sube`);
     all.push(...list);
   }
+  const linked = garenta();
+  console.log(`garenta: ${linked.length} sube (anlik goruntu)`);
+  const firms = [...Object.keys(loaders), 'garenta'];
 
   const locations = [];
   for (const a of AIRPORTS) {
     const branches = {};
-    for (const firm of Object.keys(loaders)) {
-      const candidates = all.filter((b) => b.firm === firm && b.airport === a.iata);
+    for (const firm of firms) {
+      const candidates = [...all, ...linked].filter((b) => b.firm === firm && b.airport === a.iata);
       if (candidates.length) branches[firm] = pick(candidates, airportBranchRank).ref;
     }
-    if (Object.keys(branches).length) {
+    if (Object.keys(branches).some((f) => f !== 'garenta')) {
       locations.push({
         id: a.iata.toLowerCase(),
         kind: 'airport',
@@ -99,9 +112,11 @@ async function main() {
   const provinces = [...new Set(all.filter((b) => !b.isAirport && b.province).map((b) => b.province))];
   for (const p of provinces.sort((x, y) => x.localeCompare(y, 'tr'))) {
     const branches = {};
-    for (const firm of Object.keys(loaders)) {
-      const candidates = all.filter((b) => b.firm === firm && !b.isAirport && b.province === p);
-      if (candidates.length) branches[firm] = pick(candidates, cityBranchRank).ref;
+    for (const firm of firms) {
+      const candidates = [...all, ...linked].filter((b) => b.firm === firm && !b.isAirport && b.province === p);
+      // "<İl> Şehir" is the firm's own name for its main in-town branch.
+      const rank = (name) => cityBranchRank(name) - (fold(name) === fold(`${p} şehir`) ? 1 : 0);
+      if (candidates.length) branches[firm] = pick(candidates, rank).ref;
     }
     locations.push({
       id: `city-${slug(p)}`,
@@ -112,7 +127,7 @@ async function main() {
     });
   }
 
-  const unmatched = all.filter((b) => (b.isAirport && !b.airport) || (!b.isAirport && !b.province)).map((b) => `${b.firm}: ${b.name}`);
+  const unmatched = [...all, ...linked].filter((b) => (b.isAirport && !b.airport) || (!b.isAirport && !b.province)).map((b) => `${b.firm}: ${b.name}`);
   if (unmatched.length) console.log('Eslesmeyen subeler:\n  ' + unmatched.join('\n  '));
 
   const out = { updated: new Date().toISOString().slice(0, 10), locations };

@@ -1,4 +1,5 @@
 import { FIRMS, UNSUPPORTED_FIRMS, firmName } from '../shared/firms';
+import { GARENTA_WEBSITE, garentaSearchUrl } from '../shared/garenta';
 import { branchName, findLocation, LOCATIONS } from '../shared/locations';
 import type { FirmId, FirmResult, Offer, SearchQuery } from '../shared/offer';
 import { validateQuery } from '../shared/query-time';
@@ -231,6 +232,25 @@ export function startApp(root: HTMLElement): void {
         detail ? el('span', { class: 'firm-detail' }, detail) : null,
       );
     });
+    const garentaBranch = location?.branches.garenta;
+    const garenta = el(
+      'li',
+      { class: 'firm-row tone-muted' },
+      el('span', { class: 'firm-name' }, 'Garenta'),
+      el('span', { class: 'firm-state' }, garentaBranch || !location ? t('firm.linkOnly') : t('firm.no-branch')),
+      garentaBranch ? el('span', { class: 'firm-branch' }, t('firm.branch', { name: garentaBranch.name })) : null,
+      el('span', { class: 'firm-detail' }, t('firm.linkOnlyReason')),
+      el(
+        'a',
+        {
+          class: 'firm-link',
+          href: garentaBranch && state.searched ? garentaSearchUrl(garentaBranch, state.searched) : GARENTA_WEBSITE,
+          target: '_blank',
+          rel: 'noopener noreferrer',
+        },
+        garentaBranch ? t('firm.openSearch', { firm: 'Garenta' }) : t('firm.openSite', { firm: 'Garenta' }),
+      ),
+    );
     const unsupported = UNSUPPORTED_FIRMS.map((f) =>
       el(
         'li',
@@ -238,9 +258,10 @@ export function startApp(root: HTMLElement): void {
         el('span', { class: 'firm-name' }, f.name),
         el('span', { class: 'firm-state' }, t('firm.unsupported')),
         el('span', { class: 'firm-detail' }, t('firm.unsupportedReason')),
+        el('a', { class: 'firm-link', href: f.website, target: '_blank', rel: 'noopener noreferrer' }, t('firm.openSite', { firm: f.name })),
       ),
     );
-    return el('section', { class: 'card firm-status', 'aria-live': 'polite' }, el('ul', {}, rows, unsupported));
+    return el('section', { class: 'card firm-status', 'aria-live': 'polite' }, el('ul', {}, rows, garenta, unsupported));
   }
 
   function allOffers(): Offer[] {

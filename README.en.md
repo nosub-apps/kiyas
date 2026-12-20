@@ -14,8 +14,8 @@ It's free, has no ads and needs no account. Your searches are not stored.
 | Europcar | Working | "Open at the firm" takes you straight to the same search. |
 | Enterprise | Working | "Open at the firm" takes you straight to the same search. |
 | Hertz | Partly | Its site lists only a few offices: Istanbul, Istanbul Airport, Izmir, Çorlu, Tekirdağ. |
-| Garenta | Not working | Its site blocks automated requests with a verification page. |
-| Avis | Not working | Same reason. |
+| Garenta | Link | Its prices can't be read (its API blocks automated requests), but **Open this search at Garenta** opens Garenta's results for the same place and dates. |
+| Avis | Not working | Its site blocks automated requests with a verification page; a link to its site is shown. |
 | Budget | Not working | Same reason. |
 
 "Working" means it was tested with a real search on 20 Dec 2026. Companies change their sites, so a source can break. When that happens only that company shows "Not available right now"; the rest keep working.

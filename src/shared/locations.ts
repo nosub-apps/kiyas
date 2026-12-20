@@ -5,6 +5,7 @@ export interface SixtBranch { id: string; code: string; name: string; country: s
 export interface EuropcarBranch { id: string; name: string }
 export interface EnterpriseBranch { slug: string; name: string }
 export interface HertzBranch { id: string; name: string }
+export interface GarentaBranch { branchId: string; locationId: string; name: string }
 
 export interface Location {
   id: string;
@@ -16,6 +17,7 @@ export interface Location {
     europcar?: EuropcarBranch;
     enterprise?: EnterpriseBranch;
     hertz?: HertzBranch;
+    garenta?: GarentaBranch;
   };
 }
 

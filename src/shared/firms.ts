@@ -14,9 +14,8 @@ export const FIRMS: FirmInfo[] = [
   { id: 'hertz', name: 'Hertz', website: 'https://www.hertz.com.tr/' },
 ];
 
-/** Firms whose search could not be read yet; the site lists them with the reason. */
+/** Firms whose prices can't be read because their sites block automated requests. */
 export const UNSUPPORTED_FIRMS = [
-  { name: 'Garenta', website: 'https://www.garenta.com.tr/' },
   { name: 'Avis', website: 'https://www.avis.com.tr/' },
   { name: 'Budget', website: 'https://www.budget.com.tr/' },
 ];

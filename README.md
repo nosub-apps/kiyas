@@ -14,8 +14,8 @@ Kurumsal araç kiralama firmalarının fiyatlarını tek sayfada karşılaştır
 | Europcar | Çalışıyor | "Firmada aç" doğrudan aynı arama sonucunu açar. |
 | Enterprise | Çalışıyor | "Firmada aç" doğrudan aynı arama sonucunu açar. |
 | Hertz | Kısmen | Sitede yalnızca birkaç ofis var: İstanbul, İstanbul Havalimanı, İzmir, Çorlu, Tekirdağ. |
-| Garenta | Çalışmıyor | Site otomatik istekleri bir doğrulama sayfasıyla engelliyor. |
-| Avis | Çalışmıyor | Aynı nedenle. |
+| Garenta | Bağlantı | Fiyatı okunamıyor (API'si otomatik istekleri engelliyor), ama **Bu aramayı Garenta'da aç** düğmesi aynı yer ve tarihle Garenta'nın sonuç sayfasını açar. |
+| Avis | Çalışmıyor | Site otomatik istekleri bir doğrulama sayfasıyla engelliyor; sitesine bağlantı verilir. |
 | Budget | Çalışmıyor | Aynı nedenle. |
 
 "Çalışıyor", 2026-12-20'de gerçek aramayla denendi demektir. Firmalar sitelerini değiştirdikçe bir kaynak bozulabilir; o zaman yalnızca o firma "Şu an alınamadı" diye görünür, diğerleri çalışmaya devam eder.
