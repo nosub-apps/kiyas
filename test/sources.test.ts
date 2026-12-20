@@ -13,6 +13,7 @@ import { greenMotionQuoteForm, parseGreenMotionVehicles } from '../src/worker/so
 
 import { autoHomeSearchForm, parseAutoHomeCars } from '../src/worker/sources/autohome';
 import { parseZentaCars, zentaSearchUrl } from '../src/worker/sources/zenta';
+import { euroRate, pandoraSearchFields, parsePandoraVehicles } from '../src/worker/sources/pandora';
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 
@@ -390,5 +391,45 @@ describe('zenta', () => {
 
   it('returns nothing for an unexpected answer', () => {
     expect(parseZentaCars(null, url)).toEqual([]);
+  });
+});
+
+describe('pandora', () => {
+  const offers = parsePandoraVehicles(JSON.parse(fixture('pandora-search-vehicles.json')), 40);
+
+  it('fills the search the way the results page does', () => {
+    expect(pandoraSearchFields('2', { pickup: '2027-01-10T10:00', dropoff: '2027-01-13T09:30' })).toEqual({
+      firstLocationId: '2', secondLocationId: '2', dateFrom: '10.01.2027', timeFrom: '10:00', dateTo: '13.01.2027', timeTo: '09:30',
+    });
+  });
+
+  it('converts the euro price to lira and keeps the quoted one', () => {
+    expect(offers).toHaveLength(3);
+    expect(offers[0]).toMatchObject({
+      firm: 'pandora',
+      model: 'Citroen C-Elysee veya benzeri',
+      carClass: 'Standart',
+      gear: 'manual',
+      fuel: 'petrol',
+      totalPrice: 2990,
+      currency: 'TRY',
+      quotedPrice: { amount: 74.76, currency: 'EUR' },
+      minDriverAge: 22,
+      minLicenseYears: 2,
+      urlNeedsNewSearch: true,
+    });
+    expect(offers[2]).toMatchObject({ gear: 'automatic' });
+    expect(offers[0].imageUrl).toMatch(/^https:\/\/www\.pandorarentacar\.com\//);
+  });
+
+  it('reads the euro selling rate of the Central Bank', () => {
+    const xml = '<Tarih_Date><Currency CrossOrder="0" Kod="USD" CurrencyCode="USD"><ForexSelling>34.5</ForexSelling></Currency>'
+      + '<Currency CrossOrder="9" Kod="EUR" CurrencyCode="EUR"><Unit>1</Unit><ForexBuying>36.10</ForexBuying><ForexSelling>36.1650</ForexSelling></Currency></Tarih_Date>';
+    expect(euroRate(xml)).toBe(36.165);
+    expect(euroRate('<html></html>')).toBeNull();
+  });
+
+  it('returns nothing for an unexpected answer', () => {
+    expect(parsePandoraVehicles({ result: { error: true } }, 40)).toEqual([]);
   });
 });

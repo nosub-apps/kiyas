@@ -94,6 +94,7 @@
   "segment.other": "Diğer",
   "offer.total": "Toplam",
   "offer.listPrice": "İndirimsiz {price}",
+  "offer.quotedPrice": "Firmanın fiyatı {price}, TCMB kuruyla çevrildi",
   "offer.saving": "%{percent} indirim",
   "offer.deposit": "Depozito / provizyon",
   "offer.excess": "Hasar muafiyeti",

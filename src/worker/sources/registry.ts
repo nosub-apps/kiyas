@@ -5,6 +5,7 @@ import { europcarSource } from './europcar';
 import { greenmotionSource } from './greenmotion';
 import { hertzSource } from './hertz';
 import type { Source } from './source';
+import { pandoraSource } from './pandora';
 import { praticarSource } from './praticar';
 import { sixtSource } from './sixt';
 import { windycarSource } from './windycar';
@@ -22,4 +23,5 @@ export const SOURCES: Record<FirmId, Source> = {
   greenmotion: greenmotionSource,
   autohome: autohomeSource,
   zenta: zentaSource,
+  pandora: pandoraSource,
 };

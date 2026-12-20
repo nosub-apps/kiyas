@@ -684,6 +684,7 @@ export function startApp(root: HTMLElement): void {
         el('span', { class: 'price-label' }, t('offer.total')),
         el('strong', { class: 'price' }, money(o.totalPrice, o.currency)),
         state.searched ? el('span', { class: 'per-day' }, t('offer.perDay', { price: money(Math.round(o.totalPrice / state.searched.days), o.currency), days: state.searched.days })) : null,
+        o.quotedPrice ? el('span', { class: 'per-day' }, t('offer.quotedPrice', { price: money(o.quotedPrice.amount, o.quotedPrice.currency) })) : null,
         o.listPrice ? el('s', { class: 'list-price' }, t('offer.listPrice', { price: money(o.listPrice, o.currency) })) : null,
         saving ? el('span', { class: 'saving' }, t('offer.saving', { percent: saving })) : null,
         el(

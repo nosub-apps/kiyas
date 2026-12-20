@@ -53,6 +53,11 @@
           "name": "İstanbul Havalimanı",
           "key": "greenmotion:59007"
         },
+        "pandora": {
+          "id": "3",
+          "name": "İstanbul Havalimanı (IST)",
+          "key": "pandora:3"
+        },
         "garenta": {
           "branchId": "30e4350a-84e2-47de-afb0-a1347454080e",
           "locationId": "0661ed1e-48d2-428a-6535-08dd394ce1b3",
@@ -107,6 +112,11 @@
           "id": "57909",
           "name": "İstanbul Sabiha Gökçen Havalimanı",
           "key": "greenmotion:57909"
+        },
+        "pandora": {
+          "id": "4",
+          "name": "İstanbul Sabiha Gökçen Havalimanı (SAW)",
+          "key": "pandora:4"
         },
         "garenta": {
           "branchId": "63a5fbea-c454-49ce-abde-253335d9275d",
@@ -168,6 +178,11 @@
           "name": "ANKARA ESENBOĞA HAVALİMANI",
           "key": "zenta:1"
         },
+        "pandora": {
+          "id": "2",
+          "name": "Ankara Esenboğa Havalimanı (ESB)",
+          "key": "pandora:2"
+        },
         "garenta": {
           "branchId": "f90006d7-c77f-4589-9a9a-4fe3123a1123",
           "locationId": "e208de65-f7f7-4414-6524-08dd394ce1b3",
@@ -228,6 +243,11 @@
           "name": "İzmir Adnan Menderes Havalimanı",
           "key": "greenmotion:57912"
         },
+        "pandora": {
+          "id": "1",
+          "name": "İzmir Adnan Menderes Havalimanı (ADB)",
+          "key": "pandora:1"
+        },
         "garenta": {
           "branchId": "9a26d34d-384f-4311-885f-a3e6b64f7fda",
           "locationId": "ca4d6321-e276-43d8-cce1-08dd394d6572",
@@ -276,6 +296,11 @@
           "id": "58332",
           "name": "Antalya Havalimanı",
           "key": "greenmotion:58332"
+        },
+        "pandora": {
+          "id": "7",
+          "name": "Antalya Havalimanı (AYT)",
+          "key": "pandora:7"
         }
       }
     },
@@ -341,6 +366,11 @@
           "name": "Mersin Çukurova Havalimanı",
           "key": "windycar:14"
         },
+        "pandora": {
+          "id": "9",
+          "name": "Çukurova Havalimanı (COV)",
+          "key": "pandora:9"
+        },
         "garenta": {
           "branchId": "2b26888e-f2f2-4296-b12e-44e2436a162e",
           "locationId": "c1fe8d02-b9e7-4dfe-cce1-08df4bb83df9",
@@ -396,6 +426,11 @@
           "airport": true,
           "key": "autohome:L048"
         },
+        "pandora": {
+          "id": "6",
+          "name": "Dalaman Havalimanı (DLM)",
+          "key": "pandora:6"
+        },
         "garenta": {
           "branchId": "679da30a-c74d-460d-b0dc-4ec61001b848",
           "locationId": "da3f5b02-fd8c-43ea-ccd6-08dd394d6572",
@@ -444,6 +479,11 @@
           "id": "58333",
           "name": "Bodrum Havaalanı",
           "key": "greenmotion:58333"
+        },
+        "pandora": {
+          "id": "5",
+          "name": "Bodrum Muğla-Milas Havalimanı (BJV)",
+          "key": "pandora:5"
         },
         "garenta": {
           "branchId": "465f792a-a04b-46f8-b6ac-5f6c58c5ab2a",
@@ -494,6 +534,11 @@
           "id": "61427",
           "name": "Gaziantep Havalimanı",
           "key": "greenmotion:61427"
+        },
+        "pandora": {
+          "id": "11",
+          "name": "Gaziantep Havalimanı (GZT)",
+          "key": "pandora:11"
         },
         "garenta": {
           "branchId": "09c8b0ec-e882-4cd3-afa0-9478f7c6d81b",
@@ -556,6 +601,11 @@
           "airport": false,
           "key": "autohome:L027"
         },
+        "pandora": {
+          "id": "13",
+          "name": "Trabzon Havalimanı (TZX)",
+          "key": "pandora:13"
+        },
         "garenta": {
           "branchId": "eb3b175f-fcad-46ea-ba9a-3a3ac1121e7f",
           "locationId": "e3079428-1189-4279-652e-08dd394ce1b3",
@@ -612,6 +662,11 @@
           "airport": false,
           "key": "autohome:L024"
         },
+        "pandora": {
+          "id": "16",
+          "name": "Kayseri Havalimanı (ASR)",
+          "key": "pandora:16"
+        },
         "garenta": {
           "branchId": "aa379038-1e1c-4410-a0bb-d0f4a1ea247e",
           "locationId": "6750df5a-8320-4b61-653d-08dd394ce1b3",
@@ -657,6 +712,11 @@
           "name": "Diyarbakır Havalimanı",
           "key": "greenmotion:61481"
         },
+        "pandora": {
+          "id": "41",
+          "name": "Diyarbakır Havalimanı (DIY)",
+          "key": "pandora:41"
+        },
         "garenta": {
           "branchId": "bc926975-1a01-4846-9139-fc2864e17be4",
           "locationId": "95b93919-c5a8-4614-94b9-08dec53adc98",
@@ -695,6 +755,11 @@
           "id": "61618",
           "name": "Erzurum Havalimanı",
           "key": "greenmotion:61618"
+        },
+        "pandora": {
+          "id": "31",
+          "name": "Erzurum Havalimanı (ERZ)",
+          "key": "pandora:31"
         },
         "garenta": {
           "branchId": "e3dd37ce-707e-48e1-9d44-04b2c4930dd0",
@@ -769,6 +834,11 @@
           "name": "Mardin Havalimanı",
           "key": "greenmotion:61617"
         },
+        "pandora": {
+          "id": "32",
+          "name": "Mardin Havalimanı (MQM)",
+          "key": "pandora:32"
+        },
         "garenta": {
           "branchId": "bddf6c0b-e3eb-43ce-8a7b-2c9426a9efe1",
           "locationId": "bbe021cf-5985-436e-6523-08dd394ce1b3",
@@ -812,6 +882,11 @@
           "id": "58335",
           "name": "Samsun Havalimanı",
           "key": "greenmotion:58335"
+        },
+        "pandora": {
+          "id": "12",
+          "name": "Samsun Çarşamba Havalimanı (SZF)",
+          "key": "pandora:12"
         },
         "garenta": {
           "branchId": "995a1718-eb34-40bb-8195-aefa67fe932b",
@@ -876,6 +951,11 @@
           "name": "Şanlıurfa Havalimanı (GNY)",
           "key": "enterprise:sanliurfa-havalimani-arac-kiralama"
         },
+        "pandora": {
+          "id": "26",
+          "name": "Şanlıurfa Havalimanı (GNY)",
+          "key": "pandora:26"
+        },
         "garenta": {
           "branchId": "5063f1a7-ca4e-47a1-bb30-dd23c51e7583",
           "locationId": "d2980375-c2c6-40e0-653c-08dd394ce1b3",
@@ -908,6 +988,11 @@
           "name": "Konya Havaalanı",
           "key": "greenmotion:60919"
         },
+        "pandora": {
+          "id": "8",
+          "name": "Konya Havalimanı (KYA)",
+          "key": "pandora:8"
+        },
         "garenta": {
           "branchId": "a173eb80-2e9f-49ee-8a5d-f4f7eee34e3d",
           "locationId": "e5699263-9bfe-4fe8-869e-08ddb31bc374",
@@ -934,6 +1019,11 @@
           "slug": "nevsehir-havalimani-arac-kiralama",
           "name": "Nevşehir Havalimanı (NAV)",
           "key": "enterprise:nevsehir-havalimani-arac-kiralama"
+        },
+        "pandora": {
+          "id": "21",
+          "name": "Nevşehir Havalimanı (NAV)",
+          "key": "pandora:21"
         },
         "garenta": {
           "branchId": "47ff3213-4281-4b4f-80c8-7ccf267d7dc9",
@@ -962,6 +1052,11 @@
           "name": "Hatay Havalimanı (HTY)",
           "key": "enterprise:hatay-havalimani-arac-kiralama"
         },
+        "pandora": {
+          "id": "10",
+          "name": "Hatay Havalimanı (HTY)",
+          "key": "pandora:10"
+        },
         "garenta": {
           "branchId": "7c328543-f5be-443b-8618-da3b13ea5b8c",
           "locationId": "8a7246fa-b628-49be-7ec0-08de8e5e9d4b",
@@ -988,6 +1083,11 @@
           "slug": "elazig-havalimani-arac-kiralama",
           "name": "Elazığ Havalimanı (EZS)",
           "key": "enterprise:elazig-havalimani-arac-kiralama"
+        },
+        "pandora": {
+          "id": "33",
+          "name": "Elazığ Havalimanı (EZS)",
+          "key": "pandora:33"
         }
       }
     },
@@ -1058,6 +1158,11 @@
           "name": "Balıkesir Edremit Havalimanı",
           "key": "enterprise:balikesir-edremit-havalimani-arac-kiralama"
         },
+        "pandora": {
+          "id": "36",
+          "name": "Balikesir Koca Seyit Havalimanı (EDO)",
+          "key": "pandora:36"
+        },
         "garenta": {
           "branchId": "9fd23ae4-9c2b-459b-aaf2-3263f0b63dad",
           "locationId": "08e35fb8-e3c6-4f07-654a-08dd394ce1b3",
@@ -1089,6 +1194,11 @@
           "id": "60971",
           "name": "Denizli Havaalanı",
           "key": "greenmotion:60971"
+        },
+        "pandora": {
+          "id": "19",
+          "name": "Denizli Çardak Havalimanı (DNZ)",
+          "key": "pandora:19"
         }
       }
     },
@@ -1133,6 +1243,11 @@
           "name": "Ordu Havalimanı",
           "key": "greenmotion:60693"
         },
+        "pandora": {
+          "id": "14",
+          "name": "Ordu - Giresun Havalimanı (OGU)",
+          "key": "pandora:14"
+        },
         "garenta": {
           "branchId": "8246c8c3-998d-4528-bb6a-97074d41c867",
           "locationId": "e88ebd18-a0a8-47d7-8a6d-08ded77fcc80",
@@ -1159,6 +1274,27 @@
           "id": "54",
           "name": "Rize Artvin Havalimanı",
           "key": "windycar:54"
+        },
+        "pandora": {
+          "id": "29",
+          "name": "Rize Havalimanı (RZV)",
+          "key": "pandora:29"
+        }
+      }
+    },
+    {
+      "id": "kzr",
+      "kind": "airport",
+      "province": "Kütahya",
+      "name": {
+        "tr": "Kütahya Zafer Havalimanı (KZR)",
+        "en": "Kütahya Zafer Airport (KZR)"
+      },
+      "branches": {
+        "pandora": {
+          "id": "30",
+          "name": "Kütahya Zafer Havalimanı (KZR)",
+          "key": "pandora:30"
         }
       }
     },
@@ -1180,6 +1316,27 @@
           "slug": "sivas-havalimani-arac-kiralama",
           "name": "Sivas Havalimanı (VAS)",
           "key": "enterprise:sivas-havalimani-arac-kiralama"
+        },
+        "pandora": {
+          "id": "15",
+          "name": "Sivas Nuri Demirağ Havalimanı (VAS)",
+          "key": "pandora:15"
+        }
+      }
+    },
+    {
+      "id": "yei",
+      "kind": "airport",
+      "province": "Bursa",
+      "name": {
+        "tr": "Bursa Yenişehir Havalimanı (YEI)",
+        "en": "Bursa Yenişehir Airport (YEI)"
+      },
+      "branches": {
+        "pandora": {
+          "id": "39",
+          "name": "Bursa Yenişehir Havalimanı (YEI)",
+          "key": "pandora:39"
         }
       }
     },
@@ -1284,6 +1441,11 @@
           "id": "iECz0-Qn52rlnW6bUV-fFDwoaWTo3s_cVucvmIkzT3E7U2R6WOCGObSgEWjHrGml",
           "name": "Eskişehir Havalimanı",
           "key": "europcar:iECz0-Qn52rlnW6bUV-fFDwoaWTo3s_cVucvmIkzT3E7U2R6WOCGObSgEWjHrGml"
+        },
+        "pandora": {
+          "id": "20",
+          "name": "Eskişehir Havalimanı (AOE)",
+          "key": "pandora:20"
         }
       }
     },
@@ -2801,6 +2963,17 @@
       }
     },
     {
+      "key": "pandora:2",
+      "firm": "pandora",
+      "name": "Ankara Esenboğa Havalimanı (ESB)",
+      "province": "Ankara",
+      "airport": "ESB",
+      "ref": {
+        "id": "2",
+        "name": "Ankara Esenboğa Havalimanı (ESB)"
+      }
+    },
+    {
       "key": "enterprise:ankara-golbasi-arac-kiralama",
       "firm": "enterprise",
       "name": "Ankara Gölbaşı",
@@ -3123,6 +3296,17 @@
       "ref": {
         "id": "30",
         "name": "Antalya Havalimanı"
+      }
+    },
+    {
+      "key": "pandora:7",
+      "firm": "pandora",
+      "name": "Antalya Havalimanı (AYT)",
+      "province": "Antalya",
+      "airport": "AYT",
+      "ref": {
+        "id": "7",
+        "name": "Antalya Havalimanı (AYT)"
       }
     },
     {
@@ -3469,6 +3653,17 @@
       }
     },
     {
+      "key": "pandora:36",
+      "firm": "pandora",
+      "name": "Balikesir Koca Seyit Havalimanı (EDO)",
+      "province": "Balıkesir",
+      "airport": "EDO",
+      "ref": {
+        "id": "36",
+        "name": "Balikesir Koca Seyit Havalimanı (EDO)"
+      }
+    },
+    {
       "key": "europcar:030fTUBNizmu7ezlOGvpWHpx4bLwSsTlE5ApcjWXquHIl8JT8qQVBFb_ee7zPkvP",
       "firm": "europcar",
       "name": "Batman Havalimanı",
@@ -3653,6 +3848,17 @@
       }
     },
     {
+      "key": "pandora:39",
+      "firm": "pandora",
+      "name": "Bursa Yenişehir Havalimanı (YEI)",
+      "province": "Bursa",
+      "airport": "YEI",
+      "ref": {
+        "id": "39",
+        "name": "Bursa Yenişehir Havalimanı (YEI)"
+      }
+    },
+    {
       "key": "europcar:4mygrqSBkS3IFQm6e9JE7oCFWYgJfI7Kx_xTD6IsCPlq5YyDbwGLNkwXy1uSMbdp",
       "firm": "europcar",
       "name": "Çanakkale",
@@ -3750,6 +3956,17 @@
       "airport": "DNZ",
       "ref": {
         "slug": "denizli-havalimani-arac-kiralama",
+        "name": "Denizli Çardak Havalimanı (DNZ)"
+      }
+    },
+    {
+      "key": "pandora:19",
+      "firm": "pandora",
+      "name": "Denizli Çardak Havalimanı (DNZ)",
+      "province": "Denizli",
+      "airport": "DNZ",
+      "ref": {
+        "id": "19",
         "name": "Denizli Çardak Havalimanı (DNZ)"
       }
     },
@@ -3905,6 +4122,17 @@
       }
     },
     {
+      "key": "pandora:41",
+      "firm": "pandora",
+      "name": "Diyarbakır Havalimanı (DIY)",
+      "province": "Diyarbakır",
+      "airport": "DIY",
+      "ref": {
+        "id": "41",
+        "name": "Diyarbakır Havalimanı (DIY)"
+      }
+    },
+    {
       "key": "garenta:4594a072-a5f1-4852-e024-08df414d3bf6",
       "firm": "garenta",
       "name": "Diyarbakır Şehir",
@@ -3958,6 +4186,17 @@
       "airport": "EZS",
       "ref": {
         "slug": "elazig-havalimani-arac-kiralama",
+        "name": "Elazığ Havalimanı (EZS)"
+      }
+    },
+    {
+      "key": "pandora:33",
+      "firm": "pandora",
+      "name": "Elazığ Havalimanı (EZS)",
+      "province": "Elazığ",
+      "airport": "EZS",
+      "ref": {
+        "id": "33",
         "name": "Elazığ Havalimanı (EZS)"
       }
     },
@@ -4100,6 +4339,17 @@
       }
     },
     {
+      "key": "pandora:31",
+      "firm": "pandora",
+      "name": "Erzurum Havalimanı (ERZ)",
+      "province": "Erzurum",
+      "airport": "ERZ",
+      "ref": {
+        "id": "31",
+        "name": "Erzurum Havalimanı (ERZ)"
+      }
+    },
+    {
       "key": "enterprise:erzurum-merkez-arac-kiralama",
       "firm": "enterprise",
       "name": "Erzurum Merkez",
@@ -4176,6 +4426,17 @@
       "ref": {
         "id": "iECz0-Qn52rlnW6bUV-fFDwoaWTo3s_cVucvmIkzT3E7U2R6WOCGObSgEWjHrGml",
         "name": "Eskişehir Havalimanı"
+      }
+    },
+    {
+      "key": "pandora:20",
+      "firm": "pandora",
+      "name": "Eskişehir Havalimanı (AOE)",
+      "province": "Eskişehir",
+      "airport": "AOE",
+      "ref": {
+        "id": "20",
+        "name": "Eskişehir Havalimanı (AOE)"
       }
     },
     {
@@ -4306,6 +4567,17 @@
       }
     },
     {
+      "key": "pandora:11",
+      "firm": "pandora",
+      "name": "Gaziantep Havalimanı (GZT)",
+      "province": "Gaziantep",
+      "airport": "GZT",
+      "ref": {
+        "id": "11",
+        "name": "Gaziantep Havalimanı (GZT)"
+      }
+    },
+    {
       "key": "europcar:TO55fw_6IjICmA5njPyJBFZX6gvyoDCjLC09Er5MHAChGzmAtEnnPjT5ewoL-UZT",
       "firm": "europcar",
       "name": "Gaziantep Havalimanı (İç Hatlar)",
@@ -4405,6 +4677,17 @@
       "airport": "HTY",
       "ref": {
         "slug": "hatay-havalimani-arac-kiralama",
+        "name": "Hatay Havalimanı (HTY)"
+      }
+    },
+    {
+      "key": "pandora:10",
+      "firm": "pandora",
+      "name": "Hatay Havalimanı (HTY)",
+      "province": "Hatay",
+      "airport": "HTY",
+      "ref": {
+        "id": "10",
         "name": "Hatay Havalimanı (HTY)"
       }
     },
@@ -4877,6 +5160,17 @@
       }
     },
     {
+      "key": "pandora:3",
+      "firm": "pandora",
+      "name": "İstanbul Havalimanı (IST)",
+      "province": "İstanbul",
+      "airport": "IST",
+      "ref": {
+        "id": "3",
+        "name": "İstanbul Havalimanı (IST)"
+      }
+    },
+    {
       "key": "ziraatfilo:4a0cc963-1dc1-451a-9393-0ee217661bce",
       "firm": "ziraatfilo",
       "name": "İstanbul Havalimanı (IST)",
@@ -5284,6 +5578,17 @@
       "airport": "SAW",
       "ref": {
         "slug": "sabiha-gokcen-havalimani-arac-kiralama",
+        "name": "İstanbul Sabiha Gökçen Havalimanı (SAW)"
+      }
+    },
+    {
+      "key": "pandora:4",
+      "firm": "pandora",
+      "name": "İstanbul Sabiha Gökçen Havalimanı (SAW)",
+      "province": "İstanbul",
+      "airport": "SAW",
+      "ref": {
+        "id": "4",
         "name": "İstanbul Sabiha Gökçen Havalimanı (SAW)"
       }
     },
@@ -5766,6 +6071,17 @@
       }
     },
     {
+      "key": "pandora:1",
+      "firm": "pandora",
+      "name": "İzmir Adnan Menderes Havalimanı (ADB)",
+      "province": "İzmir",
+      "airport": "ADB",
+      "ref": {
+        "id": "1",
+        "name": "İzmir Adnan Menderes Havalimanı (ADB)"
+      }
+    },
+    {
       "key": "ziraatfilo:e6c717b5-aba2-45e1-9863-598d657df074",
       "firm": "ziraatfilo",
       "name": "İzmir Adnan Menderes Havalimanı (ADB)",
@@ -6223,6 +6539,17 @@
       }
     },
     {
+      "key": "pandora:16",
+      "firm": "pandora",
+      "name": "Kayseri Havalimanı (ASR)",
+      "province": "Kayseri",
+      "airport": "ASR",
+      "ref": {
+        "id": "16",
+        "name": "Kayseri Havalimanı (ASR)"
+      }
+    },
+    {
       "key": "praticar:34224485-af33-4546-06e8-08deaf2bc367",
       "firm": "praticar",
       "name": "Kayseri Şehir",
@@ -6419,6 +6746,17 @@
       }
     },
     {
+      "key": "pandora:8",
+      "firm": "pandora",
+      "name": "Konya Havalimanı (KYA)",
+      "province": "Konya",
+      "airport": "KYA",
+      "ref": {
+        "id": "8",
+        "name": "Konya Havalimanı (KYA)"
+      }
+    },
+    {
       "key": "enterprise:konya-merkez-arac-kiralama",
       "firm": "enterprise",
       "name": "Konya Kentplaza AVM",
@@ -6483,6 +6821,17 @@
         "branchId": "fc6a5c4f-25d0-4ac3-8b80-ec8ff40ee0b9",
         "locationId": "55d32ed9-00e0-49de-b0e5-08dd3a25335c",
         "name": "Konya YHT Selçuklu Gar (Karşılama)"
+      }
+    },
+    {
+      "key": "pandora:30",
+      "firm": "pandora",
+      "name": "Kütahya Zafer Havalimanı (KZR)",
+      "province": "Kütahya",
+      "airport": "KZR",
+      "ref": {
+        "id": "30",
+        "name": "Kütahya Zafer Havalimanı (KZR)"
       }
     },
     {
@@ -6684,6 +7033,17 @@
       }
     },
     {
+      "key": "pandora:32",
+      "firm": "pandora",
+      "name": "Mardin Havalimanı (MQM)",
+      "province": "Mardin",
+      "airport": "MQM",
+      "ref": {
+        "id": "32",
+        "name": "Mardin Havalimanı (MQM)"
+      }
+    },
+    {
       "key": "ziraatfilo:58b6cc8b-5ec3-484a-884f-efe1854147b5",
       "firm": "ziraatfilo",
       "name": "Mardin Prof. Dr. Aziz Sancar Havalimanı",
@@ -6739,6 +7099,17 @@
         "branchId": "2b26888e-f2f2-4296-b12e-44e2436a162e",
         "locationId": "c1fe8d02-b9e7-4dfe-cce1-08df4bb83df9",
         "name": "Çukurova Havalimanı"
+      }
+    },
+    {
+      "key": "pandora:9",
+      "firm": "pandora",
+      "name": "Çukurova Havalimanı (COV)",
+      "province": "Mersin",
+      "airport": "COV",
+      "ref": {
+        "id": "9",
+        "name": "Çukurova Havalimanı (COV)"
       }
     },
     {
@@ -6868,6 +7239,17 @@
       }
     },
     {
+      "key": "pandora:5",
+      "firm": "pandora",
+      "name": "Bodrum Muğla-Milas Havalimanı (BJV)",
+      "province": "Muğla",
+      "airport": "BJV",
+      "ref": {
+        "id": "5",
+        "name": "Bodrum Muğla-Milas Havalimanı (BJV)"
+      }
+    },
+    {
       "key": "europcar:7zSiCqKab7bZ5y6DlkFkjNDZ5Aih25ej769SBKrB-beciPT9el4FMDIx8nQLnazk",
       "firm": "europcar",
       "name": "Dalaman",
@@ -6923,6 +7305,17 @@
       "ref": {
         "id": "FzQONvc4zv0zwXFzmXx-SxHgLqpmJ8D3STCnWgE8QM5hAM3bfbvRuIIj0nRqC3GA",
         "name": "Dalaman Havalimanı (Dış Hatlar)"
+      }
+    },
+    {
+      "key": "pandora:6",
+      "firm": "pandora",
+      "name": "Dalaman Havalimanı (DLM)",
+      "province": "Muğla",
+      "airport": "DLM",
+      "ref": {
+        "id": "6",
+        "name": "Dalaman Havalimanı (DLM)"
       }
     },
     {
@@ -7219,6 +7612,17 @@
       }
     },
     {
+      "key": "pandora:21",
+      "firm": "pandora",
+      "name": "Nevşehir Havalimanı (NAV)",
+      "province": "Nevşehir",
+      "airport": "NAV",
+      "ref": {
+        "id": "21",
+        "name": "Nevşehir Havalimanı (NAV)"
+      }
+    },
+    {
       "key": "europcar:HtLqwxgieZ4kbZhjor80T-163Bd0jJoNZ3cA1Ik8IfOpU6sRxQloRrft37FIantK",
       "firm": "europcar",
       "name": "Nevşehir Kapadokya Havalimanı",
@@ -7261,6 +7665,17 @@
       "ref": {
         "id": "l3efenu-vEPt2IuoR_KVkT1khjB3gOT0NMWLE6F3mbFTWtm5XXRXgex02aS_4QEy",
         "name": "Nevşehir Ürgüp"
+      }
+    },
+    {
+      "key": "pandora:14",
+      "firm": "pandora",
+      "name": "Ordu - Giresun Havalimanı (OGU)",
+      "province": "Ordu",
+      "airport": "OGU",
+      "ref": {
+        "id": "14",
+        "name": "Ordu - Giresun Havalimanı (OGU)"
       }
     },
     {
@@ -7329,6 +7744,17 @@
       "ref": {
         "slug": "rize-arac-kiralama",
         "name": "Rize Artvin Havalimanı (RZV)"
+      }
+    },
+    {
+      "key": "pandora:29",
+      "firm": "pandora",
+      "name": "Rize Havalimanı (RZV)",
+      "province": "Rize",
+      "airport": "RZV",
+      "ref": {
+        "id": "29",
+        "name": "Rize Havalimanı (RZV)"
       }
     },
     {
@@ -7446,6 +7872,17 @@
         "code": "SAM82",
         "name": "Samsun Çarşamba Havalimanı",
         "country": "Türkiye"
+      }
+    },
+    {
+      "key": "pandora:12",
+      "firm": "pandora",
+      "name": "Samsun Çarşamba Havalimanı (SZF)",
+      "province": "Samsun",
+      "airport": "SZF",
+      "ref": {
+        "id": "12",
+        "name": "Samsun Çarşamba Havalimanı (SZF)"
       }
     },
     {
@@ -7572,6 +8009,17 @@
       }
     },
     {
+      "key": "pandora:15",
+      "firm": "pandora",
+      "name": "Sivas Nuri Demirağ Havalimanı (VAS)",
+      "province": "Sivas",
+      "airport": "VAS",
+      "ref": {
+        "id": "15",
+        "name": "Sivas Nuri Demirağ Havalimanı (VAS)"
+      }
+    },
+    {
       "key": "europcar:aPD8iS2-_QlNRIWSLu8SUN-zVeuo425ah_VH4bOq34Db9yRbnoVTU_PAdr2cU5K2",
       "firm": "europcar",
       "name": "Sivas Şehir",
@@ -7648,6 +8096,17 @@
       "airport": "GNY",
       "ref": {
         "slug": "sanliurfa-havalimani-arac-kiralama",
+        "name": "Şanlıurfa Havalimanı (GNY)"
+      }
+    },
+    {
+      "key": "pandora:26",
+      "firm": "pandora",
+      "name": "Şanlıurfa Havalimanı (GNY)",
+      "province": "Şanlıurfa",
+      "airport": "GNY",
+      "ref": {
+        "id": "26",
         "name": "Şanlıurfa Havalimanı (GNY)"
       }
     },
@@ -7892,6 +8351,17 @@
       "airport": "TZX",
       "ref": {
         "slug": "trabzon-havalimani-arac-kiralama",
+        "name": "Trabzon Havalimanı (TZX)"
+      }
+    },
+    {
+      "key": "pandora:13",
+      "firm": "pandora",
+      "name": "Trabzon Havalimanı (TZX)",
+      "province": "Trabzon",
+      "airport": "TZX",
+      "ref": {
+        "id": "13",
         "name": "Trabzon Havalimanı (TZX)"
       }
     },

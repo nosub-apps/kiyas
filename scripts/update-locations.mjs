@@ -16,7 +16,10 @@ async function getJson(url, init = {}) {
 // Each loader returns { firm, ref, name, province, airport (IATA|null), isAirport }.
 function branch(firm, ref, name, province, flaggedAirport, lat, lon) {
   const isAirport = Boolean(flaggedAirport) || looksLikeAirport(name);
-  return { firm, ref, name, province, isAirport, airport: isAirport ? airportOf(name, lat, lon, province) : null };
+  const airport = isAirport ? airportOf(name, lat, lon, province) : null;
+  // An airport named without its province (Çukurova) still belongs to the airport's province.
+  const home = province ?? AIRPORTS.find((a) => a.iata === airport)?.province ?? null;
+  return { firm, ref, name, province: home, isAirport, airport };
 }
 
 async function sixt() {
@@ -151,6 +154,18 @@ async function zenta() {
   });
 }
 
+// Pandora's offices are the options of the pickup list on its home page; all are airports.
+async function pandora() {
+  const res = await fetch('https://www.pandorarentacar.com/', { headers: { 'User-Agent': UA } });
+  if (!res.ok) throw new Error(`pandora -> ${res.status}`);
+  const html = await res.text();
+  const select = /<select name="r_first_location_id"[\s\S]*?<\/select>/.exec(html)?.[0] ?? '';
+  return [...select.matchAll(/<option value="(\d+)"[^>]*>([^<]+)/g)].map(([, id, raw]) => {
+    const name = raw.replace(/\s+/g, ' ').replace(/\(\s*(\w+)\s*\)/, '($1)').trim();
+    return branch('pandora', { id, name }, name, provinceOf(name), /havaliman/i.test(name));
+  });
+}
+
 function keyOf(firm, ref) {
   const id = firm === 'enterprise' ? ref.slug : firm === 'garenta' || firm === 'praticar' ? ref.locationId : ref.id;
   return `${firm}:${id}`;
@@ -169,7 +184,7 @@ function slug(text) {
 }
 
 async function main() {
-  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo, windycar, praticar, greenmotion, autohome, zenta };
+  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo, windycar, praticar, greenmotion, autohome, zenta, pandora };
   const all = [];
   for (const [firm, load] of Object.entries(loaders)) {
     const list = await load();

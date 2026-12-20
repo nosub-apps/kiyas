@@ -50,6 +50,7 @@ export const AIRPORTS = [
   { iata: 'KCM', tr: 'Kahramanmaraş Havalimanı', en: 'Kahramanmaraş Airport', province: 'Kahramanmaraş', lat: 37.5388, lon: 36.9535 },
   { iata: 'OGU', tr: 'Ordu-Giresun Havalimanı', en: 'Ordu-Giresun Airport', province: 'Ordu', lat: 40.9668, lon: 38.08 },
   { iata: 'RZV', tr: 'Rize-Artvin Havalimanı', en: 'Rize-Artvin Airport', province: 'Rize', lat: 41.179, lon: 40.851 },
+  { iata: 'KZR', tr: 'Kütahya Zafer Havalimanı', en: 'Kütahya Zafer Airport', province: 'Kütahya', lat: 39.1114, lon: 30.1283 },
   { iata: 'VAS', tr: 'Sivas Nuri Demirağ Havalimanı', en: 'Sivas Nuri Demirağ Airport', province: 'Sivas', lat: 39.8138, lon: 36.9035 },
   { iata: 'YEI', tr: 'Bursa Yenişehir Havalimanı', en: 'Bursa Yenişehir Airport', province: 'Bursa', lat: 40.2552, lon: 29.5626 },
   { iata: 'BAL', tr: 'Batman Havalimanı', en: 'Batman Airport', province: 'Batman', lat: 37.929, lon: 41.116 },

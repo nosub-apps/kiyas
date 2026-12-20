@@ -94,6 +94,7 @@
   "segment.other": "Other",
   "offer.total": "Total",
   "offer.listPrice": "Was {price}",
+  "offer.quotedPrice": "Quoted as {price}, converted at the Central Bank rate",
   "offer.saving": "{percent}% off",
   "offer.deposit": "Deposit / card hold",
   "offer.excess": "Damage excess",

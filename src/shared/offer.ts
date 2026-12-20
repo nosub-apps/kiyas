@@ -1,4 +1,4 @@
-export type FirmId = 'sixt' | 'europcar' | 'enterprise' | 'hertz' | 'ziraatfilo' | 'windycar' | 'praticar' | 'greenmotion' | 'autohome' | 'zenta';
+export type FirmId = 'sixt' | 'europcar' | 'enterprise' | 'hertz' | 'ziraatfilo' | 'windycar' | 'praticar' | 'greenmotion' | 'autohome' | 'zenta' | 'pandora';
 
 export type Gear = 'manual' | 'automatic' | 'unknown';
 export type Fuel = 'petrol' | 'diesel' | 'hybrid' | 'electric' | 'lpg' | 'unknown';
@@ -28,6 +28,8 @@ export interface Offer {
   included: string[];
   notIncluded: string[];
   url: string;
+  /** Price as the firm shows it, when it isn't in lira and totalPrice is a conversion. */
+  quotedPrice?: { amount: number; currency: string };
   /** True when the firm's page cannot be opened with the search already filled in. */
   urlNeedsNewSearch: boolean;
 }
