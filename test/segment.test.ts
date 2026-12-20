@@ -13,6 +13,8 @@ describe('segmentOf', () => {
     ['Compact', 'Renault Clio', 'compact'],
     ['Intermediate Auto', 'Fiat Egea', 'midsize'],
     ['Lüks Grup', 'BMW 5', 'premium'],
+    ['Büyük', 'Fiat Egea', 'fullsize'],
+    ['Mini', 'Fiat Panda', 'economy'],
     ['', 'Dacia Duster', 'suv'],
     ['', 'Bilinmeyen', 'other'],
   ])('%s / %s → %s', (cls, model, expected) => {

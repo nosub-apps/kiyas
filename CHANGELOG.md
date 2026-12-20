@@ -7,6 +7,7 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/), sürüm numa
 ### Eklenenler
 
 - Yeni firmalar: Ziraat Filo (31 şube), WindyCar (26), Praticar (27), Green Motion (30), Auto Home (7), Zenta Mobility (2), Pandora (28 havalimanı; avro fiyat TCMB kuruyla TL'ye çevrilir). Toplam 513 şube.
+- Sınıfı "Büyük" yazan araçlar (ACRISS F/G) Büyük segmentinde listelenir.
 - Rentgo satırında firmanın sitesine bağlantı (site otomatik istekleri doğrulama sayfasıyla engelliyor).
 - Vites seçimi arama formunda; sonuçlar baştan seçilen vitese göre listelenir.
 - Filtre paneli geniş ekranda kendi içinde kayar, sayfa yerinde kalır.

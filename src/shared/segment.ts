@@ -16,7 +16,7 @@ export function segmentOf(carClass: string, model = ''): Segment {
   if (/ekonomi|economy|\bmini\b/.test(c)) return 'economy';
   if (/kompakt|compact/.test(c)) return 'compact';
   if (/\borta\b|intermediate|midsize|konfor/.test(c)) return 'midsize';
-  if (/standart|standard|full ?size|\bust\b|business/.test(c)) return 'fullsize';
+  if (/standart|standard|full ?size|\bust\b|\bbuyuk\b|business/.test(c)) return 'fullsize';
   if (/suv|duster|qashqai|captur|puma|juke|2008|3008|austral|tucson|t-roc/.test(all)) return 'suv';
   return 'other';
 }
