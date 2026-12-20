@@ -16,6 +16,7 @@ export const DISTRICT_PROVINCE = {
   adapazari: 'Sakarya', izmit: 'Kocaeli', gebze: 'Kocaeli', corlu: 'Tekirdağ', bodrum: 'Muğla',
   fethiye: 'Muğla', marmaris: 'Muğla', dalaman: 'Muğla', alanya: 'Antalya', kusadasi: 'Aydın',
   edremit: 'Balıkesir', iskenderun: 'Hatay', cesme: 'İzmir', urgup: 'Nevşehir', tarsus: 'Mersin',
+  umraniye: 'İstanbul',
 };
 
 export const AIRPORTS = [

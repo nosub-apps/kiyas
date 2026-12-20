@@ -8,6 +8,7 @@ export interface HertzBranch { id: string; name: string }
 export interface ZiraatfiloBranch { id: string; name: string }
 export interface WindycarBranch { id: string; name: string }
 export interface PraticarBranch { branchId: string; locationId: string; name: string }
+export interface GreenMotionBranch { id: string; name: string }
 export interface GarentaBranch { branchId: string; locationId: string; name: string }
 
 /** What a firm's search needs to know about one of its branches. */
@@ -19,6 +20,7 @@ export interface BranchRefs {
   ziraatfilo?: ZiraatfiloBranch;
   windycar?: WindycarBranch;
   praticar?: PraticarBranch;
+  greenmotion?: GreenMotionBranch;
   garenta?: GarentaBranch;
 }
 

@@ -48,6 +48,11 @@
           "name": "İstanbul Havalimanı",
           "key": "praticar:b349f22b-388d-4c62-e716-08de7e9de2dd"
         },
+        "greenmotion": {
+          "id": "59007",
+          "name": "İstanbul Havalimanı",
+          "key": "greenmotion:59007"
+        },
         "garenta": {
           "branchId": "30e4350a-84e2-47de-afb0-a1347454080e",
           "locationId": "0661ed1e-48d2-428a-6535-08dd394ce1b3",
@@ -98,6 +103,11 @@
           "name": "İstanbul Sabiha Gökçen Havalimanı",
           "key": "praticar:b3d0ceb2-bb36-44b3-4ae3-08de624446d5"
         },
+        "greenmotion": {
+          "id": "57909",
+          "name": "İstanbul Sabiha Gökçen Havalimanı",
+          "key": "greenmotion:57909"
+        },
         "garenta": {
           "branchId": "63a5fbea-c454-49ce-abde-253335d9275d",
           "locationId": "8d272132-0ac9-4c06-6537-08dd394ce1b3",
@@ -147,6 +157,11 @@
           "locationId": "0cdbf631-b46e-4b63-17d6-08de7dbac9c5",
           "name": "Ankara Esenboğa Havalimanı",
           "key": "praticar:0cdbf631-b46e-4b63-17d6-08de7dbac9c5"
+        },
+        "greenmotion": {
+          "id": "57911",
+          "name": "Ankara Esenboğa Havalimanı",
+          "key": "greenmotion:57911"
         },
         "garenta": {
           "branchId": "f90006d7-c77f-4589-9a9a-4fe3123a1123",
@@ -203,6 +218,11 @@
           "name": "İzmir Adnan Menderes Havalimanı",
           "key": "praticar:80577c32-d2ca-4897-6ef8-08de5d945e4a"
         },
+        "greenmotion": {
+          "id": "57912",
+          "name": "İzmir Adnan Menderes Havalimanı",
+          "key": "greenmotion:57912"
+        },
         "garenta": {
           "branchId": "9a26d34d-384f-4311-885f-a3e6b64f7fda",
           "locationId": "ca4d6321-e276-43d8-cce1-08dd394d6572",
@@ -246,6 +266,11 @@
           "id": "30",
           "name": "Antalya Havalimanı",
           "key": "windycar:30"
+        },
+        "greenmotion": {
+          "id": "58332",
+          "name": "Antalya Havalimanı",
+          "key": "greenmotion:58332"
         }
       }
     },
@@ -355,6 +380,11 @@
           "name": "Muğla Dalaman Havalimanı",
           "key": "windycar:41"
         },
+        "greenmotion": {
+          "id": "58334",
+          "name": "Dalaman Havaalanı",
+          "key": "greenmotion:58334"
+        },
         "garenta": {
           "branchId": "679da30a-c74d-460d-b0dc-4ec61001b848",
           "locationId": "da3f5b02-fd8c-43ea-ccd6-08dd394d6572",
@@ -398,6 +428,11 @@
           "id": "20",
           "name": "Muğla Bodrum Havalimanı",
           "key": "windycar:20"
+        },
+        "greenmotion": {
+          "id": "58333",
+          "name": "Bodrum Havaalanı",
+          "key": "greenmotion:58333"
         },
         "garenta": {
           "branchId": "465f792a-a04b-46f8-b6ac-5f6c58c5ab2a",
@@ -443,6 +478,11 @@
           "locationId": "5d2037c6-d02d-4930-b074-08de6d431838",
           "name": "Gaziantep Havalimanı",
           "key": "praticar:5d2037c6-d02d-4930-b074-08de6d431838"
+        },
+        "greenmotion": {
+          "id": "61427",
+          "name": "Gaziantep Havalimanı",
+          "key": "greenmotion:61427"
         },
         "garenta": {
           "branchId": "09c8b0ec-e882-4cd3-afa0-9478f7c6d81b",
@@ -493,6 +533,11 @@
           "locationId": "c5c7231a-320a-49da-17d8-08de7dbac9c5",
           "name": "Trabzon Havalimanı",
           "key": "praticar:c5c7231a-320a-49da-17d8-08de7dbac9c5"
+        },
+        "greenmotion": {
+          "id": "61828",
+          "name": "Trabzon Havalimanı",
+          "key": "greenmotion:61828"
         },
         "garenta": {
           "branchId": "eb3b175f-fcad-46ea-ba9a-3a3ac1121e7f",
@@ -584,6 +629,11 @@
           "name": "Diyarbakır Havalimanı",
           "key": "praticar:ed2027ef-aa6e-4a2a-3214-08de622970c2"
         },
+        "greenmotion": {
+          "id": "61481",
+          "name": "Diyarbakır Havalimanı",
+          "key": "greenmotion:61481"
+        },
         "garenta": {
           "branchId": "bc926975-1a01-4846-9139-fc2864e17be4",
           "locationId": "95b93919-c5a8-4614-94b9-08dec53adc98",
@@ -617,6 +667,11 @@
           "slug": "erzurum-havalimani-arac-kiralama",
           "name": "Erzurum Havalimanı (ERZ)",
           "key": "enterprise:erzurum-havalimani-arac-kiralama"
+        },
+        "greenmotion": {
+          "id": "61618",
+          "name": "Erzurum Havalimanı",
+          "key": "greenmotion:61618"
         },
         "garenta": {
           "branchId": "e3dd37ce-707e-48e1-9d44-04b2c4930dd0",
@@ -686,6 +741,11 @@
           "name": "Mardin Prof. Dr. Aziz Sancar Havalimanı",
           "key": "ziraatfilo:58b6cc8b-5ec3-484a-884f-efe1854147b5"
         },
+        "greenmotion": {
+          "id": "61617",
+          "name": "Mardin Havalimanı",
+          "key": "greenmotion:61617"
+        },
         "garenta": {
           "branchId": "bddf6c0b-e3eb-43ce-8a7b-2c9426a9efe1",
           "locationId": "bbe021cf-5985-436e-6523-08dd394ce1b3",
@@ -724,6 +784,11 @@
           "id": "3069581d-ae35-4fdd-8f2c-f2818aa3b2b0",
           "name": "Samsun Çarşamba Havalimanı (SZF)",
           "key": "ziraatfilo:3069581d-ae35-4fdd-8f2c-f2818aa3b2b0"
+        },
+        "greenmotion": {
+          "id": "58335",
+          "name": "Samsun Havalimanı",
+          "key": "greenmotion:58335"
         },
         "garenta": {
           "branchId": "995a1718-eb34-40bb-8195-aefa67fe932b",
@@ -814,6 +879,11 @@
           "slug": "konya-havalimani-arac-kiralama",
           "name": "Konya Havalimanı (karşılama) (KYA)",
           "key": "enterprise:konya-havalimani-arac-kiralama"
+        },
+        "greenmotion": {
+          "id": "60919",
+          "name": "Konya Havaalanı",
+          "key": "greenmotion:60919"
         },
         "garenta": {
           "branchId": "a173eb80-2e9f-49ee-8a5d-f4f7eee34e3d",
@@ -991,6 +1061,11 @@
           "slug": "denizli-havalimani-arac-kiralama",
           "name": "Denizli Çardak Havalimanı (DNZ)",
           "key": "enterprise:denizli-havalimani-arac-kiralama"
+        },
+        "greenmotion": {
+          "id": "60971",
+          "name": "Denizli Havaalanı",
+          "key": "greenmotion:60971"
         }
       }
     },
@@ -1029,6 +1104,11 @@
           "locationId": "06d6c9c4-0d8e-4493-17d7-08de7dbac9c5",
           "name": "Ordu Giresun Havalimanı",
           "key": "praticar:06d6c9c4-0d8e-4493-17d7-08de7dbac9c5"
+        },
+        "greenmotion": {
+          "id": "60693",
+          "name": "Ordu Havalimanı",
+          "key": "greenmotion:60693"
         },
         "garenta": {
           "branchId": "8246c8c3-998d-4528-bb6a-97074d41c867",
@@ -1271,6 +1351,11 @@
           "name": "Ankara YHT Gar",
           "key": "praticar:bd1ba3d6-9c38-4c43-cd5f-08de6e1539bb"
         },
+        "greenmotion": {
+          "id": "58331",
+          "name": "Ankara Şehir Merkezi",
+          "key": "greenmotion:58331"
+        },
         "garenta": {
           "branchId": "0dec6706-1a6d-43cc-984b-37451ca446cd",
           "locationId": "38361819-368b-474e-652d-08dd394ce1b3",
@@ -1492,6 +1577,11 @@
           "name": "Denizli Şehir",
           "key": "praticar:ed542a32-66dd-4002-3fc4-08de67bf3132"
         },
+        "greenmotion": {
+          "id": "60972",
+          "name": "Denizli Şehir Merkezi",
+          "key": "greenmotion:60972"
+        },
         "garenta": {
           "branchId": "c89e1261-284d-478c-a914-fb1e3c283bde",
           "locationId": "f186e3d7-092e-4be6-6519-08dd394ce1b3",
@@ -1562,6 +1652,11 @@
           "slug": "erzurum-merkez-arac-kiralama",
           "name": "Erzurum Merkez",
           "key": "enterprise:erzurum-merkez-arac-kiralama"
+        },
+        "greenmotion": {
+          "id": "61582",
+          "name": "Erzurum Şehir Merkezi",
+          "key": "greenmotion:61582"
         },
         "garenta": {
           "branchId": "ab6fd346-9e98-41c5-9fa9-1872fc5f80a5",
@@ -1711,6 +1806,11 @@
           "locationId": "021cc433-25ee-402a-3fc7-08de67bf3132",
           "name": "İstanbul Beylikdüzü Autopia",
           "key": "praticar:021cc433-25ee-402a-3fc7-08de67bf3132"
+        },
+        "greenmotion": {
+          "id": "61819",
+          "name": "Umraniye Şehir Merkezi",
+          "key": "greenmotion:61819"
         },
         "garenta": {
           "branchId": "a3b5fe6b-e387-4dd4-8e27-73493e1f0eab",
@@ -1894,6 +1994,11 @@
           "name": "Konya",
           "key": "ziraatfilo:160dab56-cb22-4616-be07-cac9ae381133"
         },
+        "greenmotion": {
+          "id": "60967",
+          "name": "Konya Şehir Merkezi",
+          "key": "greenmotion:60967"
+        },
         "garenta": {
           "branchId": "fc6a5c4f-25d0-4ac3-8b80-ec8ff40ee0b9",
           "locationId": "5c6176a7-716e-44a9-6526-08dd394ce1b3",
@@ -1965,6 +2070,22 @@
       }
     },
     {
+      "id": "city-mardin",
+      "kind": "city",
+      "province": "Mardin",
+      "name": {
+        "tr": "Mardin şehir içi",
+        "en": "Mardin city"
+      },
+      "branches": {
+        "greenmotion": {
+          "id": "61584",
+          "name": "Mardin Şehir Merkezi",
+          "key": "greenmotion:61584"
+        }
+      }
+    },
+    {
       "id": "city-mersin",
       "kind": "city",
       "province": "Mersin",
@@ -2021,6 +2142,11 @@
           "id": "b240aac7-94b8-47d7-8a1e-98b3b79ef8f8",
           "name": "Muğla Fethiye",
           "key": "ziraatfilo:b240aac7-94b8-47d7-8a1e-98b3b79ef8f8"
+        },
+        "greenmotion": {
+          "id": "61583",
+          "name": "Muğla Menşeli Şehir Merkezi",
+          "key": "greenmotion:61583"
         },
         "garenta": {
           "branchId": "f9c906e8-3e75-44ba-9134-23ddd8e66dbd",
@@ -2143,6 +2269,11 @@
           "slug": "samsun-atakum-arac-kiralama",
           "name": "Samsun, Atakum",
           "key": "enterprise:samsun-atakum-arac-kiralama"
+        },
+        "greenmotion": {
+          "id": "61628",
+          "name": "Samsun Şehir Merkezi",
+          "key": "greenmotion:61628"
         }
       }
     },
@@ -2232,6 +2363,22 @@
           "locationId": "f9029878-ce0f-4cf2-4def-08dd394b463d",
           "name": "Tekirdağ Çerkezköy Şehir",
           "key": "garenta:f9029878-ce0f-4cf2-4def-08dd394b463d"
+        }
+      }
+    },
+    {
+      "id": "city-tokat",
+      "kind": "city",
+      "province": "Tokat",
+      "name": {
+        "tr": "Tokat şehir içi",
+        "en": "Tokat city"
+      },
+      "branches": {
+        "greenmotion": {
+          "id": "61201",
+          "name": "Tokat Şehir Merkezi",
+          "key": "greenmotion:61201"
         }
       }
     },
@@ -2556,6 +2703,17 @@
       }
     },
     {
+      "key": "greenmotion:57911",
+      "firm": "greenmotion",
+      "name": "Ankara Esenboğa Havalimanı",
+      "province": "Ankara",
+      "airport": "ESB",
+      "ref": {
+        "id": "57911",
+        "name": "Ankara Esenboğa Havalimanı"
+      }
+    },
+    {
       "key": "praticar:0cdbf631-b46e-4b63-17d6-08de7dbac9c5",
       "firm": "praticar",
       "name": "Ankara Esenboğa Havalimanı",
@@ -2701,6 +2859,17 @@
       "ref": {
         "slug": "ankara-one-tower-arac-kiralama",
         "name": "Ankara One Tower"
+      }
+    },
+    {
+      "key": "greenmotion:58331",
+      "firm": "greenmotion",
+      "name": "Ankara Şehir Merkezi",
+      "province": "Ankara",
+      "airport": null,
+      "ref": {
+        "id": "58331",
+        "name": "Ankara Şehir Merkezi"
       }
     },
     {
@@ -2858,6 +3027,17 @@
       "ref": {
         "slug": "antalya-havaalani-dis-hatlar-arac-kiralama",
         "name": "Antalya Dış Hatlar (AYT)"
+      }
+    },
+    {
+      "key": "greenmotion:58332",
+      "firm": "greenmotion",
+      "name": "Antalya Havalimanı",
+      "province": "Antalya",
+      "airport": "AYT",
+      "ref": {
+        "id": "58332",
+        "name": "Antalya Havalimanı"
       }
     },
     {
@@ -3500,6 +3680,17 @@
       }
     },
     {
+      "key": "greenmotion:60971",
+      "firm": "greenmotion",
+      "name": "Denizli Havaalanı",
+      "province": "Denizli",
+      "airport": "DNZ",
+      "ref": {
+        "id": "60971",
+        "name": "Denizli Havaalanı"
+      }
+    },
+    {
       "key": "enterprise:denizli-merkez-arac-kiralama",
       "firm": "enterprise",
       "name": "Denizli Merkez",
@@ -3559,6 +3750,17 @@
       }
     },
     {
+      "key": "greenmotion:60972",
+      "firm": "greenmotion",
+      "name": "Denizli Şehir Merkezi",
+      "province": "Denizli",
+      "airport": null,
+      "ref": {
+        "id": "60972",
+        "name": "Denizli Şehir Merkezi"
+      }
+    },
+    {
       "key": "europcar:N3V5ycKD83u3ro1Z7pNnT-R65ncpEcfzKwuMCIZiyWd4fZpVOahhRcmGkFPfURLf",
       "firm": "europcar",
       "name": "Diyarbakır Havalimanı",
@@ -3578,6 +3780,17 @@
       "ref": {
         "branchId": "bc926975-1a01-4846-9139-fc2864e17be4",
         "locationId": "95b93919-c5a8-4614-94b9-08dec53adc98",
+        "name": "Diyarbakır Havalimanı"
+      }
+    },
+    {
+      "key": "greenmotion:61481",
+      "firm": "greenmotion",
+      "name": "Diyarbakır Havalimanı",
+      "province": "Diyarbakır",
+      "airport": "DIY",
+      "ref": {
+        "id": "61481",
         "name": "Diyarbakır Havalimanı"
       }
     },
@@ -3778,6 +3991,17 @@
       }
     },
     {
+      "key": "greenmotion:61618",
+      "firm": "greenmotion",
+      "name": "Erzurum Havalimanı",
+      "province": "Erzurum",
+      "airport": "ERZ",
+      "ref": {
+        "id": "61618",
+        "name": "Erzurum Havalimanı"
+      }
+    },
+    {
       "key": "sixt:ad0cec94-baaa-4dc2-b9ea-90dc53453e6a",
       "firm": "sixt",
       "name": "Erzurum Havalimanı",
@@ -3822,6 +4046,17 @@
         "branchId": "ab6fd346-9e98-41c5-9fa9-1872fc5f80a5",
         "locationId": "23286abc-8c84-4393-6547-08dd394ce1b3",
         "name": "Erzurum Şehir"
+      }
+    },
+    {
+      "key": "greenmotion:61582",
+      "firm": "greenmotion",
+      "name": "Erzurum Şehir Merkezi",
+      "province": "Erzurum",
+      "airport": null,
+      "ref": {
+        "id": "61582",
+        "name": "Erzurum Şehir Merkezi"
       }
     },
     {
@@ -3935,6 +4170,17 @@
       "ref": {
         "branchId": "09c8b0ec-e882-4cd3-afa0-9478f7c6d81b",
         "locationId": "5ffccdc1-4d9b-4510-6531-08dd394ce1b3",
+        "name": "Gaziantep Havalimanı"
+      }
+    },
+    {
+      "key": "greenmotion:61427",
+      "firm": "greenmotion",
+      "name": "Gaziantep Havalimanı",
+      "province": "Gaziantep",
+      "airport": "GZT",
+      "ref": {
+        "id": "61427",
         "name": "Gaziantep Havalimanı"
       }
     },
@@ -4119,6 +4365,17 @@
       "ref": {
         "slug": "astoria-avm-arac-kiralama",
         "name": "İstanbul Astoria Avm"
+      }
+    },
+    {
+      "key": "greenmotion:58046",
+      "firm": "greenmotion",
+      "name": "İstanbul Atasehir",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "58046",
+        "name": "İstanbul Atasehir"
       }
     },
     {
@@ -4477,6 +4734,17 @@
       }
     },
     {
+      "key": "greenmotion:59007",
+      "firm": "greenmotion",
+      "name": "İstanbul Havalimanı",
+      "province": "İstanbul",
+      "airport": "IST",
+      "ref": {
+        "id": "59007",
+        "name": "İstanbul Havalimanı"
+      }
+    },
+    {
       "key": "praticar:b349f22b-388d-4c62-e716-08de7e9de2dd",
       "firm": "praticar",
       "name": "İstanbul Havalimanı",
@@ -4553,6 +4821,17 @@
       "airport": null,
       "ref": {
         "id": "gjp7W1iVmW9reFR8UoVuXVvEfV2tLyVGXOMYXOkepiwuzhXBTK3bbywlz26EKkRa",
+        "name": "İstanbul Kadıköy"
+      }
+    },
+    {
+      "key": "greenmotion:57752",
+      "firm": "greenmotion",
+      "name": "İstanbul Kadıköy",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "57752",
         "name": "İstanbul Kadıköy"
       }
     },
@@ -4645,6 +4924,17 @@
       "airport": null,
       "ref": {
         "id": "k6y2rYsmi8FEeZtttweQQfscuF0JuQnUni5wvYjrWfsswXBEslGR-0Hq-KNmw0Nh",
+        "name": "İstanbul Kartal"
+      }
+    },
+    {
+      "key": "greenmotion:58047",
+      "firm": "greenmotion",
+      "name": "İstanbul Kartal",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "58047",
         "name": "İstanbul Kartal"
       }
     },
@@ -4850,6 +5140,17 @@
       "ref": {
         "branchId": "63a5fbea-c454-49ce-abde-253335d9275d",
         "locationId": "8d272132-0ac9-4c06-6537-08dd394ce1b3",
+        "name": "İstanbul Sabiha Gökçen Havalimanı"
+      }
+    },
+    {
+      "key": "greenmotion:57909",
+      "firm": "greenmotion",
+      "name": "İstanbul Sabiha Gökçen Havalimanı",
+      "province": "İstanbul",
+      "airport": "SAW",
+      "ref": {
+        "id": "57909",
         "name": "İstanbul Sabiha Gökçen Havalimanı"
       }
     },
@@ -5274,6 +5575,28 @@
       }
     },
     {
+      "key": "greenmotion:61819",
+      "firm": "greenmotion",
+      "name": "Umraniye Şehir Merkezi",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "61819",
+        "name": "Umraniye Şehir Merkezi"
+      }
+    },
+    {
+      "key": "greenmotion:61195",
+      "firm": "greenmotion",
+      "name": "Yenibosna Şehir Merkezi",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "61195",
+        "name": "Yenibosna Şehir Merkezi"
+      }
+    },
+    {
       "key": "sixt:f22090f1-a72f-42b5-8a0c-652544a1aa2c",
       "firm": "sixt",
       "name": "İzmir  Adnan Menderes Havalimanı İç Hatlar",
@@ -5295,6 +5618,17 @@
       "ref": {
         "branchId": "9a26d34d-384f-4311-885f-a3e6b64f7fda",
         "locationId": "ca4d6321-e276-43d8-cce1-08dd394d6572",
+        "name": "İzmir Adnan Menderes Havalimanı"
+      }
+    },
+    {
+      "key": "greenmotion:57912",
+      "firm": "greenmotion",
+      "name": "İzmir Adnan Menderes Havalimanı",
+      "province": "İzmir",
+      "airport": "ADB",
+      "ref": {
+        "id": "57912",
         "name": "İzmir Adnan Menderes Havalimanı"
       }
     },
@@ -5918,6 +6252,17 @@
       }
     },
     {
+      "key": "greenmotion:60919",
+      "firm": "greenmotion",
+      "name": "Konya Havaalanı",
+      "province": "Konya",
+      "airport": "KYA",
+      "ref": {
+        "id": "60919",
+        "name": "Konya Havaalanı"
+      }
+    },
+    {
       "key": "europcar:QxDi18vMDqxBuh4baNOHciy3e4QA759qCnKmRYlo9PkZVdwC--_PZSl1o9FsWHN6",
       "firm": "europcar",
       "name": "Konya Havalimanı",
@@ -5982,6 +6327,17 @@
       "ref": {
         "id": "3CZWULF3ySzC8OoCW0_Jp9sEdvQ1RNtOXuGpMq8jiH9eQK4WlGBiBSip5-x_c_x-",
         "name": "Konya Şehir"
+      }
+    },
+    {
+      "key": "greenmotion:60967",
+      "firm": "greenmotion",
+      "name": "Konya Şehir Merkezi",
+      "province": "Konya",
+      "airport": null,
+      "ref": {
+        "id": "60967",
+        "name": "Konya Şehir Merkezi"
       }
     },
     {
@@ -6182,6 +6538,17 @@
       }
     },
     {
+      "key": "greenmotion:61617",
+      "firm": "greenmotion",
+      "name": "Mardin Havalimanı",
+      "province": "Mardin",
+      "airport": "MQM",
+      "ref": {
+        "id": "61617",
+        "name": "Mardin Havalimanı"
+      }
+    },
+    {
       "key": "sixt:d32e6848-665a-48f4-a96d-f675f257dfbc",
       "firm": "sixt",
       "name": "Mardin Havalimanı",
@@ -6203,6 +6570,17 @@
       "ref": {
         "id": "58b6cc8b-5ec3-484a-884f-efe1854147b5",
         "name": "Mardin Prof. Dr. Aziz Sancar Havalimanı"
+      }
+    },
+    {
+      "key": "greenmotion:61584",
+      "firm": "greenmotion",
+      "name": "Mardin Şehir Merkezi",
+      "province": "Mardin",
+      "airport": null,
+      "ref": {
+        "id": "61584",
+        "name": "Mardin Şehir Merkezi"
       }
     },
     {
@@ -6333,6 +6711,17 @@
       }
     },
     {
+      "key": "greenmotion:58333",
+      "firm": "greenmotion",
+      "name": "Bodrum Havaalanı",
+      "province": "Muğla",
+      "airport": "BJV",
+      "ref": {
+        "id": "58333",
+        "name": "Bodrum Havaalanı"
+      }
+    },
+    {
       "key": "sixt:7c9b2184-1e35-4ceb-8975-e929a7c4691a",
       "firm": "sixt",
       "name": "Bodrum Havalimanı",
@@ -6365,6 +6754,17 @@
       "ref": {
         "id": "7zSiCqKab7bZ5y6DlkFkjNDZ5Aih25ej769SBKrB-beciPT9el4FMDIx8nQLnazk",
         "name": "Dalaman"
+      }
+    },
+    {
+      "key": "greenmotion:58334",
+      "firm": "greenmotion",
+      "name": "Dalaman Havaalanı",
+      "province": "Muğla",
+      "airport": "DLM",
+      "ref": {
+        "id": "58334",
+        "name": "Dalaman Havaalanı"
       }
     },
     {
@@ -6606,6 +7006,17 @@
       }
     },
     {
+      "key": "greenmotion:61583",
+      "firm": "greenmotion",
+      "name": "Muğla Menşeli Şehir Merkezi",
+      "province": "Muğla",
+      "airport": null,
+      "ref": {
+        "id": "61583",
+        "name": "Muğla Menşeli Şehir Merkezi"
+      }
+    },
+    {
       "key": "ziraatfilo:9d8a1853-d59c-43f2-8151-c2dea63dd88f",
       "firm": "ziraatfilo",
       "name": "Muğla Milas Bodrum Havalimanı (BJV)",
@@ -6754,6 +7165,17 @@
       }
     },
     {
+      "key": "greenmotion:60693",
+      "firm": "greenmotion",
+      "name": "Ordu Havalimanı",
+      "province": "Ordu",
+      "airport": "OGU",
+      "ref": {
+        "id": "60693",
+        "name": "Ordu Havalimanı"
+      }
+    },
+    {
       "key": "windycar:54",
       "firm": "windycar",
       "name": "Rize Artvin Havalimanı",
@@ -6834,6 +7256,17 @@
       }
     },
     {
+      "key": "greenmotion:61629",
+      "firm": "greenmotion",
+      "name": "Samsun Atakum",
+      "province": "Samsun",
+      "airport": null,
+      "ref": {
+        "id": "61629",
+        "name": "Samsun Atakum"
+      }
+    },
+    {
       "key": "sixt:3b90a04e-e8d9-4423-b143-50c772b71c7e",
       "firm": "sixt",
       "name": "Samsun Atakum",
@@ -6905,6 +7338,17 @@
       }
     },
     {
+      "key": "greenmotion:58335",
+      "firm": "greenmotion",
+      "name": "Samsun Havalimanı",
+      "province": "Samsun",
+      "airport": "SZF",
+      "ref": {
+        "id": "58335",
+        "name": "Samsun Havalimanı"
+      }
+    },
+    {
       "key": "enterprise:samsun-havalimani-arac-kiralama",
       "firm": "enterprise",
       "name": "Samsun Havalimanı (SZF)",
@@ -6935,6 +7379,17 @@
       "ref": {
         "id": "cdA_LacXKIEEYloefeZ3fCrrDjPeUm-eEcFDJryqxkz5nWjyOKmuXMca66Wkh2Sg",
         "name": "Samsun Şehir"
+      }
+    },
+    {
+      "key": "greenmotion:61628",
+      "firm": "greenmotion",
+      "name": "Samsun Şehir Merkezi",
+      "province": "Samsun",
+      "airport": null,
+      "ref": {
+        "id": "61628",
+        "name": "Samsun Şehir Merkezi"
       }
     },
     {
@@ -7192,6 +7647,17 @@
       }
     },
     {
+      "key": "greenmotion:61201",
+      "firm": "greenmotion",
+      "name": "Tokat Şehir Merkezi",
+      "province": "Tokat",
+      "airport": null,
+      "ref": {
+        "id": "61201",
+        "name": "Tokat Şehir Merkezi"
+      }
+    },
+    {
       "key": "garenta:e3079428-1189-4279-652e-08dd394ce1b3",
       "firm": "garenta",
       "name": "Trabzon Havalimanı",
@@ -7200,6 +7666,17 @@
       "ref": {
         "branchId": "eb3b175f-fcad-46ea-ba9a-3a3ac1121e7f",
         "locationId": "e3079428-1189-4279-652e-08dd394ce1b3",
+        "name": "Trabzon Havalimanı"
+      }
+    },
+    {
+      "key": "greenmotion:61828",
+      "firm": "greenmotion",
+      "name": "Trabzon Havalimanı",
+      "province": "Trabzon",
+      "airport": "TZX",
+      "ref": {
+        "id": "61828",
         "name": "Trabzon Havalimanı"
       }
     },

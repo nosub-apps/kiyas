@@ -1,0 +1,136 @@
+{
+ "data": [
+  {
+   "id": 390521426,
+   "external_id": 86862,
+   "name": "Fiat Egea veya benzeri",
+   "image": "https://gmvrl.fusemetrix.com/common/inc_imageget.php?id=5460&maxwidth=600&height=600&code=fb4c83",
+   "currency": "TRY",
+   "total_pp": 4528.6,
+   "total_poa": 0,
+   "poa_deposit": 0,
+   "insurance_deposit": 3000,
+   "insurance_excess": 0,
+   "original_price": 0,
+   "discount": 0,
+   "discount_percentage": null,
+   "loyalty_discount_applied": false,
+   "agent_discount_applied": false,
+   "group": "TR-C1",
+   "adults": 5,
+   "children": 0,
+   "luggage_small": 1,
+   "luggage_medium": 2,
+   "luggage_large": null,
+   "fuel": "Petrol",
+   "mpg": "0",
+   "acriss": "CDMV",
+   "co2": "136.00",
+   "excess": "0.00",
+   "refrigerated": 0,
+   "air_conditioning": 1,
+   "transmission": "Manual Unspecified Drive",
+   "is_drive_and_go": 0,
+   "default_product": {
+    "type": "BAS"
+   },
+   "charge_totals": {
+    "base_rental": 0,
+    "total_fees": 0
+   },
+   "mileage": null,
+   "fuel_policy": null,
+   "charges": {
+    "data": []
+   }
+  },
+  {
+   "id": 390521428,
+   "external_id": 83305,
+   "name": "Renault Clio, Otomatik veya benzeri, Benzinli",
+   "image": "https://gmvrl.fusemetrix.com/common/inc_imageget.php?id=8761&maxwidth=600&height=600&code=7690dd",
+   "currency": "TRY",
+   "total_pp": 4961.45,
+   "total_poa": 0,
+   "poa_deposit": 0,
+   "insurance_deposit": 3000,
+   "insurance_excess": 0,
+   "original_price": 0,
+   "discount": 0,
+   "discount_percentage": null,
+   "loyalty_discount_applied": false,
+   "agent_discount_applied": false,
+   "group": "TR-BCA",
+   "adults": 5,
+   "children": 0,
+   "luggage_small": 1,
+   "luggage_medium": 0,
+   "luggage_large": null,
+   "fuel": "Petrol",
+   "mpg": "0",
+   "acriss": "EDAR",
+   "co2": "95.00",
+   "excess": "0.00",
+   "refrigerated": 0,
+   "air_conditioning": 1,
+   "transmission": "Auto Unspecified Drive",
+   "is_drive_and_go": 0,
+   "default_product": {
+    "type": "BAS"
+   },
+   "charge_totals": {
+    "base_rental": 0,
+    "total_fees": 0
+   },
+   "mileage": null,
+   "fuel_policy": null,
+   "charges": {
+    "data": []
+   }
+  },
+  {
+   "id": 390521432,
+   "external_id": 96638,
+   "name": "Fiat Egea Sedan, Otomatik veya benzeri",
+   "image": "https://gmvrl.fusemetrix.com/common/inc_imageget.php?id=5323&maxwidth=600&height=600&code=db90f6",
+   "currency": "TRY",
+   "total_pp": 5627.42,
+   "total_poa": 0,
+   "poa_deposit": 0,
+   "insurance_deposit": 3000,
+   "insurance_excess": 0,
+   "original_price": 0,
+   "discount": 0,
+   "discount_percentage": null,
+   "loyalty_discount_applied": false,
+   "agent_discount_applied": false,
+   "group": "TR-ED",
+   "adults": 5,
+   "children": 0,
+   "luggage_small": 1,
+   "luggage_medium": 0,
+   "luggage_large": null,
+   "fuel": "Diesel",
+   "mpg": "0",
+   "acriss": "IDAD",
+   "co2": "0.00",
+   "excess": "0.00",
+   "refrigerated": 0,
+   "air_conditioning": 1,
+   "transmission": "Auto Unspecified Drive",
+   "is_drive_and_go": 0,
+   "default_product": {
+    "type": "BAS"
+   },
+   "charge_totals": {
+    "base_rental": 0,
+    "total_fees": 0
+   },
+   "mileage": null,
+   "fuel_policy": null,
+   "charges": {
+    "data": []
+   }
+  }
+ ]
+}

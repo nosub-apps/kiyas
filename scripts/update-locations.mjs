@@ -95,6 +95,26 @@ async function praticar() {
     });
 }
 
+// Green Motion lists its branches through the search box of its own site, which needs that page's token.
+async function greenmotion() {
+  const home = await fetch('https://greenmotion.com.tr/', { headers: { 'User-Agent': UA } });
+  const html = await home.text();
+  const csrf = /window\.csrf = "([^"]+)"/.exec(html)?.[1];
+  const country = /franchiseCountry = (\d+)/.exec(html)?.[1] ?? '57751';
+  const cookie = home.headers.getSetCookie().map((c) => c.split(';')[0]).join('; ');
+  const res = await getJson('https://greenmotion.com.tr/actions/algolia/default/search', {
+    method: 'POST',
+    headers: { 'X-CSRF-Token': csrf, 'Content-Type': 'application/json', Cookie: cookie },
+    body: JSON.stringify({ index: 'GMLIVE_locations', query: '', params: { hitsPerPage: 1000, filters: `country_id:${country}` } }),
+  });
+  return res.hits
+    .filter((l) => l.is_active && String(l.country_id) === country)
+    .map((l) => {
+      const name = (l.localisations?.tr?.name ?? l.name).replace(/\s+/g, ' ').trim();
+      return branch('greenmotion', { id: String(l.id), name }, name, provinceOf(l.city, name), looksLikeAirport(l.name), l.latitude, l.longitude);
+    });
+}
+
 // Garenta's API rejects scripted requests, so its list comes from a snapshot taken in a browser.
 // Garenta is only linked to, never queried; it never creates a location on its own.
 function garenta() {
@@ -124,7 +144,7 @@ function slug(text) {
 }
 
 async function main() {
-  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo, windycar, praticar };
+  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo, windycar, praticar, greenmotion };
   const all = [];
   for (const [firm, load] of Object.entries(loaders)) {
     const list = await load();

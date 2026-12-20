@@ -1,6 +1,7 @@
 import type { FirmId } from '../../shared/offer';
 import { enterpriseSource } from './enterprise';
 import { europcarSource } from './europcar';
+import { greenmotionSource } from './greenmotion';
 import { hertzSource } from './hertz';
 import type { Source } from './source';
 import { praticarSource } from './praticar';
@@ -16,4 +17,5 @@ export const SOURCES: Record<FirmId, Source> = {
   ziraatfilo: ziraatfiloSource,
   windycar: windycarSource,
   praticar: praticarSource,
+  greenmotion: greenmotionSource,
 };

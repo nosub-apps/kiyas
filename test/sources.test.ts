@@ -8,6 +8,7 @@ import { parseHertzOffers } from '../src/worker/sources/hertz';
 import { parseZiraatVehicles, ziraatDate } from '../src/worker/sources/ziraatfilo';
 import { parseWindycarOffers, windycarSearchUrl } from '../src/worker/sources/windycar';
 import { parsePraticarVehicles, praticarDate, praticarSearchUrl } from '../src/worker/sources/praticar';
+import { acrissClass, greenMotionQuoteForm, parseGreenMotionVehicles } from '../src/worker/sources/greenmotion';
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 
@@ -270,5 +271,44 @@ describe('praticar', () => {
 
   it('returns nothing when the branch is closed at that time', () => {
     expect(parsePraticarVehicles({ data: null, isSucceed: true, message: 'Alış şube seçilen tarih ve saatte çalışmamaktadır.' }, url)).toEqual([]);
+  });
+});
+
+describe('greenmotion', () => {
+  const offers = parseGreenMotionVehicles(JSON.parse(fixture('greenmotion-vehicles.json')));
+
+  it('fills the quote form the way the site does', () => {
+    const form = greenMotionQuoteForm('57911', { pickup: '2026-12-27T10:00', dropoff: '2026-12-30T09:30' });
+    expect(Object.fromEntries(form)).toMatchObject({
+      start_date: '2026-12-27', start_time: '10:00', end_date: '2026-12-30', end_time: '09:30',
+      pickup_location_id: '57911', dropoff_location_id: '57911', locale: 'tr',
+    });
+  });
+
+  it('reads price, deposit, gear and fuel of a car', () => {
+    expect(offers).toHaveLength(3);
+    expect(offers[0]).toMatchObject({
+      firm: 'greenmotion',
+      model: 'Fiat Egea veya benzeri',
+      carClass: 'Kompakt',
+      gear: 'manual',
+      fuel: 'petrol',
+      totalPrice: 4528.6,
+      listPrice: null,
+      deposit: 3000,
+      urlNeedsNewSearch: true,
+    });
+    expect(offers[1]).toMatchObject({ model: 'Renault Clio veya benzeri', gear: 'automatic', carClass: 'Ekonomik' });
+    expect(offers[0].imageUrl).toMatch(/^https:\/\/gmvrl\.fusemetrix\.com\//);
+  });
+
+  it('names ACRISS classes', () => {
+    expect(acrissClass('CFAR')).toBe('Kompakt · SUV');
+    expect(acrissClass('IDAD')).toBe('Orta');
+    expect(acrissClass('')).toBe('');
+  });
+
+  it('returns nothing for an unexpected answer', () => {
+    expect(parseGreenMotionVehicles({ message: 'x' })).toEqual([]);
   });
 });
