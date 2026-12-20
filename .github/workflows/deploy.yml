@@ -64,7 +64,7 @@ jobs:
             echo "::warning::Worker adresi bilinmiyor; site yerel Worker adresiyle derlendi. KIYAS_API_URL degiskenini girin."
           fi
           npm run build
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
