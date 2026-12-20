@@ -6,6 +6,7 @@ import { europcarOffers, europcarSearchUrl, parseEuropcarVehicles } from '../src
 import { enterpriseSearchUrl, parseEnterpriseOffers } from '../src/worker/sources/enterprise';
 import { parseHertzOffers } from '../src/worker/sources/hertz';
 import { parseZiraatVehicles, ziraatDate } from '../src/worker/sources/ziraatfilo';
+import { parseWindycarOffers, windycarSearchUrl } from '../src/worker/sources/windycar';
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 
@@ -187,5 +188,44 @@ describe('ziraatfilo', () => {
     expect(parseZiraatVehicles(null)).toEqual([]);
     expect(parseZiraatVehicles({ error: 'x' })).toEqual([]);
     expect(parseZiraatVehicles({ data: [{ price: { total_price: 0 } }] })).toEqual([]);
+  });
+});
+
+describe('windycar', () => {
+  const url = windycarSearchUrl('49', { pickup: '2026-12-27T10:00', dropoff: '2026-12-30T10:00' });
+  const offers = parseWindycarOffers(fixture('windycar-kirala.html'), url);
+
+  it('builds the same search address the site uses', () => {
+    expect(url).toBe(
+      'https://www.windycar.com.tr/Kirala?ActiveLangID=1&Lang=tr&PickupLocation=49&remember2=on&DropLocation=0&StartDate=27.12.2026&PickTime=10%3A00&EndDate=30.12.2026&DropTime=10%3A00&couponCode=',
+    );
+  });
+
+  it('skips cars marked unavailable', () => {
+    expect(offers).toHaveLength(2);
+  });
+
+  it('reads both prices, limits and photo of a car', () => {
+    expect(offers[0]).toMatchObject({
+      firm: 'windycar',
+      model: 'FIAT FIORINO veya benzeri',
+      carClass: 'Ekonomik · MPV',
+      gear: 'manual',
+      fuel: 'petrol',
+      totalPrice: 3633,
+      listPrice: 4542,
+      deposit: 4000,
+      minDriverAge: 21,
+      minLicenseYears: 1,
+      mileage: { km: 1500, per: 'rental' },
+      imageUrl: 'https://www.windycar.com.tr/dosya/800/sinif/43-17-55-fiat-fiorino.png',
+      url,
+      urlNeedsNewSearch: false,
+    });
+    expect(offers[0].included).toContain('Muafiyet Güvencesi');
+  });
+
+  it('returns nothing for a page without cars', () => {
+    expect(parseWindycarOffers('<html>Belirttiğiniz kriterlere göre maalesef hiçbir araç bulunamadı.</html>', url)).toEqual([]);
   });
 });

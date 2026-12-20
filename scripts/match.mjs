@@ -1,4 +1,4 @@
-import { AIRPORTS, DISTRICT_PROVINCE, PROVINCES } from './turkey.mjs';
+import { AIRPORT_BY_NAME, AIRPORTS, DISTRICT_PROVINCE, PROVINCES } from './turkey.mjs';
 
 export function fold(text) {
   return String(text ?? '')
@@ -38,7 +38,9 @@ function distanceKm(aLat, aLon, bLat, bLon) {
 }
 
 export function looksLikeAirport(name) {
-  return /havaliman|havaalan|airport/.test(fold(name));
+  const t = fold(name);
+  // "Airport AVM" is a shopping centre in Yenibosna, not an airport.
+  return /havaliman|havaalan|airport/.test(t) && !/airport avm/.test(t);
 }
 
 /** Finds the airport of a branch by distance, by an IATA code in its name, or by its province. */
@@ -47,6 +49,8 @@ export function airportOf(name, lat, lon, province) {
   if (near) return near;
   const code = /\(([A-Z]{3})\)/.exec(name ?? '')?.[1];
   if (code && AIRPORTS.some((a) => a.iata === code)) return code;
+  const named = AIRPORT_BY_NAME.find(([re]) => re.test(fold(name ?? '')))?.[1];
+  if (named) return named;
   const inProvince = AIRPORTS.filter((a) => a.province === province);
   return inProvince.length === 1 ? inProvince[0].iata : null;
 }

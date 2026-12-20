@@ -1,7 +1,7 @@
 // Rebuilds data/locations.json from the firms' public branch lists.
 // Run: npm run locations:update  (needs network access to the firm sites)
 import { readFileSync, writeFileSync } from 'node:fs';
-import { AIRPORTS, HERTZ_AIRPORT_BY_NAME } from './turkey.mjs';
+import { AIRPORTS, AIRPORT_BY_NAME } from './turkey.mjs';
 import { airportBranchRank, airportOf, cityBranchRank, fold, looksLikeAirport, provinceOf } from './match.mjs';
 
 const UA =
@@ -56,7 +56,7 @@ async function hertz() {
   return data.map((o) => {
     const name = o.Value.replace(/\s+/g, ' ').trim();
     const folded = fold(name);
-    const airport = HERTZ_AIRPORT_BY_NAME.find(([re]) => re.test(folded))?.[1] ?? null;
+    const airport = AIRPORT_BY_NAME.find(([re]) => re.test(folded))?.[1] ?? null;
     return { firm: 'hertz', ref: { id: String(o.Key), name }, name, province: provinceOf(name), airport, isAirport: Boolean(airport) };
   });
 }
@@ -67,6 +67,19 @@ async function ziraatfilo() {
     const name = o.name.replace(/\s+/g, ' ').trim();
     return branch('ziraatfilo', { id: o.id, name }, name, provinceOf(o.city, name), /havaliman|havaalan/i.test(name), o.latitude, o.longitude);
   });
+}
+
+async function windycar() {
+  const res = await fetch('https://www.windycar.com.tr/', { headers: { 'User-Agent': UA } });
+  if (!res.ok) throw new Error(`windycar -> ${res.status}`);
+  const html = await res.text();
+  const select = /<select id="PickupLocation"[\s\S]*?<\/select>/.exec(html)?.[0] ?? '';
+  return [...select.matchAll(/<option value="(\d+)" data-icon="(\w+)">([^<]+)<\/option>/g)]
+    .filter(([, id]) => id !== '0')
+    .map(([, id, icon, raw]) => {
+      const name = raw.replace(/\s+/g, ' ').trim();
+      return branch('windycar', { id, name }, name, provinceOf(name), icon === 'airport');
+    });
 }
 
 // Garenta's API rejects scripted requests, so its list comes from a snapshot taken in a browser.
@@ -98,7 +111,7 @@ function slug(text) {
 }
 
 async function main() {
-  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo };
+  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo, windycar };
   const all = [];
   for (const [firm, load] of Object.entries(loaders)) {
     const list = await load();

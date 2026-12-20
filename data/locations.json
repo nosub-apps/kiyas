@@ -37,6 +37,11 @@
           "name": "İstanbul Havalimanı (IST)",
           "key": "ziraatfilo:4a0cc963-1dc1-451a-9393-0ee217661bce"
         },
+        "windycar": {
+          "id": "37",
+          "name": "İstanbul Havalimanı",
+          "key": "windycar:37"
+        },
         "garenta": {
           "branchId": "30e4350a-84e2-47de-afb0-a1347454080e",
           "locationId": "0661ed1e-48d2-428a-6535-08dd394ce1b3",
@@ -76,6 +81,11 @@
           "name": "İstanbul Sabiha Gökçen Havalimanı (SAW)",
           "key": "ziraatfilo:875efa1d-a01e-418a-bc70-e0b4a2f3dee3"
         },
+        "windycar": {
+          "id": "18",
+          "name": "İstanbul Sabiha Gökçen Havalimanı",
+          "key": "windycar:18"
+        },
         "garenta": {
           "branchId": "63a5fbea-c454-49ce-abde-253335d9275d",
           "locationId": "8d272132-0ac9-4c06-6537-08dd394ce1b3",
@@ -114,6 +124,11 @@
           "id": "1bfc24a4-1156-4f7d-aa22-c76584b83082",
           "name": "Ankara Esenboğa Havaalanı (ESB)",
           "key": "ziraatfilo:1bfc24a4-1156-4f7d-aa22-c76584b83082"
+        },
+        "windycar": {
+          "id": "17",
+          "name": "Ankara Esenboğa Havalimanı",
+          "key": "windycar:17"
         },
         "garenta": {
           "branchId": "f90006d7-c77f-4589-9a9a-4fe3123a1123",
@@ -159,6 +174,11 @@
           "name": "İzmir Adnan Menderes Havalimanı (ADB)",
           "key": "ziraatfilo:e6c717b5-aba2-45e1-9863-598d657df074"
         },
+        "windycar": {
+          "id": "19",
+          "name": "İzmir Adnan Menderes Havalimanı",
+          "key": "windycar:19"
+        },
         "garenta": {
           "branchId": "9a26d34d-384f-4311-885f-a3e6b64f7fda",
           "locationId": "ca4d6321-e276-43d8-cce1-08dd394d6572",
@@ -197,6 +217,11 @@
           "id": "5ca31558-a3f1-411b-9eff-3ffaea12078e",
           "name": "Antalya Havalimanı (AYT)",
           "key": "ziraatfilo:5ca31558-a3f1-411b-9eff-3ffaea12078e"
+        },
+        "windycar": {
+          "id": "30",
+          "name": "Antalya Havalimanı",
+          "key": "windycar:30"
         }
       }
     },
@@ -257,6 +282,11 @@
           "name": "Çukurova Uluslararası Havalimanı (COV)",
           "key": "ziraatfilo:83f16ebc-89a7-4782-84d8-4588928b875c"
         },
+        "windycar": {
+          "id": "14",
+          "name": "Mersin Çukurova Havalimanı",
+          "key": "windycar:14"
+        },
         "garenta": {
           "branchId": "2b26888e-f2f2-4296-b12e-44e2436a162e",
           "locationId": "c1fe8d02-b9e7-4dfe-cce1-08df4bb83df9",
@@ -296,6 +326,11 @@
           "name": "Muğla Dalaman Havalimanı (DLM)",
           "key": "ziraatfilo:0fff134c-1b67-44c6-8505-b5029a32e4dc"
         },
+        "windycar": {
+          "id": "41",
+          "name": "Muğla Dalaman Havalimanı",
+          "key": "windycar:41"
+        },
         "garenta": {
           "branchId": "679da30a-c74d-460d-b0dc-4ec61001b848",
           "locationId": "da3f5b02-fd8c-43ea-ccd6-08dd394d6572",
@@ -334,6 +369,11 @@
           "id": "9d8a1853-d59c-43f2-8151-c2dea63dd88f",
           "name": "Muğla Milas Bodrum Havalimanı (BJV)",
           "key": "ziraatfilo:9d8a1853-d59c-43f2-8151-c2dea63dd88f"
+        },
+        "windycar": {
+          "id": "20",
+          "name": "Muğla Bodrum Havalimanı",
+          "key": "windycar:20"
         },
         "garenta": {
           "branchId": "465f792a-a04b-46f8-b6ac-5f6c58c5ab2a",
@@ -413,6 +453,11 @@
           "name": "Trabzon Uluslararası Havalimanı (TZX)",
           "key": "ziraatfilo:d83316ac-3aeb-4166-9ecf-7e5b46f5b63c"
         },
+        "windycar": {
+          "id": "31",
+          "name": "Trabzon Havalimanı",
+          "key": "windycar:31"
+        },
         "garenta": {
           "branchId": "eb3b175f-fcad-46ea-ba9a-3a3ac1121e7f",
           "locationId": "e3079428-1189-4279-652e-08dd394ce1b3",
@@ -451,6 +496,11 @@
           "id": "b0526a9f-91d7-40b9-9700-f9ec767874ab",
           "name": "Kayseri Havalimanı",
           "key": "ziraatfilo:b0526a9f-91d7-40b9-9700-f9ec767874ab"
+        },
+        "windycar": {
+          "id": "13",
+          "name": "Kayseri Erkilet Havalimanı",
+          "key": "windycar:13"
         },
         "garenta": {
           "branchId": "aa379038-1e1c-4410-a0bb-d0f4a1ea247e",
@@ -947,6 +997,11 @@
           "slug": "rize-arac-kiralama",
           "name": "Rize Artvin Havalimanı (RZV)",
           "key": "enterprise:rize-arac-kiralama"
+        },
+        "windycar": {
+          "id": "54",
+          "name": "Rize Artvin Havalimanı",
+          "key": "windycar:54"
         }
       }
     },
@@ -1139,6 +1194,11 @@
           "name": "Ankara Batıkent",
           "key": "ziraatfilo:2ff633de-22b6-4b9b-8387-28f62fa98aa9"
         },
+        "windycar": {
+          "id": "49",
+          "name": "Ankara Yüksek Hızlı Tren Garı Şubesi",
+          "key": "windycar:49"
+        },
         "garenta": {
           "branchId": "0dec6706-1a6d-43cc-984b-37451ca446cd",
           "locationId": "38361819-368b-474e-652d-08dd394ce1b3",
@@ -1276,6 +1336,11 @@
           "id": "7a40c11e-87b5-4c0f-8128-d983f88fc6b3",
           "name": "Bursa",
           "key": "ziraatfilo:7a40c11e-87b5-4c0f-8128-d983f88fc6b3"
+        },
+        "windycar": {
+          "id": "83",
+          "name": "Bursa Nilüfer",
+          "key": "windycar:83"
         },
         "garenta": {
           "branchId": "c2833731-0cba-40d8-aa9a-dc8b2269f0d6",
@@ -1546,6 +1611,11 @@
           "name": "İstanbul Ataşehir",
           "key": "ziraatfilo:25c8bbda-edd2-435d-9533-5c3cc9575167"
         },
+        "windycar": {
+          "id": "79",
+          "name": "İstanbul Bostancı İDO",
+          "key": "windycar:79"
+        },
         "garenta": {
           "branchId": "a3b5fe6b-e387-4dd4-8e27-73493e1f0eab",
           "locationId": "65854052-002d-4b8a-6541-08dd394ce1b3",
@@ -1579,6 +1649,11 @@
           "id": "203b68ed-42ba-4694-9bfc-5340f1cb1ba9",
           "name": "İzmir Bayraklı",
           "key": "ziraatfilo:203b68ed-42ba-4694-9bfc-5340f1cb1ba9"
+        },
+        "windycar": {
+          "id": "46",
+          "name": "İzmir Gaziemir Şubesi",
+          "key": "windycar:46"
         },
         "garenta": {
           "branchId": "740e671c-4894-4613-aba9-ee8eb83bfd57",
@@ -2345,6 +2420,17 @@
       }
     },
     {
+      "key": "windycar:17",
+      "firm": "windycar",
+      "name": "Ankara Esenboğa Havalimanı",
+      "province": "Ankara",
+      "airport": "ESB",
+      "ref": {
+        "id": "17",
+        "name": "Ankara Esenboğa Havalimanı"
+      }
+    },
+    {
       "key": "enterprise:ankara-golbasi-arac-kiralama",
       "firm": "enterprise",
       "name": "Ankara Gölbaşı",
@@ -2524,6 +2610,17 @@
       }
     },
     {
+      "key": "windycar:49",
+      "firm": "windycar",
+      "name": "Ankara Yüksek Hızlı Tren Garı Şubesi",
+      "province": "Ankara",
+      "airport": null,
+      "ref": {
+        "id": "49",
+        "name": "Ankara Yüksek Hızlı Tren Garı Şubesi"
+      }
+    },
+    {
       "key": "enterprise:alanya-gazipasa-arac-kiralama",
       "firm": "enterprise",
       "name": "Alanya Gazipaşa Havalimanı",
@@ -2591,6 +2688,17 @@
       }
     },
     {
+      "key": "windycar:30",
+      "firm": "windycar",
+      "name": "Antalya Havalimanı",
+      "province": "Antalya",
+      "airport": "AYT",
+      "ref": {
+        "id": "30",
+        "name": "Antalya Havalimanı"
+      }
+    },
+    {
       "key": "ziraatfilo:5ca31558-a3f1-411b-9eff-3ffaea12078e",
       "firm": "ziraatfilo",
       "name": "Antalya Havalimanı (AYT)",
@@ -2634,6 +2742,17 @@
       "ref": {
         "id": "sj5_eq7M7Zz7I5SMnIaD8xAxfe1UKAE4ldX-BP7LduySPGSw3e26SApGV5cCzLOS",
         "name": "Antalya Havalimanı Dış Hatlar T2"
+      }
+    },
+    {
+      "key": "windycar:33",
+      "firm": "windycar",
+      "name": "Antalya Havalimanı Dış Hatlar Terminali",
+      "province": "Antalya",
+      "airport": "AYT",
+      "ref": {
+        "id": "33",
+        "name": "Antalya Havalimanı Dış Hatlar Terminali"
       }
     },
     {
@@ -3034,6 +3153,17 @@
       "airport": null,
       "ref": {
         "slug": "bursa-nilufer-arac-kiralama",
+        "name": "Bursa Nilüfer"
+      }
+    },
+    {
+      "key": "windycar:83",
+      "firm": "windycar",
+      "name": "Bursa Nilüfer",
+      "province": "Bursa",
+      "airport": null,
+      "ref": {
+        "id": "83",
         "name": "Bursa Nilüfer"
       }
     },
@@ -3906,6 +4036,17 @@
       }
     },
     {
+      "key": "windycar:79",
+      "firm": "windycar",
+      "name": "İstanbul Bostancı İDO",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "79",
+        "name": "İstanbul Bostancı İDO"
+      }
+    },
+    {
       "key": "enterprise:cevahir-halic-avm-arac-kiralama",
       "firm": "enterprise",
       "name": "İstanbul Cevahir Haliç Avm",
@@ -4033,6 +4174,17 @@
       }
     },
     {
+      "key": "windycar:80",
+      "firm": "windycar",
+      "name": "İstanbul Harem İDO",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "80",
+        "name": "İstanbul Harem İDO"
+      }
+    },
+    {
       "key": "europcar:2IJ8YQ0DNiINCICtdS-ZWlVYWj06l1j-Wf5sqkVArbvvaSU-x3n8yCn7ZAB9MP0F",
       "firm": "europcar",
       "name": "İstanbul Havalimanı",
@@ -4066,6 +4218,17 @@
         "code": "İST54",
         "name": "İstanbul Havalimanı",
         "country": "Türkiye"
+      }
+    },
+    {
+      "key": "windycar:37",
+      "firm": "windycar",
+      "name": "İstanbul Havalimanı",
+      "province": "İstanbul",
+      "airport": "IST",
+      "ref": {
+        "id": "37",
+        "name": "İstanbul Havalimanı"
       }
     },
     {
@@ -4273,6 +4436,17 @@
       }
     },
     {
+      "key": "windycar:1",
+      "firm": "windycar",
+      "name": "İstanbul Maltepe Şubesi",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "1",
+        "name": "İstanbul Maltepe Şubesi"
+      }
+    },
+    {
       "key": "hertz:43",
       "firm": "hertz",
       "name": "İstanbul Maltepe Şubesi (IST66)",
@@ -4371,6 +4545,17 @@
       "ref": {
         "branchId": "63a5fbea-c454-49ce-abde-253335d9275d",
         "locationId": "8d272132-0ac9-4c06-6537-08dd394ce1b3",
+        "name": "İstanbul Sabiha Gökçen Havalimanı"
+      }
+    },
+    {
+      "key": "windycar:18",
+      "firm": "windycar",
+      "name": "İstanbul Sabiha Gökçen Havalimanı",
+      "province": "İstanbul",
+      "airport": "SAW",
+      "ref": {
+        "id": "18",
         "name": "İstanbul Sabiha Gökçen Havalimanı"
       }
     },
@@ -4587,6 +4772,17 @@
       }
     },
     {
+      "key": "windycar:25",
+      "firm": "windycar",
+      "name": "İstanbul Üsküdar Zeynep Kamil Şubesi",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "25",
+        "name": "İstanbul Üsküdar Zeynep Kamil Şubesi"
+      }
+    },
+    {
       "key": "europcar:EHhSvHqVtedmbZSPLIlwf-S9vjfPW_FfaAI-KmY7ohkoKGJr6LSD6gFpTP1ujpWw",
       "firm": "europcar",
       "name": "İstanbul Vadi",
@@ -4595,6 +4791,17 @@
       "ref": {
         "id": "EHhSvHqVtedmbZSPLIlwf-S9vjfPW_FfaAI-KmY7ohkoKGJr6LSD6gFpTP1ujpWw",
         "name": "İstanbul Vadi"
+      }
+    },
+    {
+      "key": "windycar:72",
+      "firm": "windycar",
+      "name": "İstanbul Vadi İstanbul Avm",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "72",
+        "name": "İstanbul Vadi İstanbul Avm"
       }
     },
     {
@@ -4637,7 +4844,7 @@
       "firm": "enterprise",
       "name": "İstanbul Yenibosna Airport Avm",
       "province": "İstanbul",
-      "airport": "IST",
+      "airport": null,
       "ref": {
         "slug": "yenibosna-airport-avm-arac-kiralama",
         "name": "İstanbul Yenibosna Airport Avm"
@@ -4648,7 +4855,7 @@
       "firm": "garenta",
       "name": "İstanbul Yenibosna Airport AVM",
       "province": "İstanbul",
-      "airport": "IST",
+      "airport": null,
       "ref": {
         "branchId": "94a9a373-4a41-4d78-92fc-f89074e5226f",
         "locationId": "611f6a64-199f-45e1-6529-08dd394ce1b3",
@@ -4660,12 +4867,34 @@
       "firm": "sixt",
       "name": "İstanbul Yenibosna Airport AVM",
       "province": "İstanbul",
-      "airport": "IST",
+      "airport": null,
       "ref": {
         "id": "0fc9ab76-43e4-4dd6-8797-0b074c2cc7de",
         "code": "İST59",
         "name": "İstanbul Yenibosna Airport AVM",
         "country": "Türkiye"
+      }
+    },
+    {
+      "key": "windycar:44",
+      "firm": "windycar",
+      "name": "İstanbul Yenibosna Airport AVM Şubesi",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "44",
+        "name": "İstanbul Yenibosna Airport AVM Şubesi"
+      }
+    },
+    {
+      "key": "windycar:81",
+      "firm": "windycar",
+      "name": "İstanbul Yenikapı İDO",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "81",
+        "name": "İstanbul Yenikapı İDO"
       }
     },
     {
@@ -4717,6 +4946,17 @@
       }
     },
     {
+      "key": "windycar:19",
+      "firm": "windycar",
+      "name": "İzmir Adnan Menderes Havalimanı",
+      "province": "İzmir",
+      "airport": "ADB",
+      "ref": {
+        "id": "19",
+        "name": "İzmir Adnan Menderes Havalimanı"
+      }
+    },
+    {
       "key": "ziraatfilo:e6c717b5-aba2-45e1-9863-598d657df074",
       "firm": "ziraatfilo",
       "name": "İzmir Adnan Menderes Havalimanı (ADB)",
@@ -4763,6 +5003,17 @@
       }
     },
     {
+      "key": "windycar:8",
+      "firm": "windycar",
+      "name": "İzmir Adnan Menderes Havalimanı Dış Hatlar Terminali",
+      "province": "İzmir",
+      "airport": "ADB",
+      "ref": {
+        "id": "8",
+        "name": "İzmir Adnan Menderes Havalimanı Dış Hatlar Terminali"
+      }
+    },
+    {
       "key": "europcar:Nkj4toWlPLgiIQMBYXy-XC8IKb8QLRAZXAkXf8RJROeGZCtTrZpIJYJAbqc-1Loh",
       "firm": "europcar",
       "name": "İzmir Adnan Menderes Havalimanı İç Hatlar",
@@ -4771,6 +5022,17 @@
       "ref": {
         "id": "Nkj4toWlPLgiIQMBYXy-XC8IKb8QLRAZXAkXf8RJROeGZCtTrZpIJYJAbqc-1Loh",
         "name": "İzmir Adnan Menderes Havalimanı İç Hatlar"
+      }
+    },
+    {
+      "key": "windycar:9",
+      "firm": "windycar",
+      "name": "İzmir Adnan Menderes Havalimanı İç Hatlar Terminali",
+      "province": "İzmir",
+      "airport": "ADB",
+      "ref": {
+        "id": "9",
+        "name": "İzmir Adnan Menderes Havalimanı İç Hatlar Terminali"
       }
     },
     {
@@ -4862,6 +5124,17 @@
       "ref": {
         "slug": "izmir-havalimani-dis-hatlar-arac-kiralama",
         "name": "İzmir Dış Hatlar (ADB)"
+      }
+    },
+    {
+      "key": "windycar:46",
+      "firm": "windycar",
+      "name": "İzmir Gaziemir Şubesi",
+      "province": "İzmir",
+      "airport": null,
+      "ref": {
+        "id": "46",
+        "name": "İzmir Gaziemir Şubesi"
       }
     },
     {
@@ -5055,6 +5328,17 @@
       "airport": "ASR",
       "ref": {
         "id": "OKTg287q28wWW6JyEJmeVGzkADstn0B9mFtq_jnSEt29Pzh9kteSwzgxOV6nfuKR",
+        "name": "Kayseri Erkilet Havalimanı"
+      }
+    },
+    {
+      "key": "windycar:13",
+      "firm": "windycar",
+      "name": "Kayseri Erkilet Havalimanı",
+      "province": "Kayseri",
+      "airport": "ASR",
+      "ref": {
+        "id": "13",
         "name": "Kayseri Erkilet Havalimanı"
       }
     },
@@ -5579,6 +5863,17 @@
       }
     },
     {
+      "key": "windycar:14",
+      "firm": "windycar",
+      "name": "Mersin Çukurova Havalimanı",
+      "province": "Mersin",
+      "airport": "COV",
+      "ref": {
+        "id": "14",
+        "name": "Mersin Çukurova Havalimanı"
+      }
+    },
+    {
       "key": "sixt:bacc75b8-1b2a-42d7-9055-5379edbeec53",
       "firm": "sixt",
       "name": "Mersin Merkez",
@@ -5707,6 +6002,17 @@
       }
     },
     {
+      "key": "windycar:20",
+      "firm": "windycar",
+      "name": "Muğla Bodrum Havalimanı",
+      "province": "Muğla",
+      "airport": "BJV",
+      "ref": {
+        "id": "20",
+        "name": "Muğla Bodrum Havalimanı"
+      }
+    },
+    {
       "key": "enterprise:bodrum-havalimani-arac-kiralama",
       "firm": "enterprise",
       "name": "Muğla Bodrum Havalimanı İç Hatlar (BJV)",
@@ -5772,6 +6078,17 @@
       "ref": {
         "branchId": "679da30a-c74d-460d-b0dc-4ec61001b848",
         "locationId": "da3f5b02-fd8c-43ea-ccd6-08dd394d6572",
+        "name": "Muğla Dalaman Havalimanı"
+      }
+    },
+    {
+      "key": "windycar:41",
+      "firm": "windycar",
+      "name": "Muğla Dalaman Havalimanı",
+      "province": "Muğla",
+      "airport": "DLM",
+      "ref": {
+        "id": "41",
         "name": "Muğla Dalaman Havalimanı"
       }
     },
@@ -6021,6 +6338,17 @@
       "ref": {
         "slug": "ordu-havalimani-arac-kiralama",
         "name": "Ordu Giresun Havalimanı (OGU)"
+      }
+    },
+    {
+      "key": "windycar:54",
+      "firm": "windycar",
+      "name": "Rize Artvin Havalimanı",
+      "province": "Rize",
+      "airport": "RZV",
+      "ref": {
+        "id": "54",
+        "name": "Rize Artvin Havalimanı"
       }
     },
     {
@@ -6452,6 +6780,17 @@
       }
     },
     {
+      "key": "windycar:31",
+      "firm": "windycar",
+      "name": "Trabzon Havalimanı",
+      "province": "Trabzon",
+      "airport": "TZX",
+      "ref": {
+        "id": "31",
+        "name": "Trabzon Havalimanı"
+      }
+    },
+    {
       "key": "europcar:VOGAV07UsjVuxOAJzm4KzE7D1sHc_LaL16Y7TJDjr7UR7d-wHCI68G3FzE8O8FJ8",
       "firm": "europcar",
       "name": "Trabzon Havalimanı (Dış Hatlar)",
@@ -6482,6 +6821,28 @@
       "ref": {
         "slug": "trabzon-havalimani-arac-kiralama",
         "name": "Trabzon Havalimanı (TZX)"
+      }
+    },
+    {
+      "key": "windycar:35",
+      "firm": "windycar",
+      "name": "Trabzon Havalimanı Dış Hatlar Terminali",
+      "province": "Trabzon",
+      "airport": "TZX",
+      "ref": {
+        "id": "35",
+        "name": "Trabzon Havalimanı Dış Hatlar Terminali"
+      }
+    },
+    {
+      "key": "windycar:34",
+      "firm": "windycar",
+      "name": "Trabzon Havalimanı İç Hatlar Terminali",
+      "province": "Trabzon",
+      "airport": "TZX",
+      "ref": {
+        "id": "34",
+        "name": "Trabzon Havalimanı İç Hatlar Terminali"
       }
     },
     {

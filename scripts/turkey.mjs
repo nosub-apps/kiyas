@@ -59,12 +59,14 @@ export const AIRPORTS = [
   { iata: 'TEQ', tr: 'Tekirdağ Çorlu Havalimanı', en: 'Tekirdağ Çorlu Airport', province: 'Tekirdağ', lat: 41.1382, lon: 27.9191 },
 ];
 
-// Hertz publishes no coordinates; its office codes start with the airport or city code.
-export const HERTZ_AIRPORT_BY_NAME = [
+// For firms that publish no coordinates (Hertz, WindyCar): the airport a branch name points at.
+export const AIRPORT_BY_NAME = [
   [/istanbul havalimani/, 'IST'],
   [/sabiha/, 'SAW'],
   [/izmir havalimani/, 'ADB'],
   [/adana havalimani|cukurova/, 'COV'],
   [/antalya havalimani/, 'AYT'],
   [/esenboga|ankara havalimani/, 'ESB'],
+  [/bodrum/, 'BJV'],
+  [/dalaman/, 'DLM'],
 ];
