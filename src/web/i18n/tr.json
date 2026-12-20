@@ -129,5 +129,8 @@
   "place.groupCities": "Şehirler",
   "place.groupAirports": "Havalimanları",
   "place.groupBranches": "Şubeler",
-  "place.none": "Bu adla bir şehir, havalimanı ya da şube yok. Başka bir yazımla deneyin."
+  "place.none": "Bu adla bir şehir, havalimanı ya da şube yok. Başka bir yazımla deneyin.",
+  "search.previousMonth": "Önceki ay",
+  "search.nextMonth": "Sonraki ay",
+  "search.chooseDate": "tarih seçin"
 }

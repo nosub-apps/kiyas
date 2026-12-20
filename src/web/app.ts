@@ -18,7 +18,9 @@ import {
   type SortOrder,
 } from './results/filter';
 import { ApiError, searchFirm } from './search/api';
-import { defaultDates, TIMES } from './search/defaults';
+import { addDays } from './search/calendar';
+import { datePicker, type DatePicker } from './search/date-picker';
+import { defaultDates, isoDate, TIMES } from './search/defaults';
 import { buildPlaces, expandPlaces, fold, MAX_BRANCHES, searchPlaces, type Place } from './search/places';
 import { readSetting, writeSetting } from './settings/store';
 import { currentTheme, setTheme, THEME_CHOICES, type ThemeChoice } from './theme/theme';
@@ -299,9 +301,26 @@ export function startApp(root: HTMLElement): void {
   // ---- Search form ----------------------------------------------------------------------------
 
   function searchForm(): HTMLElement {
+    const today = isoDate(new Date());
+    const pickers = {} as Record<'pickup' | 'dropoff', DatePicker>;
     const dateTime = (prefix: 'pickup' | 'dropoff') => {
-      const date = el('input', { id: `${prefix}-date`, type: 'date', required: true, value: state[`${prefix}Date`] });
-      date.addEventListener('change', () => (state[`${prefix}Date`] = date.value));
+      const picker = datePicker({
+        id: `${prefix}-date`,
+        label: t(`search.${prefix}` as MessageKey),
+        value: state[`${prefix}Date`],
+        min: today,
+        language: state.language,
+        texts: { previousMonth: t('search.previousMonth'), nextMonth: t('search.nextMonth'), choose: t('search.chooseDate') },
+        onChange: (v) => {
+          state[`${prefix}Date`] = v;
+          // A return date before the pickup moves with it, as on the firms' own sites.
+          if (prefix === 'pickup' && state.dropoffDate <= v) {
+            state.dropoffDate = addDays(v, 1);
+            pickers.dropoff.setValue(state.dropoffDate);
+          }
+        },
+      });
+      pickers[prefix] = picker;
       const time = el(
         'select',
         { id: `${prefix}-time`, 'aria-label': `${t(`search.${prefix}` as MessageKey)} ${t('search.time')}` },
@@ -312,7 +331,7 @@ export function startApp(root: HTMLElement): void {
         'fieldset',
         { class: 'when' },
         el('legend', {}, t(`search.${prefix}` as MessageKey)),
-        el('label', { class: 'field' }, el('span', {}, t('search.date')), date),
+        el('div', { class: 'field' }, el('span', { 'aria-hidden': 'true' }, t('search.date')), picker.root),
         el('label', { class: 'field' }, el('span', {}, t('search.time')), time),
       );
     };

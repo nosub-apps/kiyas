@@ -6,6 +6,8 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/), sürüm numa
 
 - Vites seçimi arama formunda; sonuçlar baştan seçilen vitese göre listelenir.
 - Filtre paneli geniş ekranda kendi içinde kayar, sayfa yerinde kalır.
+- Tarih alanı ve takvim sitenin diline uyar: Türkçede 27.12.2026 ve Pazartesi'yle başlayan hafta, İngilizcede Dec 27, 2026.
+- Ziraat Filo fiyatları (31 şube).
 
 ### Eklenenler
 

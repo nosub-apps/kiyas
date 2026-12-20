@@ -129,5 +129,8 @@
   "place.groupCities": "Cities",
   "place.groupAirports": "Airports",
   "place.groupBranches": "Branches",
-  "place.none": "No city, airport or branch by that name. Try another spelling."
+  "place.none": "No city, airport or branch by that name. Try another spelling.",
+  "search.previousMonth": "Previous month",
+  "search.nextMonth": "Next month",
+  "search.chooseDate": "choose a date"
 }
