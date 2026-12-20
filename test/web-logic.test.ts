@@ -3,7 +3,7 @@ import { emptyDetails } from '../src/shared/offer';
 import { AREAS, BRANCHES, findBranch } from '../src/shared/locations';
 import { detectLanguage, translate } from '../src/web/i18n/i18n';
 import { applyFilters, availableValues, emptyFilters, kmPerDay, rentalDays, savingPercent, type ResultOffer } from '../src/web/results/filter';
-import { buildPlaces, expandPlaces, fold, MAX_BRANCHES, searchPlaces } from '../src/web/search/places';
+import { buildPlaces, expandPlaces, fold, MAX_BRANCHES, searchPlaces, spotOf } from '../src/web/search/places';
 import { contrastRatio } from '../src/web/theme/contrast';
 import { DARK, LIGHT, type Palette } from '../src/web/theme/tokens';
 import { defaultDates } from '../src/web/search/defaults';
@@ -88,7 +88,7 @@ describe('places', () => {
     expect(found[0].kind).toBe('airport');
     // Enterprise calls its Esenboğa branch "Ankara İç Hatlar (ESB)".
     expect(found.some((p) => p.firm === 'enterprise')).toBe(true);
-    expect(searchPlaces(places, 'yht gar').every((p) => p.kind === 'branch')).toBe(true);
+    expect(searchPlaces(places, 'yht gar')[0].kind).toBe('spot');
   });
 
   it('offers cities and airports before anything is typed', () => {
@@ -103,6 +103,31 @@ describe('places', () => {
     expect(keys).toEqual(city.keys);
     expect(linkKeys).toEqual(city.linkKeys);
     expect(keys.every((k) => !k.startsWith('garenta:'))).toBe(true);
+  });
+
+  it('reads the spot of a branch the same way whichever firm wrote it', () => {
+    expect(spotOf('Ankara YHT Gar', 'Ankara')).toBe('yht');
+    expect(spotOf('ANKARA TREN GARI', 'Ankara')).toBe('yht');
+    expect(spotOf('Ankara Yüksek Hızlı Tren Garı Şubesi', 'Ankara')).toBe('yht');
+    expect(spotOf('İstanbul Kadıköy Tepe Nautilus AVM', 'İstanbul')).toBe('kadikoy');
+    expect(spotOf('Umraniye Şehir Merkezi', 'İstanbul')).toBe('umraniye');
+    expect(spotOf('Ankara Şehir Merkezi', 'Ankara')).toBeNull();
+  });
+
+  it('gathers every firm at Ankara YHT into one choice', () => {
+    const spot = searchPlaces(places, 'ankara tren gari').find((p) => p.kind === 'spot')!;
+    expect(spot.name.tr).toBe('Ankara YHT Gar');
+    const firms = new Set(spot.keys.map((k) => k.split(':')[0]));
+    for (const f of ['enterprise', 'europcar', 'ziraatfilo', 'windycar', 'praticar', 'autohome', 'zenta']) expect(firms.has(f)).toBe(true);
+    expect(spot.linkKeys.some((k) => k.startsWith('garenta:'))).toBe(true);
+  });
+
+  it('makes a spot only where at least two firms meet, and never at an airport', () => {
+    for (const p of places.filter((x) => x.kind === 'spot')) {
+      const branches = [...p.keys, ...p.linkKeys];
+      expect(new Set(branches.map((k) => k.split(':')[0])).size).toBeGreaterThanOrEqual(2);
+    }
+    expect(places.some((p) => p.kind === 'spot' && p.name.tr === 'İstanbul Ataşehir')).toBe(true);
   });
 
   it('offers "every branch" only for provinces small enough to search at once', () => {

@@ -41,6 +41,7 @@ Kurumsal araç kiralama firmalarının fiyatlarını tek sayfada karşılaştır
 1. **Alış ve iade yeri** kutusuna şehir, havalimanı ya da şube adı yazın ve listeden seçin. Birden fazla seçim yapabilirsiniz:
    - **Ankara (tüm şehir)**: her firmanın o şehirdeki merkez şubesi sorgulanır.
    - **Ankara Esenboğa Havalimanı (ESB)**: havalimanındaki bütün firmalar sorgulanır.
+   - **Ankara YHT Gar**, **İstanbul Kadıköy** gibi gar, AVM ve semtler: birden çok firmanın şubesi olan her nokta tek seçenektir; firmaların oradaki bütün şubeleri sorgulanır. Firmalar aynı yeri farklı yazsa da (YHT Gar, Tren Garı, Yüksek Hızlı Tren Garı) tek noktada toplanır.
    - **Ankara: bütün şubeler**: şehirdeki her firmanın her şubesi sorgulanır (25 şubeye kadar olan şehirlerde çıkar).
    - Tek tek şubeler, örneğin Enterprise **Ankara YHT Gar**.
    Araç aldığınız şubeye iade edilir. Tek aramada en fazla 25 şube sorgulanır.

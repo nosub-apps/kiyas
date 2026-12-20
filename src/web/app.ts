@@ -149,6 +149,8 @@ export function startApp(root: HTMLElement): void {
         return t('place.cityDetail', { count: p.keys.length });
       case 'airport':
         return t('place.airportDetail', { count: p.keys.length });
+      case 'spot':
+        return t('place.spotDetail', { count: p.keys.length });
       case 'province':
         return t('place.provinceDetail', { count: p.keys.length });
       default:
@@ -207,6 +209,7 @@ export function startApp(root: HTMLElement): void {
       const groups: [string, Place[]][] = [
         [t('place.groupCities'), found.filter((p) => p.kind === 'city' || p.kind === 'province')],
         [t('place.groupAirports'), found.filter((p) => p.kind === 'airport')],
+        [t('place.groupSpots'), found.filter((p) => p.kind === 'spot')],
         [t('place.groupBranches'), found.filter((p) => p.kind === 'branch')],
       ];
       const items: HTMLElement[] = [];

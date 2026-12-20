@@ -40,7 +40,7 @@ It's free, has no ads and needs no account. Your searches are not stored.
 
 1. In **Pick-up and return**, type a city, an airport or a branch and pick it from the list. You can pick more than one:
    - **Ankara (whole city)** searches each company's main branch in that city.
-   - **Ankara Esenboğa Airport (ESB)** searches every company at the airport.
+   - Stations, malls and districts such as **Ankara YHT Gar** or **İstanbul Kadıköy**: every spot where more than one company has a branch is a single choice that searches all of them, even when companies spell it differently (YHT Gar, Tren Garı, Yüksek Hızlı Tren Garı).
    - **Ankara: every branch** searches every branch of every company in the city (offered for cities with up to 25 branches).
    - Single branches, such as Enterprise **Ankara YHT Gar**.
    The car goes back to the branch you picked it up from. One search covers up to 25 branches.

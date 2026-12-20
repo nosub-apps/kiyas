@@ -3,9 +3,12 @@ import { AREAS, BRANCHES, isSearchable, type Branch, type BranchFirm } from '../
 /** More branches than this in one search would make the visitor wait and load the price server needlessly. */
 export const MAX_BRANCHES = 25;
 
-export type PlaceKind = 'city' | 'airport' | 'province' | 'branch';
+export type PlaceKind = 'city' | 'airport' | 'spot' | 'province' | 'branch';
 
-/** One choice in the place picker: a whole city, an airport, every branch of a province, or one branch. */
+/**
+ * One choice in the place picker: a whole city, an airport, a spot several firms share (a station,
+ * a mall, a district), every branch of a province, or one branch.
+ */
 export interface Place {
   id: string;
   kind: PlaceKind;
@@ -35,6 +38,66 @@ function split(branches: Branch[]): { keys: string[]; linkKeys: string[] } {
   };
 }
 
+// Words that say what kind of office it is, not where it is.
+const GENERIC = new Set(['sube', 'subesi', 'ofis', 'ofisi', 'karsilama', 'avm', 'alisveris', 'merkez', 'merkezi', 'sehir', 'city', 'center', 'centre', 'rent', 'car']);
+
+/**
+ * The spot a city branch stands at: the first word of its name that is neither the province nor a
+ * generic word. Firms write the same station many ways, so those spellings become one word.
+ */
+export function spotOf(name: string, province: string): string | null {
+  const text = fold(name)
+    .replace(/yuksek hizli tren gar[i]?|yht gar[i]?|tren gar[i]?|\byht\b/g, ' yht ')
+    .replace(/vadistanbul/g, 'vadi')
+    .replace(/[^a-z0-9]+/g, ' ');
+  const provinceWords = new Set(fold(province).split(' '));
+  const word = text.split(' ').find((w) => w.length >= 3 && !GENERIC.has(w) && !provinceWords.has(w));
+  return word ?? null;
+}
+
+/** How a spot is shown: the spelling most firms use, without the province or "Şube"/"Merkez" endings. */
+function spotName(members: Branch[]): string {
+  const strip = (b: Branch) =>
+    b.name
+      .replace(new RegExp(`^${b.province}\\s*`, 'iu'), '')
+      .replace(/(\s+(Şubesi|Şube|Ofisi|Ofis|Şehir Merkezi|Şehir|Merkezi|Merkez))+$/iu, '')
+      .trim();
+  const names = members.map(strip).filter(Boolean);
+  const count = (n: string) => names.filter((x) => x === n).length;
+  const upper = (n: string) => (n === n.toLocaleUpperCase('tr') ? 1 : 0);
+  const best = [...names].sort((a, b) => count(b) - count(a) || upper(a) - upper(b) || a.length - b.length || a.localeCompare(b, 'tr'))[0] ?? '';
+  return `${members[0].province} ${best}`.trim();
+}
+
+/** City branches of different firms at the same spot; a spot only one firm has is a plain branch. */
+export function buildSpots(branches: Branch[]): Place[] {
+  const groups = new Map<string, Branch[]>();
+  for (const b of branches) {
+    if (b.airport) continue;
+    const spot = spotOf(b.name, b.province);
+    if (!spot) continue;
+    const id = `${b.province}|${spot}`;
+    groups.set(id, [...(groups.get(id) ?? []), b]);
+  }
+  const spots: Place[] = [];
+  for (const [id, members] of groups) {
+    const { keys, linkKeys } = split(members);
+    if (new Set(members.map((b) => b.firm)).size < 2 || keys.length === 0) continue;
+    const name = spotName(members);
+    spots.push({
+      id: `spot:${id}`,
+      kind: 'spot',
+      province: members[0].province,
+      name: { tr: name, en: name },
+      firm: null,
+      keys,
+      linkKeys,
+      folded: fold(`${name} ${members.map((b) => b.name).join(' ')} ${id.includes('|yht') ? 'tren gari yht train station' : ''}`),
+    });
+  }
+  return spots;
+}
+
 export function buildPlaces(): Place[] {
   const places: Place[] = [];
   for (const a of AREAS) {
@@ -49,6 +112,7 @@ export function buildPlaces(): Place[] {
       folded: fold(`${a.name.tr} ${a.name.en} ${a.province} ${a.id}`),
     });
   }
+  places.push(...buildSpots(BRANCHES));
   const provinces = [...new Set(BRANCHES.map((b) => b.province))];
   for (const p of provinces) {
     const inProvince = BRANCHES.filter((b) => b.province === p);
@@ -73,7 +137,7 @@ export function buildPlaces(): Place[] {
   return places;
 }
 
-const KIND_ORDER: Record<PlaceKind, number> = { city: 0, airport: 1, province: 2, branch: 3 };
+const KIND_ORDER: Record<PlaceKind, number> = { city: 0, airport: 1, spot: 2, province: 3, branch: 4 };
 
 /**
  * Places whose names contain every word typed, cities first. With nothing typed it offers the
