@@ -229,6 +229,20 @@ input[type='search'] {
   grid-template-columns: 1fr 1fr;
 }
 
+.driver-row > :first-child {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 700px) {
+  .driver-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .driver-row > :first-child {
+    grid-column: auto;
+  }
+}
+
 .per-day {
   font-size: 0.8rem;
   color: var(--text-muted);
@@ -637,5 +651,9 @@ input[type='range'] {
   .filters {
     position: sticky;
     top: 12px;
+    max-height: calc(100vh - 24px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable;
   }
 }

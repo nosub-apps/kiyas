@@ -4,6 +4,9 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/), sürüm numa
 
 ## [Yayımlanmadı]
 
+- Vites seçimi arama formunda; sonuçlar baştan seçilen vitese göre listelenir.
+- Filtre paneli geniş ekranda kendi içinde kayar, sayfa yerinde kalır.
+
 ### Eklenenler
 
 - Şube seçimi: şehir, havalimanı ya da şube adı yazılarak aranır; bir şehrin tamamı, bir havalimanı, şehirdeki bütün şubeler ya da tek tek şubeler birlikte seçilebilir. Tüm firmaların tüm şubeleri listede (362 şube).

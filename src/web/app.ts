@@ -43,6 +43,7 @@ interface State {
   dropoffTime: string;
   driverAge: number | null;
   licenseYears: number | null;
+  gear: FilterState['gear'];
   formError: string | null;
   searched: Search | null;
   results: Map<string, BranchState>;
@@ -72,6 +73,7 @@ export function startApp(root: HTMLElement): void {
     dropoffTime: dates.time,
     driverAge: null,
     licenseYears: null,
+    gear: 'all',
     formError: null,
     searched: null,
     results: new Map(),
@@ -329,9 +331,19 @@ export function startApp(root: HTMLElement): void {
       return el('label', { class: 'field' }, el('span', {}, label), select);
     };
 
+    const gearSelect = el(
+      'select',
+      { id: 'search-gear' },
+      (['all', ...GEAR_ORDER] as const).map((g) => el('option', { value: g, selected: g === state.gear }, g === 'all' ? t('filter.all') : t(`gear.${g}`))),
+    );
+    gearSelect.addEventListener('change', () => {
+      setGear(gearSelect.value as FilterState['gear']);
+    });
+
     const driver = el(
       'div',
       { class: 'driver-row' },
+      el('label', { class: 'field' }, el('span', {}, t('filter.gear')), gearSelect),
       limitSelect('driver-age', t('search.driverAge'), AGES, state.driverAge, (v) => (v === NO_LIMIT ? t('search.ageOver', { age: 30 }) : String(v)), (v) => {
         state.driverAge = v;
         state.filters.driverAge = v;
@@ -380,7 +392,7 @@ export function startApp(root: HTMLElement): void {
     const controller = new AbortController();
     state.controller = controller;
     state.searched = { pickup, dropoff, keys, linkKeys, days: rentalDays(localToUtcMillis(pickup), localToUtcMillis(dropoff)) };
-    state.filters = { ...emptyFilters(), driverAge: state.driverAge, licenseYears: state.licenseYears };
+    state.filters = { ...emptyFilters(), driverAge: state.driverAge, licenseYears: state.licenseYears, gear: state.gear };
     state.results = new Map(keys.map((k) => [k, { firm: findBranch(k)!.firm as FirmId, status: 'loading' }]));
     render();
 
@@ -542,6 +554,14 @@ export function startApp(root: HTMLElement): void {
     return el('div', { class: 'field' }, el('label', { for: 'max-price' }, t('filter.maxPrice')), range, shown);
   }
 
+  function setGear(gear: FilterState['gear']): void {
+    state.gear = gear;
+    state.filters.gear = gear;
+    const formSelect = document.getElementById('search-gear') as HTMLSelectElement | null;
+    if (formSelect) formSelect.value = gear;
+    if (state.searched) renderResults();
+  }
+
   function filtersPanel(offers: ResultOffer[], search: Search): HTMLElement {
     const available = availableValues(offers);
     const f = state.filters;
@@ -554,23 +574,20 @@ export function startApp(root: HTMLElement): void {
       f.sort = sort.value as SortOrder;
       renderResults();
     });
-    const gears = GEAR_ORDER.filter((g) => available.gears.includes(g));
+    const gears = GEAR_ORDER.filter((g) => available.gears.includes(g) || g === f.gear);
     const gear = el(
       'fieldset',
       { class: 'filter-group' },
       el('legend', {}, t('filter.gear')),
       (['all', ...gears] as const).map((g) => {
         const radio = el('input', { type: 'radio', name: 'gear', id: `gear-${g}`, checked: f.gear === g });
-        radio.addEventListener('change', () => {
-          f.gear = g;
-          renderResults();
-        });
+        radio.addEventListener('change', () => setGear(g));
         return el('label', { class: 'check' }, radio, el('span', {}, g === 'all' ? t('filter.all') : t(`gear.${g}`)));
       }),
     );
     const reset = el('button', { type: 'button', class: 'link-button', id: 'filters-reset' }, t('filter.reset'));
     reset.addEventListener('click', () => {
-      state.filters = { ...emptyFilters(), sort: f.sort, driverAge: state.driverAge, licenseYears: state.licenseYears };
+      state.filters = { ...emptyFilters(), sort: f.sort, driverAge: state.driverAge, licenseYears: state.licenseYears, gear: state.gear };
       renderResults();
     });
     const branchLabel = (key: string) => {
@@ -581,8 +598,8 @@ export function startApp(root: HTMLElement): void {
       'details',
       { class: 'card filters', open: window.matchMedia('(min-width: 900px)').matches },
       el('summary', {}, t('filter.title')),
-      el('label', { class: 'field' }, el('span', {}, t('filter.sort')), sort),
       gear,
+      el('label', { class: 'field' }, el('span', {}, t('filter.sort')), sort),
       priceFilter(available.highestPrice),
       limitFilter('max-deposit', t('filter.maxDeposit'), DEPOSIT_LIMITS, f.maxDeposit, (v) => t('filter.upTo', { value: money(v) }), (v) => (f.maxDeposit = v)),
       limitFilter('min-km', t('filter.minKm'), KM_PER_DAY, f.minKmPerDay, (v) => t('filter.kmAtLeast', { km: v }), (v) => (f.minKmPerDay = v)),
