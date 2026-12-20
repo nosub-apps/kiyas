@@ -1,0 +1,78 @@
+{
+ "cevap": "1",
+ "mesaj": [
+  {
+   "id": 839,
+   "arac_adi": "Alfa Romeo Tonale   ",
+   "arac_resmi": "https://cdn.garajlar.com/gautohome/2026/04/11/vehicle-sub-groups/1/cd950377-f30d-40d3-b029-a8425df5cb1a.png",
+   "arac_grup_adi": "Alfa Romeo Tonale Dizel Otomatik veya Benzeri",
+   "yakit": "Dizel",
+   "sanziman": "Otomatik",
+   "sinif": "SUV",
+   "provizyon": "6.000",
+   "toplam_km": 1200,
+   "drop_farki": "0",
+   "gun": 3,
+   "gun_indirimi": 1880,
+   "toplam_tutar": "5.640",
+   "gunluk_tutar": "1.880",
+   "eski_tutar_gunluk": "<span class=\"old\">2.350 <span>₺</span></span>",
+   "eski_tutar_toplam": "<p class=\"old-price\">7.050 <span>₺</span></p>",
+   "toplam_tutar_orig": "7.050",
+   "gunluk_tutar_orig": "2.350",
+   "has_discount": true
+  },
+  {
+   "id": 1466,
+   "arac_adi": "Citroen C3 Aircross Benzin Hybrid  ",
+   "arac_resmi": "https://cdn.garajlar.com/gautohome/2026/06/23/vehicle-sub-groups/1/411410ed-d716-4216-b064-7b74406a6348.png",
+   "arac_grup_adi": "Citroen C3 Aircross Benzin Hybrid Otomatik veya Benzeri",
+   "yakit": "Hybrid",
+   "sanziman": "Otomatik",
+   "sinif": "SUV",
+   "provizyon": "6.000",
+   "toplam_km": 1200,
+   "drop_farki": "0",
+   "gun": 3,
+   "gun_indirimi": 1760,
+   "toplam_tutar": "5.280",
+   "gunluk_tutar": "1.760",
+   "eski_tutar_gunluk": "<span class=\"old\">2.200 <span>₺</span></span>",
+   "eski_tutar_toplam": "<p class=\"old-price\">6.600 <span>₺</span></p>",
+   "toplam_tutar_orig": "6.600",
+   "gunluk_tutar_orig": "2.200",
+   "has_discount": true
+  },
+  {
+   "id": 1054,
+   "arac_adi": "Citroen Berlingo   ",
+   "arac_resmi": "https://cdn.garajlar.com/gautohome/2026/04/11/vehicle-sub-groups/1/4ab89723-503b-467f-97da-20a8c363ef30.jpeg",
+   "arac_grup_adi": "Citroen Berlingo Dizel Otomatik veya Benzeri",
+   "yakit": "Dizel",
+   "sanziman": "Otomatik",
+   "sinif": "ECONOMIC",
+   "provizyon": "5.000",
+   "toplam_km": 1200,
+   "drop_farki": "0",
+   "gun": 3,
+   "gun_indirimi": 1440,
+   "toplam_tutar": "4.320",
+   "gunluk_tutar": "1.440",
+   "eski_tutar_gunluk": "<span class=\"old\">1.800 <span>₺</span></span>",
+   "eski_tutar_toplam": "<p class=\"old-price\">5.400 <span>₺</span></p>",
+   "toplam_tutar_orig": "5.400",
+   "gunluk_tutar_orig": "1.800",
+   "has_discount": true
+  }
+ ],
+ "mesaj2": [
+  {
+   "marka": "ALFA ROMEO"
+  },
+  {
+   "marka": "CITROEN"
+  }
+ ],
+ "has_any_discount": true,
+ "promo_applied": false
+}

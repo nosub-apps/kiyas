@@ -126,6 +126,19 @@ function garenta() {
 }
 
 /** Stable id of one branch; the site and the Worker both address branches by it. */
+// Auto Home's branch list is the location picker on its home page.
+async function autohome() {
+  const res = await fetch('https://www.autohome.com.tr/', { headers: { 'User-Agent': UA } });
+  if (!res.ok) throw new Error(`autohome -> ${res.status}`);
+  const html = await res.text();
+  const seen = new Map();
+  for (const [, id, airport, raw] of html.matchAll(/data-id="(L\d+)" data-airport="([01])">([^<]+)</g)) {
+    const name = raw.replace(/\s+/g, ' ').trim();
+    seen.set(id, branch('autohome', { id, name, airport: airport === '1' }, name, provinceOf(name), airport === '1'));
+  }
+  return [...seen.values()];
+}
+
 function keyOf(firm, ref) {
   const id = firm === 'enterprise' ? ref.slug : firm === 'garenta' || firm === 'praticar' ? ref.locationId : ref.id;
   return `${firm}:${id}`;
@@ -144,7 +157,7 @@ function slug(text) {
 }
 
 async function main() {
-  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo, windycar, praticar, greenmotion };
+  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo, windycar, praticar, greenmotion, autohome };
   const all = [];
   for (const [firm, load] of Object.entries(loaders)) {
     const list = await load();

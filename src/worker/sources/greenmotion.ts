@@ -2,7 +2,7 @@ import { emptyDetails, type FirmResult, type Offer, type SearchQuery } from '../
 import type { SourceTarget } from '../../shared/locations';
 import { splitLocal } from '../../shared/query-time';
 import { fuelFromAcriss, fuelFromText, gearFromText } from '../../shared/vehicle-terms';
-import { cookieHeader, httpsUrl } from '../html';
+import { cookieHeader, httpsUrl, mergeCookies } from '../html';
 import { BROWSER_UA, type Source, type SourceContext } from './source';
 
 export const GREENMOTION_SITE = 'https://greenmotion.com.tr';
@@ -29,16 +29,6 @@ const ACRISS_BODY: Record<string, string> = { F: 'SUV', G: 'Crossover', J: 'SUV'
 export function acrissClass(code: string | undefined): string {
   const c = (code ?? '').toUpperCase();
   return [ACRISS_SIZE[c[0]], ACRISS_BODY[c[1]]].filter(Boolean).join(' · ');
-}
-
-/** Later Set-Cookie values replace earlier ones of the same name. */
-function mergeCookies(old: string, fresh: string): string {
-  const jar = new Map<string, string>();
-  for (const part of [...old.split('; '), ...fresh.split('; ')]) {
-    const eq = part.indexOf('=');
-    if (eq > 0) jar.set(part.slice(0, eq), part);
-  }
-  return [...jar.values()].join('; ');
 }
 
 function positive(n: unknown): number | null {

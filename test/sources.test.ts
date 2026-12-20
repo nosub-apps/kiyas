@@ -10,6 +10,8 @@ import { parseWindycarOffers, windycarSearchUrl } from '../src/worker/sources/wi
 import { parsePraticarVehicles, praticarDate, praticarSearchUrl } from '../src/worker/sources/praticar';
 import { acrissClass, greenMotionQuoteForm, parseGreenMotionVehicles } from '../src/worker/sources/greenmotion';
 
+import { autoHomeSearchForm, parseAutoHomeCars } from '../src/worker/sources/autohome';
+
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 
 describe('sixt', () => {
@@ -310,5 +312,43 @@ describe('greenmotion', () => {
 
   it('returns nothing for an unexpected answer', () => {
     expect(parseGreenMotionVehicles({ message: 'x' })).toEqual([]);
+  });
+});
+
+describe('autohome', () => {
+  const offers = parseAutoHomeCars(JSON.parse(fixture('autohome-car-list.json')));
+
+  it('fills the search form the way the site does', () => {
+    const form = autoHomeSearchForm({ id: 'L014', name: 'ANKARA YHT GAR', airport: false }, { pickup: '2027-01-10T10:00', dropoff: '2027-01-13T09:30' });
+    expect(Object.fromEntries(form)).toMatchObject({
+      departureLocation: 'L014', dropLocation: 'L014', departureAirport: '0',
+      startDate: '10.01.2027', startHour: '10:00', endDate: '13.01.2027', endHour: '09:30',
+    });
+  });
+
+  it('reads the campaign price, deposit, km and class of a car', () => {
+    expect(offers).toHaveLength(3);
+    expect(offers[0]).toMatchObject({
+      firm: 'autohome',
+      model: 'Alfa Romeo Tonale veya benzeri',
+      carClass: 'SUV',
+      gear: 'automatic',
+      fuel: 'diesel',
+      totalPrice: 5640,
+      listPrice: 7050,
+      deposit: 6000,
+      mileage: { km: 1200, per: 'rental' },
+      urlNeedsNewSearch: true,
+    });
+    expect(offers[0].imageUrl).toMatch(/^https:\/\/cdn\.garajlar\.com\//);
+  });
+
+  it('uses the plain price when the car has no campaign', () => {
+    const [offer] = parseAutoHomeCars({ mesaj: [{ arac_adi: 'Fiat Egea ', sinif: 'ECONOMIC', sanziman: 'Manuel', yakit: 'Benzin', toplam_tutar: '3.000', toplam_tutar_orig: '3.300', has_discount: false }] });
+    expect(offer).toMatchObject({ totalPrice: 3300, listPrice: null, carClass: 'Ekonomik', gear: 'manual', fuel: 'petrol' });
+  });
+
+  it('returns nothing for an unexpected answer', () => {
+    expect(parseAutoHomeCars({ cevap: '0', mesaj: 'Hata' })).toEqual([]);
   });
 });

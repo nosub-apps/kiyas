@@ -385,6 +385,12 @@
           "name": "Dalaman Havaalanı",
           "key": "greenmotion:58334"
         },
+        "autohome": {
+          "id": "L048",
+          "name": "DALAMAN HAVALİMANI",
+          "airport": true,
+          "key": "autohome:L048"
+        },
         "garenta": {
           "branchId": "679da30a-c74d-460d-b0dc-4ec61001b848",
           "locationId": "da3f5b02-fd8c-43ea-ccd6-08dd394d6572",
@@ -539,6 +545,12 @@
           "name": "Trabzon Havalimanı",
           "key": "greenmotion:61828"
         },
+        "autohome": {
+          "id": "L027",
+          "name": "TRABZON HAVALİMANI",
+          "airport": false,
+          "key": "autohome:L027"
+        },
         "garenta": {
           "branchId": "eb3b175f-fcad-46ea-ba9a-3a3ac1121e7f",
           "locationId": "e3079428-1189-4279-652e-08dd394ce1b3",
@@ -588,6 +600,12 @@
           "locationId": "d78aa32d-5258-49b8-b007-08df3e49b029",
           "name": "Kayseri Havalimanı",
           "key": "praticar:d78aa32d-5258-49b8-b007-08df3e49b029"
+        },
+        "autohome": {
+          "id": "L024",
+          "name": "KAYSERİ HAVALİMANI - KARŞILAMA",
+          "airport": false,
+          "key": "autohome:L024"
         },
         "garenta": {
           "branchId": "aa379038-1e1c-4410-a0bb-d0f4a1ea247e",
@@ -1356,6 +1374,12 @@
           "name": "Ankara Şehir Merkezi",
           "key": "greenmotion:58331"
         },
+        "autohome": {
+          "id": "L014",
+          "name": "ANKARA YHT GAR",
+          "airport": false,
+          "key": "autohome:L014"
+        },
         "garenta": {
           "branchId": "0dec6706-1a6d-43cc-984b-37451ca446cd",
           "locationId": "38361819-368b-474e-652d-08dd394ce1b3",
@@ -1811,6 +1835,12 @@
           "id": "61819",
           "name": "Umraniye Şehir Merkezi",
           "key": "greenmotion:61819"
+        },
+        "autohome": {
+          "id": "L028",
+          "name": "İSTANBUL LEVENT",
+          "airport": false,
+          "key": "autohome:L028"
         },
         "garenta": {
           "branchId": "a3b5fe6b-e387-4dd4-8e27-73493e1f0eab",
@@ -2938,6 +2968,18 @@
         "branchId": "eef52d6d-ed3c-430c-a097-662e5a4c628f",
         "locationId": "bd1ba3d6-9c38-4c43-cd5f-08de6e1539bb",
         "name": "Ankara YHT Gar"
+      }
+    },
+    {
+      "key": "autohome:L014",
+      "firm": "autohome",
+      "name": "ANKARA YHT GAR",
+      "province": "Ankara",
+      "airport": null,
+      "ref": {
+        "id": "L014",
+        "name": "ANKARA YHT GAR",
+        "airport": false
       }
     },
     {
@@ -5008,6 +5050,18 @@
       }
     },
     {
+      "key": "autohome:L028",
+      "firm": "autohome",
+      "name": "İSTANBUL LEVENT",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "L028",
+        "name": "İSTANBUL LEVENT",
+        "airport": false
+      }
+    },
+    {
       "key": "enterprise:maltepe-arac-kiralama",
       "firm": "enterprise",
       "name": "İstanbul Maltepe",
@@ -5379,6 +5433,18 @@
       }
     },
     {
+      "key": "autohome:L049",
+      "firm": "autohome",
+      "name": "İSTANBUL ÜMRANİYE",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "L049",
+        "name": "İSTANBUL ÜMRANİYE",
+        "airport": false
+      }
+    },
+    {
       "key": "garenta:1b910597-e30c-4745-651b-08dd394ce1b3",
       "firm": "garenta",
       "name": "İstanbul Ümraniye Canpark AVM",
@@ -5479,6 +5545,18 @@
       "ref": {
         "id": "ba9fbd21-f2d5-4b50-a699-90c47b3cf3ab",
         "name": "İstanbul Yenibosna"
+      }
+    },
+    {
+      "key": "autohome:L009",
+      "firm": "autohome",
+      "name": "İSTANBUL YENİBOSNA",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "L009",
+        "name": "İSTANBUL YENİBOSNA",
+        "airport": false
       }
     },
     {
@@ -6087,6 +6165,18 @@
       "ref": {
         "id": "b0526a9f-91d7-40b9-9700-f9ec767874ab",
         "name": "Kayseri Havalimanı"
+      }
+    },
+    {
+      "key": "autohome:L024",
+      "firm": "autohome",
+      "name": "KAYSERİ HAVALİMANI - KARŞILAMA",
+      "province": "Kayseri",
+      "airport": "ASR",
+      "ref": {
+        "id": "L024",
+        "name": "KAYSERİ HAVALİMANI - KARŞILAMA",
+        "airport": false
       }
     },
     {
@@ -6778,6 +6868,18 @@
         "code": "DLM91",
         "name": "Dalaman Havalimanı",
         "country": "Türkiye"
+      }
+    },
+    {
+      "key": "autohome:L048",
+      "firm": "autohome",
+      "name": "DALAMAN HAVALİMANI",
+      "province": "Muğla",
+      "airport": "DLM",
+      "ref": {
+        "id": "L048",
+        "name": "DALAMAN HAVALİMANI",
+        "airport": true
       }
     },
     {
@@ -7714,6 +7816,18 @@
       "ref": {
         "id": "31",
         "name": "Trabzon Havalimanı"
+      }
+    },
+    {
+      "key": "autohome:L027",
+      "firm": "autohome",
+      "name": "TRABZON HAVALİMANI",
+      "province": "Trabzon",
+      "airport": "TZX",
+      "ref": {
+        "id": "L027",
+        "name": "TRABZON HAVALİMANI",
+        "airport": false
       }
     },
     {

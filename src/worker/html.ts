@@ -38,6 +38,16 @@ export function cookieHeader(headers: Headers): string {
   return list.map((c) => c.split(';')[0]).join('; ');
 }
 
+/** Later Set-Cookie values replace earlier ones of the same name. */
+export function mergeCookies(old: string, fresh: string): string {
+  const jar = new Map<string, string>();
+  for (const part of [...old.split('; '), ...fresh.split('; ')]) {
+    const eq = part.indexOf('=');
+    if (eq > 0) jar.set(part.slice(0, eq), part);
+  }
+  return [...jar.values()].join('; ');
+}
+
 export function looksLikeBotWall(html: string): boolean {
   return /<title>(Just a moment|Attention Required)/i.test(html) || /cf-browser-verification|challenge-platform\/h\/[a-z]\/orchestrate/i.test(html);
 }
