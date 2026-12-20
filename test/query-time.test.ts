@@ -4,7 +4,7 @@ import { localToUtcMillis, splitLocal, validateQuery } from '../src/shared/query
 const now = Date.UTC(2026, 11, 20, 9, 0); // 20 Dec 2026 12:00 in Turkey
 
 describe('validateQuery', () => {
-  const ok = { locationId: 'ist', pickup: '2027-01-10T10:00', dropoff: '2027-01-13T10:00' };
+  const ok = { branch: 'sixt:x', pickup: '2027-01-10T10:00', dropoff: '2027-01-13T10:00' };
 
   it('accepts a normal rental', () => {
     expect(validateQuery(ok, now)).toBeNull();
@@ -12,7 +12,7 @@ describe('validateQuery', () => {
 
   it('rejects malformed input', () => {
     expect(validateQuery({ ...ok, pickup: '10.01.2027' }, now)).toBe('bad-format');
-    expect(validateQuery({ ...ok, locationId: '' }, now)).toBe('bad-format');
+    expect(validateQuery({ ...ok, branch: '' }, now)).toBe('bad-format');
   });
 
   it('rejects a return before the pick-up', () => {

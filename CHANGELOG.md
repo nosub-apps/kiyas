@@ -6,6 +6,10 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/), sürüm numa
 
 ### Eklenenler
 
+- Şube seçimi: şehir, havalimanı ya da şube adı yazılarak aranır; bir şehrin tamamı, bir havalimanı, şehirdeki bütün şubeler ya da tek tek şubeler birlikte seçilebilir. Tüm firmaların tüm şubeleri listede (362 şube).
+- Araç fotoğrafı, aşan km ücreti (Sixt, Enterprise), günlük fiyat ve ehliyet süresi kartta.
+- Sürücü yaşı ve ehliyet süresi arama formunda; uymayan araçlar gizlenir.
+- Yeni filtreler: en yüksek toplam fiyat, en yüksek depozito, günlük kilometre, şube.
 - Garenta: aynı aramayı Garenta'nın sitesinde açan bağlantı (fiyatı okunamıyor).
 - Avis ve Budget satırında firmanın sitesine bağlantı.
 

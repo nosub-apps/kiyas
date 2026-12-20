@@ -9,7 +9,7 @@ export class ApiError extends Error {
 }
 
 export async function searchFirm(firm: FirmId, q: SearchQuery, signal: AbortSignal): Promise<FirmResult> {
-  const params = new URLSearchParams({ firm, location: q.locationId, pickup: q.pickup, dropoff: q.dropoff });
+  const params = new URLSearchParams({ firm, branch: q.branch, pickup: q.pickup, dropoff: q.dropoff });
   let res: Response;
   try {
     res = await fetch(`${API_URL}/search?${params}`, { signal });

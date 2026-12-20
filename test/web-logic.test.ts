@@ -1,14 +1,16 @@
 import { describe, expect, it } from 'vitest';
-import { emptyDetails, type Offer } from '../src/shared/offer';
-import { LOCATIONS } from '../src/shared/locations';
+import { emptyDetails } from '../src/shared/offer';
+import { AREAS, BRANCHES, findBranch } from '../src/shared/locations';
 import { detectLanguage, translate } from '../src/web/i18n/i18n';
-import { applyFilters, availableValues, emptyFilters, savingPercent } from '../src/web/results/filter';
+import { applyFilters, availableValues, emptyFilters, kmPerDay, rentalDays, savingPercent, type ResultOffer } from '../src/web/results/filter';
+import { buildPlaces, expandPlaces, fold, MAX_BRANCHES, searchPlaces } from '../src/web/search/places';
 import { contrastRatio } from '../src/web/theme/contrast';
 import { DARK, LIGHT, type Palette } from '../src/web/theme/tokens';
 import { defaultDates } from '../src/web/search/defaults';
 
-function offer(over: Partial<Offer>): Offer {
+function offer(over: Partial<ResultOffer>): ResultOffer {
   return {
+    branchKey: 'b1',
     ...emptyDetails(),
     firm: 'sixt',
     model: 'Fiat Egea',
@@ -29,6 +31,84 @@ const offers = [
   offer({ firm: 'hertz', totalPrice: 2000, deposit: null, carClass: 'Ekonomik Grup' }),
   offer({ firm: 'enterprise', totalPrice: 2500, deposit: 1000 }),
 ];
+
+describe('more filters', () => {
+  const rich = [
+    offer({ firm: 'sixt', totalPrice: 3000, deposit: 4000, minDriverAge: 25, minLicenseYears: 3, mileage: { km: 3000, per: 'rental' }, branchKey: 'a' }),
+    offer({ firm: 'europcar', totalPrice: 1000, deposit: 9000, minDriverAge: 21, minLicenseYears: 1, mileage: { km: 250, per: 'day' }, branchKey: 'b' }),
+    offer({ firm: 'hertz', totalPrice: 2000, branchKey: 'b' }),
+  ];
+  const f = emptyFilters();
+
+  it('turns a whole-rental limit into a daily one', () => {
+    expect(kmPerDay(rich[0], 3)).toBe(1000);
+    expect(kmPerDay(rich[1], 3)).toBe(250);
+    expect(kmPerDay(rich[2], 3)).toBeNull();
+  });
+
+  it('counts a started day as a whole day', () => {
+    expect(rentalDays(0, 3 * 86_400_000)).toBe(3);
+    expect(rentalDays(0, 3 * 86_400_000 + 60_000)).toBe(4);
+    expect(rentalDays(0, 60_000)).toBe(1);
+  });
+
+  it('filters by branch, price, deposit, mileage, age and licence, keeping unknowns', () => {
+    const firms = (x: ResultOffer[]) => x.map((o) => o.firm).sort();
+    expect(firms(applyFilters(rich, { ...f, branches: new Set(['b']) }))).toEqual(['europcar', 'hertz']);
+    expect(firms(applyFilters(rich, { ...f, maxPrice: 2000 }))).toEqual(['europcar', 'hertz']);
+    expect(firms(applyFilters(rich, { ...f, maxDeposit: 5000 }))).toEqual(['hertz', 'sixt']);
+    expect(firms(applyFilters(rich, { ...f, minKmPerDay: 500 }, 3))).toEqual(['hertz', 'sixt']);
+    expect(firms(applyFilters(rich, { ...f, driverAge: 22 }))).toEqual(['europcar', 'hertz']);
+    expect(firms(applyFilters(rich, { ...f, licenseYears: 2 }))).toEqual(['europcar', 'hertz']);
+  });
+
+  it('reports the branches and the highest price in the results', () => {
+    const v = availableValues(rich);
+    expect(v.branches.sort()).toEqual(['a', 'b']);
+    expect(v.highestPrice).toBe(3000);
+  });
+});
+
+describe('places', () => {
+  const places = buildPlaces();
+
+  it('folds Turkish letters and accents', () => {
+    expect(fold('Esenboğa İÇ Hatlar Şişli')).toBe('esenboga ic hatlar sisli');
+  });
+
+  it('finds every Ankara branch, whatever the firm', () => {
+    const names = searchPlaces(places, 'ankara').filter((p) => p.kind === 'branch').map((p) => `${p.firm} ${p.name.tr}`);
+    expect(names).toContain('enterprise Ankara YHT Gar');
+    expect(names).toContain('europcar Ankara Tren Garı');
+    expect(names).toContain('garenta Ankara YHT Gar');
+  });
+
+  it('lists the city and airport first, and finds a branch by part of its name', () => {
+    const found = searchPlaces(places, 'esenboga');
+    expect(found[0].kind).toBe('airport');
+    // Enterprise calls its Esenboğa branch "Ankara İç Hatlar (ESB)".
+    expect(found.some((p) => p.firm === 'enterprise')).toBe(true);
+    expect(searchPlaces(places, 'yht gar').every((p) => p.kind === 'branch')).toBe(true);
+  });
+
+  it('offers cities and airports before anything is typed', () => {
+    const kinds = new Set(searchPlaces(places, '').map((p) => p.kind));
+    expect([...kinds].sort()).toEqual(['airport', 'city']);
+  });
+
+  it('expands chosen places to unique branches, keeping Garenta apart', () => {
+    const city = places.find((p) => p.id === 'area:city-ankara')!;
+    const one = places.find((p) => p.kind === 'branch' && p.keys[0] === city.keys[0])!;
+    const { keys, linkKeys } = expandPlaces(places, [city.id, one.id]);
+    expect(keys).toEqual(city.keys);
+    expect(linkKeys).toEqual(city.linkKeys);
+    expect(keys.every((k) => !k.startsWith('garenta:'))).toBe(true);
+  });
+
+  it('offers "every branch" only for provinces small enough to search at once', () => {
+    for (const p of places.filter((x) => x.kind === 'province')) expect(p.keys.length).toBeLessThanOrEqual(MAX_BRANCHES);
+  });
+});
 
 describe('filters', () => {
   it('sorts by price by default', () => {
@@ -94,10 +174,22 @@ describe('theme contrast (WCAG AA)', () => {
 });
 
 describe('data', () => {
-  it('has unique location ids, each with at least one firm', () => {
-    const ids = LOCATIONS.map((l) => l.id);
+  it('has unique area ids, each with at least one firm, pointing at known branches', () => {
+    const ids = AREAS.map((l) => l.id);
     expect(new Set(ids).size).toBe(ids.length);
-    for (const l of LOCATIONS) expect(Object.keys(l.branches).length).toBeGreaterThan(0);
+    for (const a of AREAS) {
+      expect(Object.keys(a.branches).length).toBeGreaterThan(0);
+      for (const [firm, ref] of Object.entries(a.branches)) expect(findBranch(ref.key)?.firm).toBe(firm);
+    }
+  });
+
+  it('lists every branch once, with its province', () => {
+    const keys = BRANCHES.map((b) => b.key);
+    expect(new Set(keys).size).toBe(keys.length);
+    for (const b of BRANCHES) expect(b.province).toBeTruthy();
+    const ankara = BRANCHES.filter((b) => b.province === 'Ankara').map((b) => b.name);
+    expect(ankara).toContain('Ankara YHT Gar');
+    expect(ankara).toContain('Ankara Tren Garı');
   });
 
   it('defaults to tomorrow for three days', () => {

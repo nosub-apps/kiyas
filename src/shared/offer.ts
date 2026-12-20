@@ -33,7 +33,8 @@ export interface Offer {
 }
 
 export interface SearchQuery {
-  locationId: string;
+  /** Branch key from data/locations.json; the car is returned to the same branch. */
+  branch: string;
   /** Local Turkish time, `YYYY-MM-DDTHH:mm`. */
   pickup: string;
   dropoff: string;

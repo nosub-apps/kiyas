@@ -1,5 +1,5 @@
 import type { FirmId, FirmResult, SearchQuery } from '../../shared/offer';
-import type { Location } from '../../shared/locations';
+import type { SourceTarget } from '../../shared/locations';
 
 export const BROWSER_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
@@ -11,7 +11,7 @@ export interface SourceContext {
 
 export interface Source {
   firm: FirmId;
-  search(query: SearchQuery, location: Location, ctx: SourceContext): Promise<FirmResult>;
+  search(query: SearchQuery, target: SourceTarget, ctx: SourceContext): Promise<FirmResult>;
 }
 
 export class SourceError extends Error {}

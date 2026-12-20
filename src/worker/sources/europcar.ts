@@ -1,5 +1,5 @@
 import { emptyDetails, type FirmResult, type Offer, type SearchQuery } from '../../shared/offer';
-import type { Location } from '../../shared/locations';
+import type { SourceTarget } from '../../shared/locations';
 import { fuelFromAcriss, fuelFromText, gearFromText } from '../../shared/vehicle-terms';
 import { httpsUrl, looksLikeBotWall } from '../html';
 import { fetchText, type Source, type SourceContext } from './source';
@@ -119,8 +119,8 @@ export function europcarOffers(props: VehiclesProps, url: string): Offer[] {
 
 export const europcarSource: Source = {
   firm: 'europcar',
-  async search(query: SearchQuery, location: Location, ctx: SourceContext): Promise<FirmResult> {
-    const branch = location.branches.europcar;
+  async search(query: SearchQuery, target: SourceTarget, ctx: SourceContext): Promise<FirmResult> {
+    const branch = target.branches.europcar;
     if (!branch) return { firm: 'europcar', status: 'no-branch' };
     const url = await europcarSearchUrl(branch.id, query.pickup, query.dropoff);
     const res = await fetchText(ctx, url);

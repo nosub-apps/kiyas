@@ -1,5 +1,5 @@
 import { emptyDetails, type FirmResult, type Offer, type SearchQuery } from '../../shared/offer';
-import type { Location } from '../../shared/locations';
+import type { SourceTarget } from '../../shared/locations';
 import { fuelFromAcriss, fuelFromText, gearFromText, parseAmount } from '../../shared/vehicle-terms';
 import { attr, httpsUrl, looksLikeBotWall, splitAt, text } from '../html';
 import { fetchText, type Source, type SourceContext } from './source';
@@ -62,8 +62,8 @@ export function parseEnterpriseOffers(html: string, url: string): Offer[] {
 
 export const enterpriseSource: Source = {
   firm: 'enterprise',
-  async search(query: SearchQuery, location: Location, ctx: SourceContext): Promise<FirmResult> {
-    const branch = location.branches.enterprise;
+  async search(query: SearchQuery, target: SourceTarget, ctx: SourceContext): Promise<FirmResult> {
+    const branch = target.branches.enterprise;
     if (!branch) return { firm: 'enterprise', status: 'no-branch' };
     const url = enterpriseSearchUrl(branch.slug, query.pickup, query.dropoff);
     const res = await fetchText(ctx, url, { redirect: 'follow' });

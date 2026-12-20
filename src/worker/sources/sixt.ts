@@ -1,5 +1,5 @@
 import { emptyDetails, type FirmResult, type Offer, type SearchQuery } from '../../shared/offer';
-import type { Location } from '../../shared/locations';
+import type { SourceTarget } from '../../shared/locations';
 import { splitLocal } from '../../shared/query-time';
 import { fuelFromText, gearFromText, parseAmount } from '../../shared/vehicle-terms';
 import { attr, cookieHeader, httpsUrl, looksLikeBotWall, splitAt, text } from '../html';
@@ -70,8 +70,8 @@ function sixtDate(local: string): { date: string; time: string } {
 
 export const sixtSource: Source = {
   firm: 'sixt',
-  async search(query: SearchQuery, location: Location, ctx: SourceContext): Promise<FirmResult> {
-    const branch = location.branches.sixt;
+  async search(query: SearchQuery, target: SourceTarget, ctx: SourceContext): Promise<FirmResult> {
+    const branch = target.branches.sixt;
     if (!branch) return { firm: 'sixt', status: 'no-branch' };
 
     // The search form is protected by a session cookie and a CSRF token from the home page.

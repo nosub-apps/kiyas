@@ -1,4 +1,4 @@
-import { findLocation } from '../shared/locations';
+import { findBranch, isSearchable, targetOf } from '../shared/locations';
 import type { FirmId, FirmResult, SearchQuery } from '../shared/offer';
 import { validateQuery } from '../shared/query-time';
 import { SOURCES } from './sources/registry';
@@ -53,20 +53,20 @@ export async function handle(request: Request, env: Env, deps: HandlerDeps): Pro
 
   const firm = url.searchParams.get('firm') as FirmId | null;
   const query: SearchQuery = {
-    locationId: url.searchParams.get('location') ?? '',
+    branch: url.searchParams.get('branch') ?? '',
     pickup: url.searchParams.get('pickup') ?? '',
     dropoff: url.searchParams.get('dropoff') ?? '',
   };
   if (!firm || !(firm in SOURCES)) return json({ error: 'unknown-firm' }, 400, origin);
   const problem = validateQuery(query, deps.now());
   if (problem) return json({ error: problem }, 400, origin);
-  const location = findLocation(query.locationId);
-  if (!location) return json({ error: 'unknown-location' }, 400, origin);
+  const branch = findBranch(query.branch);
+  if (!branch || !isSearchable(branch) || branch.firm !== firm) return json({ error: 'unknown-branch' }, 400, origin);
 
   const ctx: SourceContext = { fetch: deps.fetch, timeoutMs: deps.timeoutMs ?? 20000 };
   let result: FirmResult;
   try {
-    result = await SOURCES[firm].search(query, location, ctx);
+    result = await SOURCES[firm].search(query, targetOf(branch), ctx);
   } catch (e) {
     const timedOut = e instanceof Error && (e.name === 'TimeoutError' || e.name === 'AbortError');
     result = { firm, status: 'error', message: timedOut ? 'timeout' : 'unreachable' };

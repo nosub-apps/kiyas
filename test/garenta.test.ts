@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { garentaSearchUrl } from '../src/shared/garenta';
-import { LOCATIONS } from '../src/shared/locations';
+import { AREAS } from '../src/shared/locations';
 
 const IST = { branchId: '30e4350a-84e2-47de-afb0-a1347454080e', locationId: '0661ed1e-48d2-428a-6535-08dd394ce1b3', name: 'İstanbul Havalimanı' };
 
@@ -16,7 +16,7 @@ describe('garentaSearchUrl', () => {
 
   it('has a Garenta branch for the main airports', () => {
     for (const id of ['ist', 'saw', 'esb', 'adb']) {
-      expect(LOCATIONS.find((l) => l.id === id)?.branches.garenta?.locationId).toMatch(/^[0-9a-f-]{36}$/);
+      expect(AREAS.find((l) => l.id === id)?.branches.garenta?.locationId).toMatch(/^[0-9a-f-]{36}$/);
     }
   });
 });

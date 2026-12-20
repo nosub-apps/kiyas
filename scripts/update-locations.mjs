@@ -71,6 +71,16 @@ function garenta() {
   });
 }
 
+/** Stable id of one branch; the site and the Worker both address branches by it. */
+function keyOf(firm, ref) {
+  const id = firm === 'enterprise' ? ref.slug : firm === 'garenta' ? ref.locationId : ref.id;
+  return `${firm}:${id}`;
+}
+
+function withKey(b) {
+  return { ...b.ref, key: keyOf(b.firm, b.ref) };
+}
+
 function pick(branches, rank) {
   return [...branches].sort((a, b) => rank(a.name) - rank(b.name) || a.name.localeCompare(b.name, 'tr'))[0];
 }
@@ -96,7 +106,7 @@ async function main() {
     const branches = {};
     for (const firm of firms) {
       const candidates = [...all, ...linked].filter((b) => b.firm === firm && b.airport === a.iata);
-      if (candidates.length) branches[firm] = pick(candidates, airportBranchRank).ref;
+      if (candidates.length) branches[firm] = withKey(pick(candidates, airportBranchRank));
     }
     if (Object.keys(branches).some((f) => f !== 'garenta')) {
       locations.push({
@@ -116,7 +126,7 @@ async function main() {
       const candidates = [...all, ...linked].filter((b) => b.firm === firm && !b.isAirport && b.province === p);
       // "<İl> Şehir" is the firm's own name for its main in-town branch.
       const rank = (name) => cityBranchRank(name) - (fold(name) === fold(`${p} şehir`) ? 1 : 0);
-      if (candidates.length) branches[firm] = pick(candidates, rank).ref;
+      if (candidates.length) branches[firm] = withKey(pick(candidates, rank));
     }
     locations.push({
       id: `city-${slug(p)}`,
@@ -130,9 +140,19 @@ async function main() {
   const unmatched = [...all, ...linked].filter((b) => (b.isAirport && !b.airport) || (!b.isAirport && !b.province)).map((b) => `${b.firm}: ${b.name}`);
   if (unmatched.length) console.log('Eslesmeyen subeler:\n  ' + unmatched.join('\n  '));
 
-  const out = { updated: new Date().toISOString().slice(0, 10), locations };
+  const branches = [...all, ...linked]
+    .filter((b) => b.province)
+    .map((b) => ({ key: keyOf(b.firm, b.ref), firm: b.firm, name: b.name, province: b.province, airport: b.airport, ref: b.ref }))
+    .sort((a, b) => a.province.localeCompare(b.province, 'tr') || a.name.localeCompare(b.name, 'tr') || a.firm.localeCompare(b.firm));
+  const keys = new Set();
+  for (const b of branches) {
+    if (keys.has(b.key)) throw new Error(`Ayni anahtar iki kez: ${b.key}`);
+    keys.add(b.key);
+  }
+
+  const out = { updated: new Date().toISOString().slice(0, 10), locations, branches };
   writeFileSync(new URL('../data/locations.json', import.meta.url), JSON.stringify(out, null, 2) + '\n');
-  console.log(`${locations.length} konum yazildi`);
+  console.log(`${locations.length} konum, ${branches.length} sube yazildi`);
 }
 
 await main();

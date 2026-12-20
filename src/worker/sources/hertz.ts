@@ -1,5 +1,5 @@
 import { emptyDetails, type FirmResult, type Offer, type SearchQuery } from '../../shared/offer';
-import type { Location } from '../../shared/locations';
+import type { SourceTarget } from '../../shared/locations';
 import { splitLocal } from '../../shared/query-time';
 import { fuelFromText, gearFromText, parseAmount } from '../../shared/vehicle-terms';
 import { httpsUrl, looksLikeBotWall, splitAt, text } from '../html';
@@ -51,8 +51,8 @@ function hertzDate(local: string): { date: string; time: string } {
 
 export const hertzSource: Source = {
   firm: 'hertz',
-  async search(query: SearchQuery, location: Location, ctx: SourceContext): Promise<FirmResult> {
-    const branch = location.branches.hertz;
+  async search(query: SearchQuery, target: SourceTarget, ctx: SourceContext): Promise<FirmResult> {
+    const branch = target.branches.hertz;
     if (!branch) return { firm: 'hertz', status: 'no-branch' };
     const pick = hertzDate(query.pickup);
     const drop = hertzDate(query.dropoff);

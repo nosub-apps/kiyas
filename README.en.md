@@ -29,10 +29,15 @@ It's free, has no ads and needs no account. Your searches are not stored.
 
 ## How to use it
 
-1. Pick the pick-up and return place. Airports and in-town locations are listed separately. The car is returned where you picked it up.
-2. Pick the pick-up and return date and time.
-3. Press **Get prices**. Each company's cars are added as soon as they arrive.
-4. Narrow the list under **Filter and sort** by gear, fuel, car class and company.
+1. In **Pick-up and return**, type a city, an airport or a branch and pick it from the list. You can pick more than one:
+   - **Ankara (whole city)** searches each company's main branch in that city.
+   - **Ankara Esenboğa Airport (ESB)** searches every company at the airport.
+   - **Ankara: every branch** searches every branch of every company in the city (offered for cities with up to 25 branches).
+   - Single branches, such as Enterprise **Ankara YHT Gar**.
+   The car goes back to the branch you picked it up from. One search covers up to 25 branches.
+2. Pick the pick-up and return date and time. If you like, add the **Driver's age** and how long the licence has been held; cars you can't rent are hidden.
+3. Press **Get prices**. Each branch's cars are added as soon as they arrive.
+4. Narrow the list under **Filter and sort** by gear, highest total price, highest deposit, daily mileage, car class, fuel, company and branch. A car whose company doesn't state a value isn't hidden by that filter; its card says "Not shown by the firm".
 5. Press **Open at the firm** on the car you like. For Sixt and Hertz the button reads **Open the firm's site** and opens the company's home page, where you'll need to search once more.
 
 Change the language and theme at the top right. Your choice is saved only in your browser.
@@ -42,12 +47,14 @@ Change the language and theme at the top right. Your choice is saved only in you
 - No cookies, analytics or tracking. Your language and theme choice is kept in your browser's local storage.
 - When you search, your browser sends only the place and dates to the price server (Cloudflare Workers). The server doesn't store them anywhere.
 - The price server contacts `www.sixt.com.tr`, `www.europcar.com.tr`, `www.enterprise.com.tr` and `www.hertz.com.tr`. The companies see a search coming from a Cloudflare server, not your IP address or browser details.
+- Car photos load straight from the companies' servers: `www.sixt.com.tr`, `rentocloud.ams3.digitaloceanspaces.com` (Europcar), `website-car-images.enterprise.com.tr` and `static.hertz.com.tr`. Those servers see your IP address; this site's address isn't sent.
 - **Open at the firm** takes you to the company's own site; from there its privacy terms apply.
 - The server only answers requests from this site's address. That doesn't fully stop non-browser tools from calling it; it keeps other websites from using it.
 
 ## Assumptions
 
-- Each in-town location is searched at the company's main branch in that city. Another branch may be priced differently; the branch name is shown above the results.
+- "Whole city" searches each company's main branch in that city. Another branch may be priced differently; every card names its branch.
+- Garenta's branch list was taken from its site on 20 Dec 2026 (`data/snapshots/garenta-branches.json`); a newly opened Garenta branch has to be added by hand.
 - One-way rentals aren't supported yet.
 - Times are Turkey time.
 

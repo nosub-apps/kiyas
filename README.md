@@ -29,10 +29,15 @@ Kurumsal araç kiralama firmalarının fiyatlarını tek sayfada karşılaştır
 
 ## Nasıl kullanılır
 
-1. Alış ve iade yerini seçin. Havalimanları ve şehir içi konumlar ayrı listededir. Araç aynı yere iade edilir.
-2. Alış ve iade tarihini ve saatini seçin.
-3. **Fiyatları getir**'e basın. Her firmanın sonucu geldikçe listeye eklenir.
-4. Sol taraftaki **Filtrele ve sırala** bölümünden vites, yakıt, araç sınıfı ve firma seçin.
+1. **Alış ve iade yeri** kutusuna şehir, havalimanı ya da şube adı yazın ve listeden seçin. Birden fazla seçim yapabilirsiniz:
+   - **Ankara (tüm şehir)**: her firmanın o şehirdeki merkez şubesi sorgulanır.
+   - **Ankara Esenboğa Havalimanı (ESB)**: havalimanındaki bütün firmalar sorgulanır.
+   - **Ankara: bütün şubeler**: şehirdeki her firmanın her şubesi sorgulanır (25 şubeye kadar olan şehirlerde çıkar).
+   - Tek tek şubeler, örneğin Enterprise **Ankara YHT Gar**.
+   Araç aldığınız şubeye iade edilir. Tek aramada en fazla 25 şube sorgulanır.
+2. Alış ve iade tarihini ve saatini seçin. İsterseniz **Sürücü yaşı** ve **Ehliyet süresi**ni de girin; size uymayan araçlar gizlenir.
+3. **Fiyatları getir**'e basın. Her şubenin sonucu geldikçe listeye eklenir.
+4. **Filtrele ve sırala** bölümünden vites, en yüksek toplam fiyat, en yüksek depozito, günlük kilometre, araç sınıfı, yakıt, firma ve şube seçin. Bir bilgiyi vermeyen firmanın aracı o filtreyle gizlenmez; kartında "Firma göstermiyor" yazar.
 5. Beğendiğiniz aracın **Firmada aç** düğmesine basın. Sixt ve Hertz'de düğme **Firmanın sitesini aç** olur ve ana sayfayı açar; aramayı orada bir kez daha yapmanız gerekir.
 
 Dil ve tema sağ üstten değiştirilir. Seçiminiz yalnızca tarayıcınızda saklanır.
@@ -42,12 +47,14 @@ Dil ve tema sağ üstten değiştirilir. Seçiminiz yalnızca tarayıcınızda s
 - Çerez, analitik ve izleme kodu yok. Dil ve tema seçimi tarayıcınızın yerel depolamasında durur.
 - Arama yaptığınızda tarayıcınız yalnızca fiyat sunucusuna (Cloudflare Workers) seçtiğiniz konumu ve tarihleri gönderir. Sunucu bunları hiçbir yere kaydetmez.
 - Fiyat sunucusu şu adreslere istek atar: `www.sixt.com.tr`, `www.europcar.com.tr`, `www.enterprise.com.tr`, `www.hertz.com.tr`. Firmalar bir Cloudflare sunucusundan gelen arama görür; sizin IP adresinizi ve tarayıcı bilgilerinizi görmez.
+- Araç fotoğrafları doğrudan firmaların sunucularından yüklenir: `www.sixt.com.tr`, `rentocloud.ams3.digitaloceanspaces.com` (Europcar), `website-car-images.enterprise.com.tr`, `static.hertz.com.tr`. Bu sunucular IP adresinizi görür; sitemizin adresi gönderilmez.
 - **Firmada aç**'a bastığınızda doğrudan firmanın sitesine gidersiniz; oradan sonrası firmanın gizlilik koşullarına tabidir.
 - Sunucu yalnızca bu sitenin adresinden gelen istekleri kabul eder. Bu, tarayıcı dışı araçların sunucuyu kullanmasını tamamen engellemez; amaç sunucunun başka sitelerce kullanılmasını önlemektir.
 
 ## Varsayımlar
 
-- Her şehir içi konum, firmanın o şehirdeki merkez şubesiyle sorgulanır. Başka bir şubedeki fiyat farklı olabilir; şube adı sonuçların üstünde yazar.
+- "Tüm şehir" seçimi, firmanın o şehirdeki merkez şubesini sorgular. Başka bir şubedeki fiyat farklı olabilir; her kartta şube adı yazar.
+- Garenta'nın şube listesi 2026-12-20'de sitesinden alındı (`data/snapshots/garenta-branches.json`); yeni açılan bir Garenta şubesi listeye elle eklenir.
 - Farklı yere iade şimdilik yok.
 - Saatler Türkiye saatidir.
 

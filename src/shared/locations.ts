@@ -7,26 +7,56 @@ export interface EnterpriseBranch { slug: string; name: string }
 export interface HertzBranch { id: string; name: string }
 export interface GarentaBranch { branchId: string; locationId: string; name: string }
 
-export interface Location {
+/** What a firm's search needs to know about one of its branches. */
+export interface BranchRefs {
+  sixt?: SixtBranch;
+  europcar?: EuropcarBranch;
+  enterprise?: EnterpriseBranch;
+  hertz?: HertzBranch;
+  garenta?: GarentaBranch;
+}
+
+export type BranchFirm = keyof BranchRefs;
+
+/** A source searches one branch, handed over in this shape. */
+export interface SourceTarget {
+  branches: BranchRefs;
+}
+
+/** One branch of one firm. `key` is how the site and the Worker name it. */
+export interface Branch {
+  key: string;
+  firm: BranchFirm;
+  name: string;
+  province: string;
+  airport: string | null;
+  ref: NonNullable<BranchRefs[BranchFirm]>;
+}
+
+/** A city or an airport, with the branch each firm is searched at by default. */
+export interface Area {
   id: string;
   kind: 'airport' | 'city';
   province: string;
   name: { tr: string; en: string };
-  branches: {
-    sixt?: SixtBranch;
-    europcar?: EuropcarBranch;
-    enterprise?: EnterpriseBranch;
-    hertz?: HertzBranch;
-    garenta?: GarentaBranch;
-  };
+  branches: { [F in BranchFirm]?: NonNullable<BranchRefs[F]> & { key: string } };
 }
 
-export const LOCATIONS: Location[] = (data as { locations: Location[] }).locations;
+const file = data as unknown as { locations: Area[]; branches: Branch[] };
 
-export function findLocation(id: string): Location | undefined {
-  return LOCATIONS.find((l) => l.id === id);
+export const AREAS: Area[] = file.locations;
+export const BRANCHES: Branch[] = file.branches;
+
+const byKey = new Map(BRANCHES.map((b) => [b.key, b]));
+
+export function findBranch(key: string): Branch | undefined {
+  return byKey.get(key);
 }
 
-export function branchName(location: Location, firm: FirmId): string | null {
-  return location.branches[firm]?.name ?? null;
+export function isSearchable(branch: Branch): branch is Branch & { firm: FirmId } {
+  return branch.firm !== 'garenta';
+}
+
+export function targetOf(branch: Branch): SourceTarget {
+  return { branches: { [branch.firm]: branch.ref } };
 }

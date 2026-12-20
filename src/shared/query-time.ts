@@ -25,7 +25,7 @@ export function localToUtcMillis(value: string): number {
 }
 
 export function validateQuery(q: SearchQuery, nowMillis: number): QueryProblem | null {
-  if (!LOCAL.test(q.pickup) || !LOCAL.test(q.dropoff) || !q.locationId) return 'bad-format';
+  if (!LOCAL.test(q.pickup) || !LOCAL.test(q.dropoff) || !q.branch) return 'bad-format';
   const start = localToUtcMillis(q.pickup);
   const end = localToUtcMillis(q.dropoff);
   if (Number.isNaN(start) || Number.isNaN(end)) return 'bad-format';
