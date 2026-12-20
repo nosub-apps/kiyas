@@ -41,3 +41,10 @@ export function cookieHeader(headers: Headers): string {
 export function looksLikeBotWall(html: string): boolean {
   return /<title>(Just a moment|Attention Required)/i.test(html) || /cf-browser-verification|challenge-platform\/h\/[a-z]\/orchestrate/i.test(html);
 }
+
+/** Accepts only an absolute https address, so a page can't slip another scheme into an <img>. */
+export function httpsUrl(value: string | null | undefined): string | null {
+  if (!value) return null;
+  const v = decodeEntities(value.trim());
+  return /^https:\/\/[^\s"'<>]+$/.test(v) ? v : null;
+}

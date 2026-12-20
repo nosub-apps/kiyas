@@ -344,9 +344,17 @@ export function startApp(root: HTMLElement): void {
     const mileage = o.mileage
       ? t(o.mileage.per === 'day' ? 'offer.mileageDay' : 'offer.mileageRental', { km: o.mileage.km.toLocaleString(state.language) })
       : null;
+    const extraKm = o.extraKmPrice !== null ? t('offer.extraKmValue', { price: money(o.extraKmPrice, o.currency) }) : null;
     return el(
       'article',
       { class: 'offer card' },
+      el(
+        'div',
+        { class: 'offer-photo' },
+        o.imageUrl
+          ? el('img', { src: o.imageUrl, alt: o.model, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer', width: 160, height: 100 })
+          : el('span', { class: 'no-photo' }, t('offer.noPhoto')),
+      ),
       el(
         'div',
         { class: 'offer-main' },
@@ -359,6 +367,14 @@ export function startApp(root: HTMLElement): void {
           o.carClass ? el('li', { class: 'chip-raw' }, o.carClass) : null,
           el('li', {}, t(`gear.${o.gear}`)),
           el('li', {}, t(`fuel.${o.fuel}`)),
+        ),
+        el(
+          'ul',
+          { class: 'facts' },
+          el('li', {}, `${t('offer.mileage')}: ${mileage ?? t('offer.notShown')}`),
+          extraKm ? el('li', {}, extraKm) : null,
+          el('li', {}, `${t('offer.deposit')}: ${o.deposit !== null ? money(o.deposit, o.currency) : t('offer.notShown')}`),
+          o.minDriverAge !== null ? el('li', {}, t('offer.minAgeShort', { age: o.minDriverAge })) : null,
         ),
       ),
       el(
@@ -386,6 +402,7 @@ export function startApp(root: HTMLElement): void {
           term(t('offer.minAge'), o.minDriverAge !== null ? t('offer.ageValue', { age: o.minDriverAge }) : null),
           term(t('offer.minLicense'), o.minLicenseYears !== null ? t('offer.licenseValue', { years: o.minLicenseYears }) : null),
           term(t('offer.mileage'), mileage),
+          term(t('offer.extraKm'), extraKm),
           o.included.length ? term(t('offer.included'), o.included.join(', ')) : null,
           o.notIncluded.length ? term(t('offer.notIncluded'), o.notIncluded.join(', ')) : null,
         ),

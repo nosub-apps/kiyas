@@ -310,7 +310,59 @@ input[type='date'] {
 .offer {
   display: grid;
   gap: 8px 16px;
-  grid-template-columns: 1fr;
+  grid-template-columns: 112px 1fr;
+  grid-template-areas:
+    'photo main'
+    'price price'
+    'terms terms';
+}
+
+.offer-photo {
+  grid-area: photo;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 72px;
+  border-radius: 8px;
+  background: var(--surface-raised);
+  overflow: hidden;
+}
+
+.offer-photo img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.no-photo {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 4px;
+}
+
+.offer-main {
+  grid-area: main;
+  min-width: 0;
+}
+
+.offer-price {
+  grid-area: price;
+}
+
+.offer-terms {
+  grid-area: terms;
+}
+
+.facts {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
 }
 
 .offer-firm {
@@ -415,7 +467,10 @@ input[type='date'] {
   }
 
   .offer {
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 160px 1fr auto;
+    grid-template-areas:
+      'photo main price'
+      'terms terms terms';
   }
 
   .offer-price {

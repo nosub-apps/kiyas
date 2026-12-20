@@ -1,3 +1,4 @@
+import { httpsUrl } from '../src/worker/html';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseSixtOffers } from '../src/worker/sources/sixt';
@@ -28,6 +29,8 @@ describe('sixt', () => {
       minDriverAge: 25,
       minLicenseYears: 3,
       mileage: { km: 3000, per: 'rental' },
+      extraKmPrice: 5,
+      imageUrl: 'https://www.sixt.com.tr/storage/cache/b61da5aad11b3e597fbb4bd0ff8776b861d5e15f.webp',
       urlNeedsNewSearch: true,
     });
   });
@@ -52,8 +55,10 @@ describe('europcar', () => {
       deposit: 4500,
       minDriverAge: 23,
       minLicenseYears: 2,
+      imageUrl: expect.stringMatching(/^https:\/\/rentocloud\.ams3\.digitaloceanspaces\.com\/AracGrupResmi\//),
       urlNeedsNewSearch: false,
     });
+    expect(offers.every((o) => o.imageUrl)).toBe(true);
   });
 
   it('reports a page without page data as changed', () => {
@@ -97,6 +102,8 @@ describe('enterprise', () => {
       minDriverAge: 21,
       minLicenseYears: 1,
       mileage: { km: 500, per: 'day' },
+      extraKmPrice: 3.6,
+      imageUrl: 'https://website-car-images.enterprise.com.tr/resized/i20_639010572959134936.png/w157.png',
     });
     expect(offers[0].notIncluded).toContain('Ek sürücü');
   });
@@ -121,8 +128,20 @@ describe('hertz', () => {
       fuel: 'petrol',
       totalPrice: 4387.5,
       listPrice: 6750,
+      imageUrl: 'https://static.hertz.com.tr/Static/MediaFiles/Vehicles/246_500/renault-symbol.jpg',
     });
     expect(offers[0].included).toContain('Hasar güvence bedeli (Muafiyet uygulaması)');
     expect(offers[0].notIncluded).toContain('Ek sürücü ücreti');
+  });
+});
+
+describe('httpsUrl', () => {
+  it('keeps only absolute https addresses', () => {
+    expect(httpsUrl('https://a.test/x.png')).toBe('https://a.test/x.png');
+    expect(httpsUrl('https://a.test/x.png?a=1&amp;b=2')).toBe('https://a.test/x.png?a=1&b=2');
+    expect(httpsUrl('http://a.test/x.png')).toBeNull();
+    expect(httpsUrl('javascript:alert(1)')).toBeNull();
+    expect(httpsUrl('/x.png')).toBeNull();
+    expect(httpsUrl(null)).toBeNull();
   });
 });

@@ -2,7 +2,7 @@ import { emptyDetails, type FirmResult, type Offer, type SearchQuery } from '../
 import type { Location } from '../../shared/locations';
 import { splitLocal } from '../../shared/query-time';
 import { fuelFromText, gearFromText, parseAmount } from '../../shared/vehicle-terms';
-import { attr, cookieHeader, looksLikeBotWall, splitAt, text } from '../html';
+import { attr, cookieHeader, httpsUrl, looksLikeBotWall, splitAt, text } from '../html';
 import { decodeBase64Utf8, phpNumber, phpString } from './php-serialized';
 import { fetchText, type Source, type SourceContext } from './source';
 
@@ -36,6 +36,7 @@ export function parseSixtOffers(html: string): Offer[] {
     const standardDaily = phpNumber(car, 'standard_price');
     const maxKm = phpNumber(car, 'max_km_contract');
     const maxKmDaily = phpNumber(car, 'max_km_daily');
+    const image = /data-src="([^"]+)"/.exec(piece)?.[1];
     const modelLine = typeLine ? text(typeLine).split('|')[0].trim() : '';
 
     offers.push({
@@ -52,6 +53,8 @@ export function parseSixtOffers(html: string): Offer[] {
       excess: phpNumber(car, 'exemption_amount'),
       minDriverAge: phpNumber(car, 'age'),
       minLicenseYears: phpNumber(car, 'min_license_age'),
+      extraKmPrice: phpNumber(car, 'add_km_amount'),
+      imageUrl: httpsUrl(image),
       mileage: maxKmDaily ? { km: maxKmDaily, per: 'day' } : maxKm ? { km: maxKm, per: 'rental' } : null,
       url: HOME,
       urlNeedsNewSearch: true,

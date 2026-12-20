@@ -1,7 +1,7 @@
 import { emptyDetails, type FirmResult, type Offer, type SearchQuery } from '../../shared/offer';
 import type { Location } from '../../shared/locations';
 import { fuelFromAcriss, fuelFromText, gearFromText } from '../../shared/vehicle-terms';
-import { looksLikeBotWall } from '../html';
+import { httpsUrl, looksLikeBotWall } from '../html';
 import { fetchText, type Source, type SourceContext } from './source';
 
 const SITE = 'https://www.europcar.com.tr';
@@ -53,6 +53,7 @@ interface EuropcarVehicle {
     sipCode?: string;
     driverMinAge?: number;
     driverLicenseAge?: number;
+    imageInfo?: { image?: string };
   };
 }
 
@@ -108,6 +109,7 @@ export function europcarOffers(props: VehiclesProps, url: string): Offer[] {
       deposit: v.provisionAmount ?? null,
       minDriverAge: g.driverMinAge ?? null,
       minLicenseYears: g.driverLicenseAge ?? null,
+      imageUrl: httpsUrl(g.imageInfo?.image),
       url,
       urlNeedsNewSearch: false,
     });

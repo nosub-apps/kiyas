@@ -21,6 +21,10 @@ export interface Offer {
   minLicenseYears: number | null;
   /** Kilometre allowance, per day or for the whole rental. */
   mileage: { km: number; per: 'day' | 'rental' } | null;
+  /** Fee per kilometre over the limit. */
+  extraKmPrice: number | null;
+  /** Picture on the firm's own server; the visitor's browser loads it from there. */
+  imageUrl: string | null;
   included: string[];
   notIncluded: string[];
   url: string;
@@ -43,7 +47,7 @@ export type FirmResult =
 
 export function emptyDetails(): Pick<
   Offer,
-  'listPrice' | 'deposit' | 'excess' | 'minDriverAge' | 'minLicenseYears' | 'mileage' | 'included' | 'notIncluded'
+  'listPrice' | 'deposit' | 'excess' | 'minDriverAge' | 'minLicenseYears' | 'mileage' | 'extraKmPrice' | 'imageUrl' | 'included' | 'notIncluded'
 > {
   return {
     listPrice: null,
@@ -52,6 +56,8 @@ export function emptyDetails(): Pick<
     minDriverAge: null,
     minLicenseYears: null,
     mileage: null,
+    extraKmPrice: null,
+    imageUrl: null,
     included: [],
     notIncluded: [],
   };

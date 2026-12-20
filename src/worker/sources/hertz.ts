@@ -2,7 +2,7 @@ import { emptyDetails, type FirmResult, type Offer, type SearchQuery } from '../
 import type { Location } from '../../shared/locations';
 import { splitLocal } from '../../shared/query-time';
 import { fuelFromText, gearFromText, parseAmount } from '../../shared/vehicle-terms';
-import { looksLikeBotWall, splitAt, text } from '../html';
+import { httpsUrl, looksLikeBotWall, splitAt, text } from '../html';
 import { fetchText, type Source, type SourceContext } from './source';
 
 const SITE = 'https://www.hertz.com.tr';
@@ -23,9 +23,11 @@ export function parseHertzOffers(html: string): Offer[] {
     const featureTexts = [...features.matchAll(/<li>([\s\S]*?)<\/li>/g)].map((m) => text(m[1]));
     const included = /icons-green_check[\s\S]*?<ul>([\s\S]*?)<\/ul>/.exec(piece)?.[1] ?? '';
     const excluded = /icons-red_x[\s\S]*?<ul>([\s\S]*?)<\/ul>/.exec(piece)?.[1] ?? '';
+    const image = /<img[^>]*class="car-info"[^>]*src="([^"]+)"/.exec(piece)?.[1];
     offers.push({
       ...emptyDetails(),
       firm: 'hertz',
+      imageUrl: httpsUrl(image),
       model: model ? `${model} veya benzeri` : '',
       carClass: group.split(',')[0].trim(),
       gear: gearFromText(featureTexts.find((f) => /vites/i.test(f))),

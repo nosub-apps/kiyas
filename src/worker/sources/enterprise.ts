@@ -1,7 +1,7 @@
 import { emptyDetails, type FirmResult, type Offer, type SearchQuery } from '../../shared/offer';
 import type { Location } from '../../shared/locations';
 import { fuelFromAcriss, fuelFromText, gearFromText, parseAmount } from '../../shared/vehicle-terms';
-import { attr, looksLikeBotWall, splitAt, text } from '../html';
+import { attr, httpsUrl, looksLikeBotWall, splitAt, text } from '../html';
 import { fetchText, type Source, type SourceContext } from './source';
 
 const SITE = 'https://www.enterprise.com.tr';
@@ -33,6 +33,8 @@ export function parseEnterpriseOffers(html: string, url: string): Offer[] {
     if (total === null) continue;
     const grand = parseAmount(attr(button, 'data-grandtotal'));
     const kmPerDay = /(\d[\d.]*)\s*km\s*\/\s*gün/i.exec(piece)?.[1];
+    const extraKm = /([\d.,]+)\s*₺\s*KM Başına Aşım/i.exec(piece)?.[1];
+    const image = /data-src="(https:\/\/website-car-images[^"]+)"/.exec(piece)?.[1];
     const byName = fuelFromText(attr(button, 'data-fueltype'));
     offers.push({
       ...emptyDetails(),
@@ -48,6 +50,8 @@ export function parseEnterpriseOffers(html: string, url: string): Offer[] {
       minDriverAge: parseAmount(attr(button, 'data-minageforrental')),
       minLicenseYears: parseAmount(attr(button, 'data-minlicensedyear')),
       mileage: kmPerDay ? { km: parseAmount(kmPerDay) ?? 0, per: 'day' } : null,
+      extraKmPrice: parseAmount(extraKm ?? null),
+      imageUrl: httpsUrl(image),
       notIncluded: excluded,
       url,
       urlNeedsNewSearch: false,
