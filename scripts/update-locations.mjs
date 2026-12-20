@@ -61,6 +61,14 @@ async function hertz() {
   });
 }
 
+async function ziraatfilo() {
+  const { data } = await getJson('https://api.ziraatfilo.com.tr/api/office/list?filters%5Blocale%5D=tr');
+  return data.map((o) => {
+    const name = o.name.replace(/\s+/g, ' ').trim();
+    return branch('ziraatfilo', { id: o.id, name }, name, provinceOf(o.city, name), /havaliman|havaalan/i.test(name), o.latitude, o.longitude);
+  });
+}
+
 // Garenta's API rejects scripted requests, so its list comes from a snapshot taken in a browser.
 // Garenta is only linked to, never queried; it never creates a location on its own.
 function garenta() {
@@ -90,7 +98,7 @@ function slug(text) {
 }
 
 async function main() {
-  const loaders = { sixt, europcar, enterprise, hertz };
+  const loaders = { sixt, europcar, enterprise, hertz, ziraatfilo };
   const all = [];
   for (const [firm, load] of Object.entries(loaders)) {
     const list = await load();

@@ -18,9 +18,9 @@
           "key": "sixt:9a9c419f-7db8-403e-b9a6-2bc08270309f"
         },
         "europcar": {
-          "id": "gJlaYuU1HqhOTkzVRxJvqAUgdbhk96tNkEIjLu0Sq4lgM3rJOpgYGsG45XfC29qN",
+          "id": "2IJ8YQ0DNiINCICtdS-ZWlVYWj06l1j-Wf5sqkVArbvvaSU-x3n8yCn7ZAB9MP0F",
           "name": "İstanbul Havalimanı",
-          "key": "europcar:gJlaYuU1HqhOTkzVRxJvqAUgdbhk96tNkEIjLu0Sq4lgM3rJOpgYGsG45XfC29qN"
+          "key": "europcar:2IJ8YQ0DNiINCICtdS-ZWlVYWj06l1j-Wf5sqkVArbvvaSU-x3n8yCn7ZAB9MP0F"
         },
         "enterprise": {
           "slug": "istanbul-havalimani-arac-kiralama",
@@ -31,6 +31,11 @@
           "id": "78",
           "name": "İstanbul Havalimanı - (ISB50)",
           "key": "hertz:78"
+        },
+        "ziraatfilo": {
+          "id": "4a0cc963-1dc1-451a-9393-0ee217661bce",
+          "name": "İstanbul Havalimanı (IST)",
+          "key": "ziraatfilo:4a0cc963-1dc1-451a-9393-0ee217661bce"
         },
         "garenta": {
           "branchId": "30e4350a-84e2-47de-afb0-a1347454080e",
@@ -57,14 +62,19 @@
           "key": "sixt:91b5ae44-0a73-4be7-abb0-5ffdb94bb1dd"
         },
         "europcar": {
-          "id": "zzHemy9qr4MrQs36Gp9tRgQo9BGfB01BV750-_m2eTCr6E8TX65eQlU0WOvyrU8K",
+          "id": "zf6yczOzHtm9iu1NHUm2lqOS1aqtiCZTFxa2W-Prc1F4O6RYBTTbmud0JXDF7HzN",
           "name": "İstanbul Sabiha Gökçen Havalimanı",
-          "key": "europcar:zzHemy9qr4MrQs36Gp9tRgQo9BGfB01BV750-_m2eTCr6E8TX65eQlU0WOvyrU8K"
+          "key": "europcar:zf6yczOzHtm9iu1NHUm2lqOS1aqtiCZTFxa2W-Prc1F4O6RYBTTbmud0JXDF7HzN"
         },
         "enterprise": {
           "slug": "sabiha-gokcen-havalimani-arac-kiralama",
           "name": "İstanbul Sabiha Gökçen Havalimanı (SAW)",
           "key": "enterprise:sabiha-gokcen-havalimani-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "875efa1d-a01e-418a-bc70-e0b4a2f3dee3",
+          "name": "İstanbul Sabiha Gökçen Havalimanı (SAW)",
+          "key": "ziraatfilo:875efa1d-a01e-418a-bc70-e0b4a2f3dee3"
         },
         "garenta": {
           "branchId": "63a5fbea-c454-49ce-abde-253335d9275d",
@@ -91,14 +101,19 @@
           "key": "sixt:444ba8e4-152a-497d-8aee-baab2165ad79"
         },
         "europcar": {
-          "id": "oepO21T5VC7EW8u52j4U4zzMET0aE-R-D9fZwRCqqyUM5tvsQ6iUCwWEHzmWNjy4",
+          "id": "b13Yvidmm0sHLGHhga3PlY11iSn5vB9N0uu_1hxT0MhAVGHHK2fy_E6BXReHaP6S",
           "name": "Ankara Esenboğa Havalimanı",
-          "key": "europcar:oepO21T5VC7EW8u52j4U4zzMET0aE-R-D9fZwRCqqyUM5tvsQ6iUCwWEHzmWNjy4"
+          "key": "europcar:b13Yvidmm0sHLGHhga3PlY11iSn5vB9N0uu_1hxT0MhAVGHHK2fy_E6BXReHaP6S"
         },
         "enterprise": {
           "slug": "ankara-esenboga-havalimani-arac-kiralama",
           "name": "Ankara İç Hatlar (ESB)",
           "key": "enterprise:ankara-esenboga-havalimani-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "1bfc24a4-1156-4f7d-aa22-c76584b83082",
+          "name": "Ankara Esenboğa Havaalanı (ESB)",
+          "key": "ziraatfilo:1bfc24a4-1156-4f7d-aa22-c76584b83082"
         },
         "garenta": {
           "branchId": "f90006d7-c77f-4589-9a9a-4fe3123a1123",
@@ -125,9 +140,9 @@
           "key": "sixt:f22090f1-a72f-42b5-8a0c-652544a1aa2c"
         },
         "europcar": {
-          "id": "BWA6VUE5HHWgigUAg0C_IjLq5ex5R9xkUX3tH8d0uLlDxFXXyZXmh0xtD1O6v0MS",
+          "id": "Nkj4toWlPLgiIQMBYXy-XC8IKb8QLRAZXAkXf8RJROeGZCtTrZpIJYJAbqc-1Loh",
           "name": "İzmir Adnan Menderes Havalimanı İç Hatlar",
-          "key": "europcar:BWA6VUE5HHWgigUAg0C_IjLq5ex5R9xkUX3tH8d0uLlDxFXXyZXmh0xtD1O6v0MS"
+          "key": "europcar:Nkj4toWlPLgiIQMBYXy-XC8IKb8QLRAZXAkXf8RJROeGZCtTrZpIJYJAbqc-1Loh"
         },
         "enterprise": {
           "slug": "izmir-havalimani-arac-kiralama",
@@ -138,6 +153,11 @@
           "id": "13",
           "name": "İzmir Havalimanı - İç Hatlar (IZM50)",
           "key": "hertz:13"
+        },
+        "ziraatfilo": {
+          "id": "e6c717b5-aba2-45e1-9863-598d657df074",
+          "name": "İzmir Adnan Menderes Havalimanı (ADB)",
+          "key": "ziraatfilo:e6c717b5-aba2-45e1-9863-598d657df074"
         },
         "garenta": {
           "branchId": "9a26d34d-384f-4311-885f-a3e6b64f7fda",
@@ -164,14 +184,19 @@
           "key": "sixt:92b0ae77-4d12-4fe5-b5d7-9a0f84411871"
         },
         "europcar": {
-          "id": "3hi--o1dFKc16l9-mf3b7NFsi9oXeHQttqA_3I90gkC8PhxsO5B5Ce5iZ8Bg_tDW",
+          "id": "pOSd68g48wXLmmz7VeCl3a1L9fYjV114ELfZkl4wS8CUD2tLbWc8RGNBsAXOifkz",
           "name": "Antalya Havalimanı İç Hatlar",
-          "key": "europcar:3hi--o1dFKc16l9-mf3b7NFsi9oXeHQttqA_3I90gkC8PhxsO5B5Ce5iZ8Bg_tDW"
+          "key": "europcar:pOSd68g48wXLmmz7VeCl3a1L9fYjV114ELfZkl4wS8CUD2tLbWc8RGNBsAXOifkz"
         },
         "enterprise": {
           "slug": "antalya-havaalani-ic-hatlar-arac-kiralama",
           "name": "Antalya İç Hatlar (AYT)",
           "key": "enterprise:antalya-havaalani-ic-hatlar-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "5ca31558-a3f1-411b-9eff-3ffaea12078e",
+          "name": "Antalya Havalimanı (AYT)",
+          "key": "ziraatfilo:5ca31558-a3f1-411b-9eff-3ffaea12078e"
         }
       }
     },
@@ -185,9 +210,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "dWNGJxdhMUObwqFWU_FjgmYINJiv4rcPCEUyeA3Kh7Hr7OHGKooF9_eHU2zOJGVm",
+          "id": "vOVcmMBThh3UjYoLMcHV96qJpe7DURcI-Og93eUwINmLjsf-BtuK2EZkcNWj5avq",
           "name": "Alanya Gazipaşa Havalimanı",
-          "key": "europcar:dWNGJxdhMUObwqFWU_FjgmYINJiv4rcPCEUyeA3Kh7Hr7OHGKooF9_eHU2zOJGVm"
+          "key": "europcar:vOVcmMBThh3UjYoLMcHV96qJpe7DURcI-Og93eUwINmLjsf-BtuK2EZkcNWj5avq"
         },
         "enterprise": {
           "slug": "alanya-gazipasa-arac-kiralama",
@@ -213,9 +238,9 @@
           "key": "sixt:158066f2-7019-4a71-875f-5a3351bcb213"
         },
         "europcar": {
-          "id": "4BL12SdRi8UIL93U1tLVVqGLqis3zz2O1MVQWoLBdhzHnwnvQEIimQTAvqzf_Rtj",
+          "id": "EBylkjM9Sa-NGZqoQ53imab5Zd_9OFsBPyu_aLfhxm9Or7r3QJ6cY9whyBAIgLXv",
           "name": "Çukurova Havalimanı",
-          "key": "europcar:4BL12SdRi8UIL93U1tLVVqGLqis3zz2O1MVQWoLBdhzHnwnvQEIimQTAvqzf_Rtj"
+          "key": "europcar:EBylkjM9Sa-NGZqoQ53imab5Zd_9OFsBPyu_aLfhxm9Or7r3QJ6cY9whyBAIgLXv"
         },
         "enterprise": {
           "slug": "cukurova-uluslararasi-havaalani-arac-kiralama",
@@ -226,6 +251,11 @@
           "id": "4",
           "name": "Adana Havalimanı (ADA52)",
           "key": "hertz:4"
+        },
+        "ziraatfilo": {
+          "id": "83f16ebc-89a7-4782-84d8-4588928b875c",
+          "name": "Çukurova Uluslararası Havalimanı (COV)",
+          "key": "ziraatfilo:83f16ebc-89a7-4782-84d8-4588928b875c"
         },
         "garenta": {
           "branchId": "2b26888e-f2f2-4296-b12e-44e2436a162e",
@@ -252,14 +282,19 @@
           "key": "sixt:7e57616e-0a08-49d1-b5d4-de7b585e6fa9"
         },
         "europcar": {
-          "id": "FT2969OwYzgYxitUZbgIFBeViLFknfNVYLCRoLzgT860a4rqKaeQFoeB94n7EtCR",
+          "id": "evEbvXoZ8pdWYQrEjws2gqCQqchEgzGyH_SZy-XsLB2r7va8huarqYBXefy9FovX",
           "name": "Dalaman Havalimanı (İç Hatlar)",
-          "key": "europcar:FT2969OwYzgYxitUZbgIFBeViLFknfNVYLCRoLzgT860a4rqKaeQFoeB94n7EtCR"
+          "key": "europcar:evEbvXoZ8pdWYQrEjws2gqCQqchEgzGyH_SZy-XsLB2r7va8huarqYBXefy9FovX"
         },
         "enterprise": {
           "slug": "dalaman-havalimani-arac-kiralama",
           "name": "Muğla Dalaman Havalimanı (DLM)",
           "key": "enterprise:dalaman-havalimani-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "0fff134c-1b67-44c6-8505-b5029a32e4dc",
+          "name": "Muğla Dalaman Havalimanı (DLM)",
+          "key": "ziraatfilo:0fff134c-1b67-44c6-8505-b5029a32e4dc"
         },
         "garenta": {
           "branchId": "679da30a-c74d-460d-b0dc-4ec61001b848",
@@ -286,14 +321,19 @@
           "key": "sixt:7c9b2184-1e35-4ceb-8975-e929a7c4691a"
         },
         "europcar": {
-          "id": "mG7HZNUNKdKFmp9H4XHBoCdVZ7dMoZzn3SHLGX4bxf7qYBQs9vlIzV8VJ67A4Tv_",
+          "id": "J2OZvvIJsEaj4UsEp0x2H4x-r7YfoMHNH9bwQfereFvi_I0FT-VK031LzQ6wnd9g",
           "name": "Bodrum Milas Havalimanı",
-          "key": "europcar:mG7HZNUNKdKFmp9H4XHBoCdVZ7dMoZzn3SHLGX4bxf7qYBQs9vlIzV8VJ67A4Tv_"
+          "key": "europcar:J2OZvvIJsEaj4UsEp0x2H4x-r7YfoMHNH9bwQfereFvi_I0FT-VK031LzQ6wnd9g"
         },
         "enterprise": {
           "slug": "bodrum-havalimani-arac-kiralama",
           "name": "Muğla Bodrum Havalimanı İç Hatlar (BJV)",
           "key": "enterprise:bodrum-havalimani-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "9d8a1853-d59c-43f2-8151-c2dea63dd88f",
+          "name": "Muğla Milas Bodrum Havalimanı (BJV)",
+          "key": "ziraatfilo:9d8a1853-d59c-43f2-8151-c2dea63dd88f"
         },
         "garenta": {
           "branchId": "465f792a-a04b-46f8-b6ac-5f6c58c5ab2a",
@@ -320,14 +360,19 @@
           "key": "sixt:9e9db4a6-a172-4f7c-aaf5-7263e3549d42"
         },
         "europcar": {
-          "id": "fgI1n2zl_89ytIJ1YklDaEFzCm9r_GJ22cdI1A9dnv01Td6OfbMVUG4z21PNa0LG",
+          "id": "TO55fw_6IjICmA5njPyJBFZX6gvyoDCjLC09Er5MHAChGzmAtEnnPjT5ewoL-UZT",
           "name": "Gaziantep Havalimanı (İç Hatlar)",
-          "key": "europcar:fgI1n2zl_89ytIJ1YklDaEFzCm9r_GJ22cdI1A9dnv01Td6OfbMVUG4z21PNa0LG"
+          "key": "europcar:TO55fw_6IjICmA5njPyJBFZX6gvyoDCjLC09Er5MHAChGzmAtEnnPjT5ewoL-UZT"
         },
         "enterprise": {
           "slug": "gaziantep-havalimani-ic-hatlar-arac-kiralama",
           "name": "Gaziantep İç Hatlar (GZT)",
           "key": "enterprise:gaziantep-havalimani-ic-hatlar-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "c1b648b2-e3b5-4a96-9955-01471283c6bd",
+          "name": "Gaziantep Havalimanı",
+          "key": "ziraatfilo:c1b648b2-e3b5-4a96-9955-01471283c6bd"
         },
         "garenta": {
           "branchId": "09c8b0ec-e882-4cd3-afa0-9478f7c6d81b",
@@ -354,14 +399,19 @@
           "key": "sixt:1e04f9eb-8b88-448f-9b5e-58ec6a329524"
         },
         "europcar": {
-          "id": "hxm3-g_vYhVF-MOWdN_cWjPrOVxu-5Fi95wu5kMd-UtmKJjQNqOzSvQ2teMBEkvc",
+          "id": "tZfp3cnYBTUIXh3zpE2cJvisj81VToYV32596hk5GFf9an06mQbujcmI98O5aa3P",
           "name": "Trabzon Havalimanı (İç Hatlar)",
-          "key": "europcar:hxm3-g_vYhVF-MOWdN_cWjPrOVxu-5Fi95wu5kMd-UtmKJjQNqOzSvQ2teMBEkvc"
+          "key": "europcar:tZfp3cnYBTUIXh3zpE2cJvisj81VToYV32596hk5GFf9an06mQbujcmI98O5aa3P"
         },
         "enterprise": {
           "slug": "trabzon-havalimani-arac-kiralama",
           "name": "Trabzon Havalimanı (TZX)",
           "key": "enterprise:trabzon-havalimani-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "d83316ac-3aeb-4166-9ecf-7e5b46f5b63c",
+          "name": "Trabzon Uluslararası Havalimanı (TZX)",
+          "key": "ziraatfilo:d83316ac-3aeb-4166-9ecf-7e5b46f5b63c"
         },
         "garenta": {
           "branchId": "eb3b175f-fcad-46ea-ba9a-3a3ac1121e7f",
@@ -388,14 +438,19 @@
           "key": "sixt:480ab93a-3a3d-4982-bd0c-4905f91b9d49"
         },
         "europcar": {
-          "id": "vL1dxPx2QnUwO9Ofo-4UJEpUoAwVQctsehZUX6YCnrmiy6fVqCO1guhGW_s3MNj-",
+          "id": "OKTg287q28wWW6JyEJmeVGzkADstn0B9mFtq_jnSEt29Pzh9kteSwzgxOV6nfuKR",
           "name": "Kayseri Erkilet Havalimanı",
-          "key": "europcar:vL1dxPx2QnUwO9Ofo-4UJEpUoAwVQctsehZUX6YCnrmiy6fVqCO1guhGW_s3MNj-"
+          "key": "europcar:OKTg287q28wWW6JyEJmeVGzkADstn0B9mFtq_jnSEt29Pzh9kteSwzgxOV6nfuKR"
         },
         "enterprise": {
           "slug": "kayseri-havalimani-arac-kiralama",
           "name": "Kayseri Havalimanı (ASR)",
           "key": "enterprise:kayseri-havalimani-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "b0526a9f-91d7-40b9-9700-f9ec767874ab",
+          "name": "Kayseri Havalimanı",
+          "key": "ziraatfilo:b0526a9f-91d7-40b9-9700-f9ec767874ab"
         },
         "garenta": {
           "branchId": "aa379038-1e1c-4410-a0bb-d0f4a1ea247e",
@@ -422,9 +477,14 @@
           "key": "sixt:d50a57c0-7900-45e3-98d2-7a5c134e5dba"
         },
         "europcar": {
-          "id": "dtPrt4CQtmADAfavhcjqNVY58LHFWpyNoNL_tiiyk8jFqTATRZp5tmhDvPiBIzxg",
+          "id": "N3V5ycKD83u3ro1Z7pNnT-R65ncpEcfzKwuMCIZiyWd4fZpVOahhRcmGkFPfURLf",
           "name": "Diyarbakır Havalimanı",
-          "key": "europcar:dtPrt4CQtmADAfavhcjqNVY58LHFWpyNoNL_tiiyk8jFqTATRZp5tmhDvPiBIzxg"
+          "key": "europcar:N3V5ycKD83u3ro1Z7pNnT-R65ncpEcfzKwuMCIZiyWd4fZpVOahhRcmGkFPfURLf"
+        },
+        "ziraatfilo": {
+          "id": "fed37a5e-7576-4135-9a9d-f8acff32fd2a",
+          "name": "Diyarbakır Havalimanı",
+          "key": "ziraatfilo:fed37a5e-7576-4135-9a9d-f8acff32fd2a"
         },
         "garenta": {
           "branchId": "bc926975-1a01-4846-9139-fc2864e17be4",
@@ -451,9 +511,9 @@
           "key": "sixt:ad0cec94-baaa-4dc2-b9ea-90dc53453e6a"
         },
         "europcar": {
-          "id": "wXhsiBcqtAh1E2Bqy4adEyhQyNruqlnofT0mLojxaTHbxYsd9Vk1TfAack8oSi1X",
+          "id": "loPLJbUHlOju6o8J3IUrr_NahQSezUJ30Ydf5B6HbU-G-AjwUiuQhg3u6DGmb6EI",
           "name": "Erzurum Havalimanı",
-          "key": "europcar:wXhsiBcqtAh1E2Bqy4adEyhQyNruqlnofT0mLojxaTHbxYsd9Vk1TfAack8oSi1X"
+          "key": "europcar:loPLJbUHlOju6o8J3IUrr_NahQSezUJ30Ydf5B6HbU-G-AjwUiuQhg3u6DGmb6EI"
         },
         "enterprise": {
           "slug": "erzurum-havalimani-arac-kiralama",
@@ -485,9 +545,9 @@
           "key": "sixt:fcd80676-b447-481c-83f3-b4b23e5c945c"
         },
         "europcar": {
-          "id": "w8XxAQML_0s72RJA6aqSieGRSHXTZ1fuLp2XyTvG3HoLONgVuJ1IxPi5N7dxLH9f",
+          "id": "1bXKTxJv_ZRI4PwtPo3IlqSNSXZHx4q7LQQN2Og_Mc7eJClaG--rA_nD2Wk5x2Vo",
           "name": "Malatya Havalimanı",
-          "key": "europcar:w8XxAQML_0s72RJA6aqSieGRSHXTZ1fuLp2XyTvG3HoLONgVuJ1IxPi5N7dxLH9f"
+          "key": "europcar:1bXKTxJv_ZRI4PwtPo3IlqSNSXZHx4q7LQQN2Og_Mc7eJClaG--rA_nD2Wk5x2Vo"
         },
         "enterprise": {
           "slug": "malatya-havalimani-arac-kiralama",
@@ -519,9 +579,14 @@
           "key": "sixt:d32e6848-665a-48f4-a96d-f675f257dfbc"
         },
         "europcar": {
-          "id": "6RTnnrErQoNgfNI7m6-y7nApRZk0fmmEYDf5u4pAaID-aGtkD9c8ufAm0l4rWY2U",
+          "id": "kniYi9CTM2l7hUaEWyOsNdRlAHkncsGwgBoxiSroL-SV3J9Pr3-QcAfQsH3slkrO",
           "name": "Mardin Havalimanı",
-          "key": "europcar:6RTnnrErQoNgfNI7m6-y7nApRZk0fmmEYDf5u4pAaID-aGtkD9c8ufAm0l4rWY2U"
+          "key": "europcar:kniYi9CTM2l7hUaEWyOsNdRlAHkncsGwgBoxiSroL-SV3J9Pr3-QcAfQsH3slkrO"
+        },
+        "ziraatfilo": {
+          "id": "58b6cc8b-5ec3-484a-884f-efe1854147b5",
+          "name": "Mardin Prof. Dr. Aziz Sancar Havalimanı",
+          "key": "ziraatfilo:58b6cc8b-5ec3-484a-884f-efe1854147b5"
         },
         "garenta": {
           "branchId": "bddf6c0b-e3eb-43ce-8a7b-2c9426a9efe1",
@@ -548,14 +613,19 @@
           "key": "sixt:197c954d-071f-471f-bc89-82803ffec77c"
         },
         "europcar": {
-          "id": "awWZ87EnfTRdzyOVsu2XrzDSbHGfFnj5kGW2a2ih9_9Z1Dbj2DDsrM7Ty5BWmgY3",
+          "id": "8bvnlGrXymTLxMVoToDasK8iRB_OqlH1bvap5BDiMWwIitU5TEoo44xBbQFnaBuQ",
           "name": "Samsun Çarşamba Havalimanı",
-          "key": "europcar:awWZ87EnfTRdzyOVsu2XrzDSbHGfFnj5kGW2a2ih9_9Z1Dbj2DDsrM7Ty5BWmgY3"
+          "key": "europcar:8bvnlGrXymTLxMVoToDasK8iRB_OqlH1bvap5BDiMWwIitU5TEoo44xBbQFnaBuQ"
         },
         "enterprise": {
           "slug": "samsun-havalimani-arac-kiralama",
           "name": "Samsun Havalimanı (SZF)",
           "key": "enterprise:samsun-havalimani-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "3069581d-ae35-4fdd-8f2c-f2818aa3b2b0",
+          "name": "Samsun Çarşamba Havalimanı (SZF)",
+          "key": "ziraatfilo:3069581d-ae35-4fdd-8f2c-f2818aa3b2b0"
         },
         "garenta": {
           "branchId": "995a1718-eb34-40bb-8195-aefa67fe932b",
@@ -611,9 +681,9 @@
           "key": "sixt:a1608aff-a31a-4906-8918-833a2d9879e7"
         },
         "europcar": {
-          "id": "O8LXk5WFVYNgdQYXTj_xuad1OQz-Btedi_kBjUUso_tXDU_KDepmSDEv6bv2Wzfj",
+          "id": "5H4RxWaVPrJ3XPopH1HKkLIfWQfdNrtmVp33L6t2kBD6snxQJalNYZ0ncZ0RjB8X",
           "name": "Şanlıurfa Gap Havalimanı",
-          "key": "europcar:O8LXk5WFVYNgdQYXTj_xuad1OQz-Btedi_kBjUUso_tXDU_KDepmSDEv6bv2Wzfj"
+          "key": "europcar:5H4RxWaVPrJ3XPopH1HKkLIfWQfdNrtmVp33L6t2kBD6snxQJalNYZ0ncZ0RjB8X"
         },
         "enterprise": {
           "slug": "sanliurfa-havalimani-arac-kiralama",
@@ -638,9 +708,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "xsJ86OxuenUwgH-9enbb3UgtRV2evgyZ_C4ABX4ZI1r8u9orXoEx-O86sC16dHLo",
+          "id": "QxDi18vMDqxBuh4baNOHciy3e4QA759qCnKmRYlo9PkZVdwC--_PZSl1o9FsWHN6",
           "name": "Konya Havalimanı",
-          "key": "europcar:xsJ86OxuenUwgH-9enbb3UgtRV2evgyZ_C4ABX4ZI1r8u9orXoEx-O86sC16dHLo"
+          "key": "europcar:QxDi18vMDqxBuh4baNOHciy3e4QA759qCnKmRYlo9PkZVdwC--_PZSl1o9FsWHN6"
         },
         "enterprise": {
           "slug": "konya-havalimani-arac-kiralama",
@@ -665,9 +735,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "R1z0YnnoaSgXWUoJe_rt-8OVbIYyARLiB0V9n9jFHTPATLlSy4ZShUo_q153V86d",
+          "id": "HtLqwxgieZ4kbZhjor80T-163Bd0jJoNZ3cA1Ik8IfOpU6sRxQloRrft37FIantK",
           "name": "Nevşehir Kapadokya Havalimanı",
-          "key": "europcar:R1z0YnnoaSgXWUoJe_rt-8OVbIYyARLiB0V9n9jFHTPATLlSy4ZShUo_q153V86d"
+          "key": "europcar:HtLqwxgieZ4kbZhjor80T-163Bd0jJoNZ3cA1Ik8IfOpU6sRxQloRrft37FIantK"
         },
         "enterprise": {
           "slug": "nevsehir-havalimani-arac-kiralama",
@@ -692,9 +762,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "weZg23gH0opmVjXYrQM0EZ04FIjrdbXkIiNVk50qXtpjGee6NrilfQApX9FpJG2X",
+          "id": "g0AqEhPuw7DuUrm5Q5OTawzx3npUlOou-WX1-LEXLFihEEg1M174QUnkw8FrXzlr",
           "name": "Hatay Havalimanı",
-          "key": "europcar:weZg23gH0opmVjXYrQM0EZ04FIjrdbXkIiNVk50qXtpjGee6NrilfQApX9FpJG2X"
+          "key": "europcar:g0AqEhPuw7DuUrm5Q5OTawzx3npUlOou-WX1-LEXLFihEEg1M174QUnkw8FrXzlr"
         },
         "enterprise": {
           "slug": "hatay-havalimani-arac-kiralama",
@@ -719,9 +789,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "G77sCOXLrUp2ll21uCitdKRY7OgSIYU8Gk7OVW4ZALoFt7DUFPftd2i7gmX5PIXw",
+          "id": "APJOWe4nfAVlGfmZ0385T0UdVb-O0bi-ywe-olK0N0qD3eImAuoMhBfKZhl1Er2f",
           "name": "Elazığ Havalimanı",
-          "key": "europcar:G77sCOXLrUp2ll21uCitdKRY7OgSIYU8Gk7OVW4ZALoFt7DUFPftd2i7gmX5PIXw"
+          "key": "europcar:APJOWe4nfAVlGfmZ0385T0UdVb-O0bi-ywe-olK0N0qD3eImAuoMhBfKZhl1Er2f"
         },
         "enterprise": {
           "slug": "elazig-havalimani-arac-kiralama",
@@ -740,9 +810,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "3kxCc7iDPjFSWt3HWmKcZpbTHJ_IZtW6WRuKKfIpstZJis0F-x2HTuPt3l9PEeo9",
+          "id": "GReQyVaDF8yhGxYeZ85NGCjRpXXmcT1zY3D-nLjiJAXuktxb_OQ8zgjfQ2IrASPa",
           "name": "Erzincan Havalimanı",
-          "key": "europcar:3kxCc7iDPjFSWt3HWmKcZpbTHJ_IZtW6WRuKKfIpstZJis0F-x2HTuPt3l9PEeo9"
+          "key": "europcar:GReQyVaDF8yhGxYeZ85NGCjRpXXmcT1zY3D-nLjiJAXuktxb_OQ8zgjfQ2IrASPa"
         },
         "enterprise": {
           "slug": "erzincan-arac-kiralama",
@@ -767,9 +837,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "MyGfIrgFET982TApwq8gWj5KKlXOXueRlUXoxIzKP5ai1CQlU96qxzrSUl0v4slw",
+          "id": "NC7OfQ1i8N817ScXvsYNF3WVU79MQqrgl9RvNHttcv-E2iHp7iSCkqUr01uQO25r",
           "name": "Çanakkale Havalimani",
-          "key": "europcar:MyGfIrgFET982TApwq8gWj5KKlXOXueRlUXoxIzKP5ai1CQlU96qxzrSUl0v4slw"
+          "key": "europcar:NC7OfQ1i8N817ScXvsYNF3WVU79MQqrgl9RvNHttcv-E2iHp7iSCkqUr01uQO25r"
         },
         "enterprise": {
           "slug": "canakkale-havalimani-arac-kiralama",
@@ -788,9 +858,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "LnnTbXlTdJ3ZQaJXCRdHYmx9U1Ijgm8pLKdcIhSBjaKUX_57f9ID3XExLy5SIqYj",
+          "id": "3D-D2rGmWzQQqc0m47zUpVNHWhNTK2fmHZdJp8UHYt6t6UUTRx_H8QdHMrmGJZ2Y",
           "name": "Balıkesir Edremit Koca Seyit Havalimanı",
-          "key": "europcar:LnnTbXlTdJ3ZQaJXCRdHYmx9U1Ijgm8pLKdcIhSBjaKUX_57f9ID3XExLy5SIqYj"
+          "key": "europcar:3D-D2rGmWzQQqc0m47zUpVNHWhNTK2fmHZdJp8UHYt6t6UUTRx_H8QdHMrmGJZ2Y"
         },
         "enterprise": {
           "slug": "balikesir-edremit-havalimani-arac-kiralama",
@@ -815,9 +885,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "6jOtlG-9vGb0-KKnWfPWnYIMk4j_gdTZcS1Thg0wmh-y1QZjcDFuPcdDWkRTPtBp",
+          "id": "ujnHW7laMGrhsdiPa942Ovuu4Qs-o3ZrM517nMth_XTUtizIVwHa4j4PlmQoeMY6",
           "name": "Denizli Çardak Havalimanı",
-          "key": "europcar:6jOtlG-9vGb0-KKnWfPWnYIMk4j_gdTZcS1Thg0wmh-y1QZjcDFuPcdDWkRTPtBp"
+          "key": "europcar:ujnHW7laMGrhsdiPa942Ovuu4Qs-o3ZrM517nMth_XTUtizIVwHa4j4PlmQoeMY6"
         },
         "enterprise": {
           "slug": "denizli-havalimani-arac-kiralama",
@@ -890,9 +960,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "CICVQUpQRZXM8upL3MwtmlnA2BDlRevmRBidhIDpaXcqEGpy-dQo7wcg4VEurxpF",
+          "id": "Y2QW0iL07202ffJd6ka5WFAaa0unjH-DB9TFrpfUou5iVvngUIh1mFnWl42mSyZe",
           "name": "Sivas Havalimanı",
-          "key": "europcar:CICVQUpQRZXM8upL3MwtmlnA2BDlRevmRBidhIDpaXcqEGpy-dQo7wcg4VEurxpF"
+          "key": "europcar:Y2QW0iL07202ffJd6ka5WFAaa0unjH-DB9TFrpfUou5iVvngUIh1mFnWl42mSyZe"
         },
         "enterprise": {
           "slug": "sivas-havalimani-arac-kiralama",
@@ -911,9 +981,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "glohCWJHUUba4goc8cx1iRVOZHyuF6oeI1UhafowZSrxJ4-XhtsMZiIPx50MDnQY",
+          "id": "030fTUBNizmu7ezlOGvpWHpx4bLwSsTlE5ApcjWXquHIl8JT8qQVBFb_ee7zPkvP",
           "name": "Batman Havalimanı",
-          "key": "europcar:glohCWJHUUba4goc8cx1iRVOZHyuF6oeI1UhafowZSrxJ4-XhtsMZiIPx50MDnQY"
+          "key": "europcar:030fTUBNizmu7ezlOGvpWHpx4bLwSsTlE5ApcjWXquHIl8JT8qQVBFb_ee7zPkvP"
         },
         "garenta": {
           "branchId": "a89a6fe5-ee1e-4162-8998-71e92bfb41be",
@@ -933,9 +1003,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "9ibLfqZRpLtqhYOP8_tJsaiW54TuR6paXyvwXzQXXhUHr2tkWmTpHKHJCYK6TYdi",
+          "id": "in0mgXbHxVQ5k4UYYQjaceuBYkgcAnwFfUyH83ntETQlyuiSK_ugqKe2io-javOT",
           "name": "Bingöl Havalimanı",
-          "key": "europcar:9ibLfqZRpLtqhYOP8_tJsaiW54TuR6paXyvwXzQXXhUHr2tkWmTpHKHJCYK6TYdi"
+          "key": "europcar:in0mgXbHxVQ5k4UYYQjaceuBYkgcAnwFfUyH83ntETQlyuiSK_ugqKe2io-javOT"
         }
       }
     },
@@ -949,9 +1019,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "gCmQKqVR3Z3nyIGKQAm2Ar9Q9Fz6SPNqO6ypT3Ap7gxGNWMrsBiy_LhGDIja1JBo",
+          "id": "AyFAABrkfZe2AlCZjWuD_Lc3kgKV7g1321c9zs_jugH8jYDhTL3e-WYQsMjmpCTd",
           "name": "Kars Havalimanı",
-          "key": "europcar:gCmQKqVR3Z3nyIGKQAm2Ar9Q9Fz6SPNqO6ypT3Ap7gxGNWMrsBiy_LhGDIja1JBo"
+          "key": "europcar:AyFAABrkfZe2AlCZjWuD_Lc3kgKV7g1321c9zs_jugH8jYDhTL3e-WYQsMjmpCTd"
         },
         "garenta": {
           "branchId": "2ccc93ee-28aa-4fba-af3b-903046f3a349",
@@ -971,9 +1041,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "vCa7p-wRdE0jtQxw6t9MWFL022n1SXdbmFjCeQxU_yRAYN2OrANs3Z1-KUnv3hBn",
+          "id": "ThmaAACjt3B65TQmhERjL_vdGJC7uBDDKnAitXpS2R1XjlOABJ4DrR0gN4V3HcPi",
           "name": "Muş Havalimanı",
-          "key": "europcar:vCa7p-wRdE0jtQxw6t9MWFL022n1SXdbmFjCeQxU_yRAYN2OrANs3Z1-KUnv3hBn"
+          "key": "europcar:ThmaAACjt3B65TQmhERjL_vdGJC7uBDDKnAitXpS2R1XjlOABJ4DrR0gN4V3HcPi"
         },
         "garenta": {
           "branchId": "cce253c1-23b0-42bd-9bf0-6c4b15242e31",
@@ -993,9 +1063,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "DBJc9seJvURs697wytI1HYjHl4epFmSoGamlqbtVahO-10gnakO64H-rQ4xwaFQY",
+          "id": "iECz0-Qn52rlnW6bUV-fFDwoaWTo3s_cVucvmIkzT3E7U2R6WOCGObSgEWjHrGml",
           "name": "Eskişehir Havalimanı",
-          "key": "europcar:DBJc9seJvURs697wytI1HYjHl4epFmSoGamlqbtVahO-10gnakO64H-rQ4xwaFQY"
+          "key": "europcar:iECz0-Qn52rlnW6bUV-fFDwoaWTo3s_cVucvmIkzT3E7U2R6WOCGObSgEWjHrGml"
         }
       }
     },
@@ -1016,14 +1086,19 @@
           "key": "sixt:3cb7c29a-cd61-40a2-9990-8553bf4138d8"
         },
         "europcar": {
-          "id": "cttq2yDbzsFV_fS4yg1G62CDz6TsQG3XXprfFpXbBR5HHQgwutO11jgR1pjLV_VZ",
+          "id": "Ua9DYZu8Wq8JtRCGViSekoajw5EpcovqoC7Nap6qqsvnKeBC5T_lvZORkEj-QcOG",
           "name": "Adana Şehir",
-          "key": "europcar:cttq2yDbzsFV_fS4yg1G62CDz6TsQG3XXprfFpXbBR5HHQgwutO11jgR1pjLV_VZ"
+          "key": "europcar:Ua9DYZu8Wq8JtRCGViSekoajw5EpcovqoC7Nap6qqsvnKeBC5T_lvZORkEj-QcOG"
         },
         "enterprise": {
           "slug": "adana-sehir-merkezi",
           "name": "Adana Şehir Merkezi",
           "key": "enterprise:adana-sehir-merkezi"
+        },
+        "ziraatfilo": {
+          "id": "d5e41686-f5f7-427e-93e0-71ed65545a2f",
+          "name": "Adana",
+          "key": "ziraatfilo:d5e41686-f5f7-427e-93e0-71ed65545a2f"
         },
         "garenta": {
           "branchId": "aae1263b-afe1-4b64-b27d-3d2f7f0073df",
@@ -1050,14 +1125,19 @@
           "key": "sixt:112c7d46-7b13-4ba7-9621-7bd1548dbd58"
         },
         "europcar": {
-          "id": "3muvVkWuPXlaFV_1hCtkVLBPUhZRTVnsgUGA15BLu59UAYrpCKrWrF0Q4qVFQbxd",
+          "id": "WbJMf2WXjpuGyUl3NwA4RzLgAenCbdXwaNGsJm6edqxGUgDq9umXGPZUfYBaMhMj",
           "name": "Ankara Tren Garı",
-          "key": "europcar:3muvVkWuPXlaFV_1hCtkVLBPUhZRTVnsgUGA15BLu59UAYrpCKrWrF0Q4qVFQbxd"
+          "key": "europcar:WbJMf2WXjpuGyUl3NwA4RzLgAenCbdXwaNGsJm6edqxGUgDq9umXGPZUfYBaMhMj"
         },
         "enterprise": {
           "slug": "ankara-balgat-arac-kiralama",
           "name": "Ankara Balgat Şehir Merkezi",
           "key": "enterprise:ankara-balgat-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "2ff633de-22b6-4b9b-8387-28f62fa98aa9",
+          "name": "Ankara Batıkent",
+          "key": "ziraatfilo:2ff633de-22b6-4b9b-8387-28f62fa98aa9"
         },
         "garenta": {
           "branchId": "0dec6706-1a6d-43cc-984b-37451ca446cd",
@@ -1077,9 +1157,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "sQ_tTtCwBQziRT_IW6yHAxfUourZ202PsXHN4wIaoz0vZm1-QOQlOXmhkofFD4Uc",
+          "id": "QQfYzW9pD1_AhWIGbsqXUj9Tsl-HWoE2wkyGdZrLuAugqyQ_c8RPl35x3vjWW9NR",
           "name": "Antalya Alanya",
-          "key": "europcar:sQ_tTtCwBQziRT_IW6yHAxfUourZ202PsXHN4wIaoz0vZm1-QOQlOXmhkofFD4Uc"
+          "key": "europcar:QQfYzW9pD1_AhWIGbsqXUj9Tsl-HWoE2wkyGdZrLuAugqyQ_c8RPl35x3vjWW9NR"
         },
         "enterprise": {
           "slug": "alanya-arac-kiralama",
@@ -1104,9 +1184,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "3BAl5vFJKETjCnZ8kr_uK4WRqynKiVO1UohCnBzVCE7SlETXZYX0hHCURgn1g158",
+          "id": "TC4Cvl8jOJ0rlTvONz-VKwLS0oksDtJRCuIKv8qjaD4gSmOilw9cJv2vqo31pwu1",
           "name": "Aydın Didim",
-          "key": "europcar:3BAl5vFJKETjCnZ8kr_uK4WRqynKiVO1UohCnBzVCE7SlETXZYX0hHCURgn1g158"
+          "key": "europcar:TC4Cvl8jOJ0rlTvONz-VKwLS0oksDtJRCuIKv8qjaD4gSmOilw9cJv2vqo31pwu1"
         },
         "enterprise": {
           "slug": "aydin-merkez-arac-kiralama",
@@ -1160,9 +1240,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "g6und6mS6kGBbn7iDbJudlAg_vgPfHCl-4mrVI6SBTlvJAKHLfroIsa0jwlYpEHf",
+          "id": "bJAZTbidLVfZkPBAO7pyLii909PyQFk1SVArN_0DvUIOelXwYOHLChRx1_cxLE-L",
           "name": "Bingöl Şehir",
-          "key": "europcar:g6und6mS6kGBbn7iDbJudlAg_vgPfHCl-4mrVI6SBTlvJAKHLfroIsa0jwlYpEHf"
+          "key": "europcar:bJAZTbidLVfZkPBAO7pyLii909PyQFk1SVArN_0DvUIOelXwYOHLChRx1_cxLE-L"
         }
       }
     },
@@ -1183,14 +1263,19 @@
           "key": "sixt:22cad12b-014b-464e-8bbd-d3a4214e2a7c"
         },
         "europcar": {
-          "id": "SnOdVVr3eahC6-5445x_b_YdwL1fj_-JLGVO-5N8ApXDUoxL7vqcJ3uSrSCAk-fj",
+          "id": "SMrmPsNNkG8KYnTRfrL3Si42R_uQRZxZ4MiUqI0bPHOee1uGQ4uc_OVTWXnUg0UV",
           "name": "Bursa Şehir",
-          "key": "europcar:SnOdVVr3eahC6-5445x_b_YdwL1fj_-JLGVO-5N8ApXDUoxL7vqcJ3uSrSCAk-fj"
+          "key": "europcar:SMrmPsNNkG8KYnTRfrL3Si42R_uQRZxZ4MiUqI0bPHOee1uGQ4uc_OVTWXnUg0UV"
         },
         "enterprise": {
           "slug": "bursa-nilufer-arac-kiralama",
           "name": "Bursa Nilüfer",
           "key": "enterprise:bursa-nilufer-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "7a40c11e-87b5-4c0f-8128-d983f88fc6b3",
+          "name": "Bursa",
+          "key": "ziraatfilo:7a40c11e-87b5-4c0f-8128-d983f88fc6b3"
         },
         "garenta": {
           "branchId": "c2833731-0cba-40d8-aa9a-dc8b2269f0d6",
@@ -1210,9 +1295,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "53dHPfe-xozuEd69jATSZNBjGMaB_Unp57L8E8qNy6A1yk1WJndNyfgeuUuof__w",
+          "id": "4mygrqSBkS3IFQm6e9JE7oCFWYgJfI7Kx_xTD6IsCPlq5YyDbwGLNkwXy1uSMbdp",
           "name": "Çanakkale",
-          "key": "europcar:53dHPfe-xozuEd69jATSZNBjGMaB_Unp57L8E8qNy6A1yk1WJndNyfgeuUuof__w"
+          "key": "europcar:4mygrqSBkS3IFQm6e9JE7oCFWYgJfI7Kx_xTD6IsCPlq5YyDbwGLNkwXy1uSMbdp"
         },
         "enterprise": {
           "slug": "canakkale-merkez-arac-kiralama",
@@ -1244,14 +1329,19 @@
           "key": "sixt:c173b495-2817-4c5c-ab67-4112e41bcd44"
         },
         "europcar": {
-          "id": "G8bDhzi61cZnb3UEzr73T0Z5hu84qSUdfO4rG8z1y1KfZ3WyoUu0XcibRKhv14tz",
+          "id": "otEiwmLg9_8D1H4LrnXQghgt0hc5fxMPuw3fepGGqyv5m5oWhIZ69kY4aFmVnmJH",
           "name": "Denizli Şehir",
-          "key": "europcar:G8bDhzi61cZnb3UEzr73T0Z5hu84qSUdfO4rG8z1y1KfZ3WyoUu0XcibRKhv14tz"
+          "key": "europcar:otEiwmLg9_8D1H4LrnXQghgt0hc5fxMPuw3fepGGqyv5m5oWhIZ69kY4aFmVnmJH"
         },
         "enterprise": {
           "slug": "denizli-merkez-arac-kiralama",
           "name": "Denizli Merkez",
           "key": "enterprise:denizli-merkez-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "af68fad0-40a9-482e-bfbd-6c3dfa9017a2",
+          "name": "Denizli",
+          "key": "ziraatfilo:af68fad0-40a9-482e-bfbd-6c3dfa9017a2"
         },
         "garenta": {
           "branchId": "c89e1261-284d-478c-a914-fb1e3c283bde",
@@ -1293,9 +1383,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "lPz6ND2itvMiO2nQ0Nq_S4p8o0sF8di20PkSYeyvgRVXxLK_83Ca-AjoCY6x7EyU",
+          "id": "KNUrJgMRjo6kS4-_Ngt6ARYeBg7VxK73sPY6t0Ozi3JS4q_1CuDetZn0OaLIkW2o",
           "name": "Erzincan Şehir",
-          "key": "europcar:lPz6ND2itvMiO2nQ0Nq_S4p8o0sF8di20PkSYeyvgRVXxLK_83Ca-AjoCY6x7EyU"
+          "key": "europcar:KNUrJgMRjo6kS4-_Ngt6ARYeBg7VxK73sPY6t0Ozi3JS4q_1CuDetZn0OaLIkW2o"
         },
         "enterprise": {
           "slug": "erzincan-merkez-arac-kiralama",
@@ -1349,14 +1439,19 @@
           "key": "sixt:cc97dc52-0a65-40fd-b08c-400a83c4276b"
         },
         "europcar": {
-          "id": "v7Q_4O5IK1wdw5wnB5FEmaSuD5v9EVVTnL9Z4dMi7wAbvI31fJCb2FqcFbckx52t",
+          "id": "74LLebucxiYQjlqUWBkx3B6DB8U02nvk_j8EpPnuI7YfwgCZu4706KnVWIDyxou0",
           "name": "Eskişehir Şehir",
-          "key": "europcar:v7Q_4O5IK1wdw5wnB5FEmaSuD5v9EVVTnL9Z4dMi7wAbvI31fJCb2FqcFbckx52t"
+          "key": "europcar:74LLebucxiYQjlqUWBkx3B6DB8U02nvk_j8EpPnuI7YfwgCZu4706KnVWIDyxou0"
         },
         "enterprise": {
           "slug": "eskisehir-merkez-arac-kiralama",
           "name": "Eskişehir Merkez",
           "key": "enterprise:eskisehir-merkez-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "80ed594b-517b-4900-9713-846bda40b221",
+          "name": "Eskişehir",
+          "key": "ziraatfilo:80ed594b-517b-4900-9713-846bda40b221"
         },
         "garenta": {
           "branchId": "d8fe7ab2-8459-467a-83f4-88ad6ca3f9fd",
@@ -1398,9 +1493,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "dUIrarjOlbal8xtAkhqfkBvg2ob11OhEXtPupyqTY_ztrNncD19KrFrI0ecB9I2o",
+          "id": "rokWfRjLtzadOf4cAHgI56-CZkVJOWF_SsrJadl-u4epx0b1n2muVLuvbD4nTx9-",
           "name": "Hatay Şehir",
-          "key": "europcar:dUIrarjOlbal8xtAkhqfkBvg2ob11OhEXtPupyqTY_ztrNncD19KrFrI0ecB9I2o"
+          "key": "europcar:rokWfRjLtzadOf4cAHgI56-CZkVJOWF_SsrJadl-u4epx0b1n2muVLuvbD4nTx9-"
         },
         "enterprise": {
           "slug": "iskenderun-merkez-arac-kiralama",
@@ -1432,9 +1527,9 @@
           "key": "sixt:ef3fa5c6-e05c-4f7a-bece-8b89313e2a8d"
         },
         "europcar": {
-          "id": "n78a-7bFHHEtFeupLLOPBaKJGRCPhgJJjRfG3FaJMv-75wvw7YlbkGsqsFQAV97F",
+          "id": "qQTD24k5KKUZY0rKiVuiwMBfWKL95P6IXGtOQiTwDPB9jR-uKIletzQNvKRM49t2",
           "name": "İstanbul Taksim",
-          "key": "europcar:n78a-7bFHHEtFeupLLOPBaKJGRCPhgJJjRfG3FaJMv-75wvw7YlbkGsqsFQAV97F"
+          "key": "europcar:qQTD24k5KKUZY0rKiVuiwMBfWKL95P6IXGtOQiTwDPB9jR-uKIletzQNvKRM49t2"
         },
         "enterprise": {
           "slug": "taksim-arac-kiralama",
@@ -1445,6 +1540,11 @@
           "id": "43",
           "name": "İstanbul Maltepe Şubesi (IST66)",
           "key": "hertz:43"
+        },
+        "ziraatfilo": {
+          "id": "25c8bbda-edd2-435d-9533-5c3cc9575167",
+          "name": "İstanbul Ataşehir",
+          "key": "ziraatfilo:25c8bbda-edd2-435d-9533-5c3cc9575167"
         },
         "garenta": {
           "branchId": "a3b5fe6b-e387-4dd4-8e27-73493e1f0eab",
@@ -1474,6 +1574,11 @@
           "slug": "izmir-alsancak-arac-kiralama",
           "name": "İzmir Alsancak",
           "key": "enterprise:izmir-alsancak-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "203b68ed-42ba-4694-9bfc-5340f1cb1ba9",
+          "name": "İzmir Bayraklı",
+          "key": "ziraatfilo:203b68ed-42ba-4694-9bfc-5340f1cb1ba9"
         },
         "garenta": {
           "branchId": "740e671c-4894-4613-aba9-ee8eb83bfd57",
@@ -1515,9 +1620,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "XLtpFdwA1b_EigmKwDq5rMIMC4JDX5LnyJGSGnpKnLBXB5jHIg1kooAYwDwuYmnl",
+          "id": "Z1oX3SBisZ-R26CHIrEsOA2bIIDyui30SaZAaF2PYM7wKX1x-9MAofsHkdXjv95n",
           "name": "Kars",
-          "key": "europcar:XLtpFdwA1b_EigmKwDq5rMIMC4JDX5LnyJGSGnpKnLBXB5jHIg1kooAYwDwuYmnl"
+          "key": "europcar:Z1oX3SBisZ-R26CHIrEsOA2bIIDyui30SaZAaF2PYM7wKX1x-9MAofsHkdXjv95n"
         },
         "garenta": {
           "branchId": "02ad0744-da9e-4b31-899c-b1ab6685e5bb",
@@ -1560,9 +1665,9 @@
           "key": "sixt:69bb9d19-3f37-4231-abfe-243ffb851ea8"
         },
         "europcar": {
-          "id": "KPZ1cNwAdvsJkrMt-X_SNVkRFZk8CNYaBnAdUFjRG1VzcOtiodp-AjVx11EQ91-l",
+          "id": "4kFbWptLKW-65Ue4bh3vLxTo8qeyxB_AyZvjcp-K3fkCSi3wwtpz73V7rOsaicLx",
           "name": "İzmit",
-          "key": "europcar:KPZ1cNwAdvsJkrMt-X_SNVkRFZk8CNYaBnAdUFjRG1VzcOtiodp-AjVx11EQ91-l"
+          "key": "europcar:4kFbWptLKW-65Ue4bh3vLxTo8qeyxB_AyZvjcp-K3fkCSi3wwtpz73V7rOsaicLx"
         },
         "enterprise": {
           "slug": "izmit-arac-kiralama",
@@ -1587,14 +1692,19 @@
       },
       "branches": {
         "europcar": {
-          "id": "U0Typ3SFgx4HeQTJdZ_esP8HSoVeUWZ_9AAe2wAoiKwF0YVE8vYQOG1_1pJt4TwU",
+          "id": "3CZWULF3ySzC8OoCW0_Jp9sEdvQ1RNtOXuGpMq8jiH9eQK4WlGBiBSip5-x_c_x-",
           "name": "Konya Şehir",
-          "key": "europcar:U0Typ3SFgx4HeQTJdZ_esP8HSoVeUWZ_9AAe2wAoiKwF0YVE8vYQOG1_1pJt4TwU"
+          "key": "europcar:3CZWULF3ySzC8OoCW0_Jp9sEdvQ1RNtOXuGpMq8jiH9eQK4WlGBiBSip5-x_c_x-"
         },
         "enterprise": {
           "slug": "konya-merkez-arac-kiralama",
           "name": "Konya Kentplaza AVM",
           "key": "enterprise:konya-merkez-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "160dab56-cb22-4616-be07-cac9ae381133",
+          "name": "Konya",
+          "key": "ziraatfilo:160dab56-cb22-4616-be07-cac9ae381133"
         },
         "garenta": {
           "branchId": "fc6a5c4f-25d0-4ac3-8b80-ec8ff40ee0b9",
@@ -1621,9 +1731,9 @@
           "key": "sixt:3670277b-156e-4787-93d9-e7ea238b55d5"
         },
         "europcar": {
-          "id": "WoOnwiJeu9xSKXsyY5dZA2yMQxWoOV3hfyl-TwhSp7jhvYeSRvBVue-KV2DmYpPO",
+          "id": "uDmbK_2lnAlc3x0GVSWZ_EHNgfycz6NffbRsjWOjQBy4rNqeBQkVBBEHPHndtTaO",
           "name": "Malatya Şehir",
-          "key": "europcar:WoOnwiJeu9xSKXsyY5dZA2yMQxWoOV3hfyl-TwhSp7jhvYeSRvBVue-KV2DmYpPO"
+          "key": "europcar:uDmbK_2lnAlc3x0GVSWZ_EHNgfycz6NffbRsjWOjQBy4rNqeBQkVBBEHPHndtTaO"
         },
         "enterprise": {
           "slug": "malatya-park-avm-arac-kiralama",
@@ -1677,9 +1787,9 @@
           "key": "sixt:bacc75b8-1b2a-42d7-9055-5379edbeec53"
         },
         "europcar": {
-          "id": "u_9Q7EUfmuGz8zPumugkVk4XJ6cuOG3JiGBgheuLAgCpWvPeiSEXxewpSDndtZd2",
+          "id": "Unl_DsfXJBvY3MAc1hasb8224XMZItF_GkI4wE3IzFg0DmwjOgBlWKkh0BEVRimn",
           "name": "Mersin Şehir",
-          "key": "europcar:u_9Q7EUfmuGz8zPumugkVk4XJ6cuOG3JiGBgheuLAgCpWvPeiSEXxewpSDndtZd2"
+          "key": "europcar:Unl_DsfXJBvY3MAc1hasb8224XMZItF_GkI4wE3IzFg0DmwjOgBlWKkh0BEVRimn"
         },
         "enterprise": {
           "slug": "mersin-sehir-arac-kiralama",
@@ -1704,14 +1814,19 @@
       },
       "branches": {
         "europcar": {
-          "id": "OuGjKZ6_q9xuRzzVYszGgO9VLPm1b-gflut0kPY7I2699dnL-JLYHQxKhRQRMoBf",
+          "id": "7zSiCqKab7bZ5y6DlkFkjNDZ5Aih25ej769SBKrB-beciPT9el4FMDIx8nQLnazk",
           "name": "Dalaman",
-          "key": "europcar:OuGjKZ6_q9xuRzzVYszGgO9VLPm1b-gflut0kPY7I2699dnL-JLYHQxKhRQRMoBf"
+          "key": "europcar:7zSiCqKab7bZ5y6DlkFkjNDZ5Aih25ej769SBKrB-beciPT9el4FMDIx8nQLnazk"
         },
         "enterprise": {
           "slug": "bodrum-merkez-arac-kiralama",
           "name": "Muğla Bodrum Şehir Merkezi",
           "key": "enterprise:bodrum-merkez-arac-kiralama"
+        },
+        "ziraatfilo": {
+          "id": "b240aac7-94b8-47d7-8a1e-98b3b79ef8f8",
+          "name": "Muğla Fethiye",
+          "key": "ziraatfilo:b240aac7-94b8-47d7-8a1e-98b3b79ef8f8"
         },
         "garenta": {
           "branchId": "f9c906e8-3e75-44ba-9134-23ddd8e66dbd",
@@ -1731,9 +1846,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "4tPoWhzlYv0x-8WTRJ8PX8oPpWWJUy_1BGcrUUcOGrmW0ww6yhQpS5R8zNlAdkr7",
+          "id": "M2AQMtxHbFnsOHMWUWObugChsGcNQtx8FKW3CSRZBDYQHA_q64e7V4p01S0pra8u",
           "name": "Muş",
-          "key": "europcar:4tPoWhzlYv0x-8WTRJ8PX8oPpWWJUy_1BGcrUUcOGrmW0ww6yhQpS5R8zNlAdkr7"
+          "key": "europcar:M2AQMtxHbFnsOHMWUWObugChsGcNQtx8FKW3CSRZBDYQHA_q64e7V4p01S0pra8u"
         },
         "garenta": {
           "branchId": "bdddf25f-a5a0-425f-a9c3-ab7231d3bbdb",
@@ -1753,9 +1868,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "vqT5PN5sN9v294Tq4FVYCWYFbXOdrzZ35Yox6QQAFrUPqE7VUqcVDN0XreTo250Q",
+          "id": "l3efenu-vEPt2IuoR_KVkT1khjB3gOT0NMWLE6F3mbFTWtm5XXRXgex02aS_4QEy",
           "name": "Nevşehir Ürgüp",
-          "key": "europcar:vqT5PN5sN9v294Tq4FVYCWYFbXOdrzZ35Yox6QQAFrUPqE7VUqcVDN0XreTo250Q"
+          "key": "europcar:l3efenu-vEPt2IuoR_KVkT1khjB3gOT0NMWLE6F3mbFTWtm5XXRXgex02aS_4QEy"
         },
         "enterprise": {
           "slug": "urgup-arac-kiralama",
@@ -1826,9 +1941,9 @@
           "key": "sixt:3b90a04e-e8d9-4423-b143-50c772b71c7e"
         },
         "europcar": {
-          "id": "WEA64nAypwXCus3MPDfcYD6sMj8FRhVkaQdcmqU2V7IyOCeaArtxDI657p0sLpSR",
+          "id": "cdA_LacXKIEEYloefeZ3fCrrDjPeUm-eEcFDJryqxkz5nWjyOKmuXMca66Wkh2Sg",
           "name": "Samsun Şehir",
-          "key": "europcar:WEA64nAypwXCus3MPDfcYD6sMj8FRhVkaQdcmqU2V7IyOCeaArtxDI657p0sLpSR"
+          "key": "europcar:cdA_LacXKIEEYloefeZ3fCrrDjPeUm-eEcFDJryqxkz5nWjyOKmuXMca66Wkh2Sg"
         },
         "enterprise": {
           "slug": "samsun-atakum-arac-kiralama",
@@ -1847,9 +1962,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "okviJINjzn2Ik_6r1PTk5BD0CCJY6Hd5nLpRq_nYFk2-4OsSd3EdVT9KkPhL_zsd",
+          "id": "aPD8iS2-_QlNRIWSLu8SUN-zVeuo425ah_VH4bOq34Db9yRbnoVTU_PAdr2cU5K2",
           "name": "Sivas Şehir",
-          "key": "europcar:okviJINjzn2Ik_6r1PTk5BD0CCJY6Hd5nLpRq_nYFk2-4OsSd3EdVT9KkPhL_zsd"
+          "key": "europcar:aPD8iS2-_QlNRIWSLu8SUN-zVeuo425ah_VH4bOq34Db9yRbnoVTU_PAdr2cU5K2"
         },
         "enterprise": {
           "slug": "sivas-gar-arac-kiralama",
@@ -1868,9 +1983,9 @@
       },
       "branches": {
         "europcar": {
-          "id": "dKlvgJCDwtPSAeJPU3p7h8ihECKdSv41mwbYRFHoNkSq90pxu4vJmXuycxiXOXX9",
+          "id": "xFU6v91E-uheAkIkuvuPhQxTrrc1tBSGPK4TN-nR79bsAoouQqqkaPPju1zbGJet",
           "name": "Şanlıurfa Şehir",
-          "key": "europcar:dKlvgJCDwtPSAeJPU3p7h8ihECKdSv41mwbYRFHoNkSq90pxu4vJmXuycxiXOXX9"
+          "key": "europcar:xFU6v91E-uheAkIkuvuPhQxTrrc1tBSGPK4TN-nR79bsAoouQqqkaPPju1zbGJet"
         },
         "garenta": {
           "branchId": "b6d32183-18f2-478c-b500-e1e7ab490c25",
@@ -1962,6 +2077,17 @@
   ],
   "branches": [
     {
+      "key": "ziraatfilo:d5e41686-f5f7-427e-93e0-71ed65545a2f",
+      "firm": "ziraatfilo",
+      "name": "Adana",
+      "province": "Adana",
+      "airport": null,
+      "ref": {
+        "id": "d5e41686-f5f7-427e-93e0-71ed65545a2f",
+        "name": "Adana"
+      }
+    },
+    {
       "key": "garenta:5060e9bc-7808-433d-4df4-08dd394b463d",
       "firm": "garenta",
       "name": "Adana Esas 01 Burda Avm",
@@ -1998,13 +2124,13 @@
       }
     },
     {
-      "key": "europcar:cttq2yDbzsFV_fS4yg1G62CDz6TsQG3XXprfFpXbBR5HHQgwutO11jgR1pjLV_VZ",
+      "key": "europcar:Ua9DYZu8Wq8JtRCGViSekoajw5EpcovqoC7Nap6qqsvnKeBC5T_lvZORkEj-QcOG",
       "firm": "europcar",
       "name": "Adana Şehir",
       "province": "Adana",
       "airport": null,
       "ref": {
-        "id": "cttq2yDbzsFV_fS4yg1G62CDz6TsQG3XXprfFpXbBR5HHQgwutO11jgR1pjLV_VZ",
+        "id": "Ua9DYZu8Wq8JtRCGViSekoajw5EpcovqoC7Nap6qqsvnKeBC5T_lvZORkEj-QcOG",
         "name": "Adana Şehir"
       }
     },
@@ -2139,6 +2265,28 @@
       }
     },
     {
+      "key": "ziraatfilo:2ff633de-22b6-4b9b-8387-28f62fa98aa9",
+      "firm": "ziraatfilo",
+      "name": "Ankara Batıkent",
+      "province": "Ankara",
+      "airport": null,
+      "ref": {
+        "id": "2ff633de-22b6-4b9b-8387-28f62fa98aa9",
+        "name": "Ankara Batıkent"
+      }
+    },
+    {
+      "key": "ziraatfilo:1847c73b-4963-4d08-b0a4-2257ab839272",
+      "firm": "ziraatfilo",
+      "name": "Ankara Çankaya (Next Level AVM)",
+      "province": "Ankara",
+      "airport": null,
+      "ref": {
+        "id": "1847c73b-4963-4d08-b0a4-2257ab839272",
+        "name": "Ankara Çankaya (Next Level AVM)"
+      }
+    },
+    {
       "key": "enterprise:eryaman-arac-kiralama",
       "firm": "enterprise",
       "name": "Ankara Eryaman",
@@ -2150,13 +2298,24 @@
       }
     },
     {
-      "key": "europcar:oepO21T5VC7EW8u52j4U4zzMET0aE-R-D9fZwRCqqyUM5tvsQ6iUCwWEHzmWNjy4",
+      "key": "ziraatfilo:1bfc24a4-1156-4f7d-aa22-c76584b83082",
+      "firm": "ziraatfilo",
+      "name": "Ankara Esenboğa Havaalanı (ESB)",
+      "province": "Ankara",
+      "airport": "ESB",
+      "ref": {
+        "id": "1bfc24a4-1156-4f7d-aa22-c76584b83082",
+        "name": "Ankara Esenboğa Havaalanı (ESB)"
+      }
+    },
+    {
+      "key": "europcar:b13Yvidmm0sHLGHhga3PlY11iSn5vB9N0uu_1hxT0MhAVGHHK2fy_E6BXReHaP6S",
       "firm": "europcar",
       "name": "Ankara Esenboğa Havalimanı",
       "province": "Ankara",
       "airport": "ESB",
       "ref": {
-        "id": "oepO21T5VC7EW8u52j4U4zzMET0aE-R-D9fZwRCqqyUM5tvsQ6iUCwWEHzmWNjy4",
+        "id": "b13Yvidmm0sHLGHhga3PlY11iSn5vB9N0uu_1hxT0MhAVGHHK2fy_E6BXReHaP6S",
         "name": "Ankara Esenboğa Havalimanı"
       }
     },
@@ -2298,13 +2457,13 @@
       }
     },
     {
-      "key": "europcar:3muvVkWuPXlaFV_1hCtkVLBPUhZRTVnsgUGA15BLu59UAYrpCKrWrF0Q4qVFQbxd",
+      "key": "europcar:WbJMf2WXjpuGyUl3NwA4RzLgAenCbdXwaNGsJm6edqxGUgDq9umXGPZUfYBaMhMj",
       "firm": "europcar",
       "name": "Ankara Tren Garı",
       "province": "Ankara",
       "airport": null,
       "ref": {
-        "id": "3muvVkWuPXlaFV_1hCtkVLBPUhZRTVnsgUGA15BLu59UAYrpCKrWrF0Q4qVFQbxd",
+        "id": "WbJMf2WXjpuGyUl3NwA4RzLgAenCbdXwaNGsJm6edqxGUgDq9umXGPZUfYBaMhMj",
         "name": "Ankara Tren Garı"
       }
     },
@@ -2354,6 +2513,17 @@
       }
     },
     {
+      "key": "ziraatfilo:911e7e8a-e384-4f4f-bc2f-6040b38e1ad2",
+      "firm": "ziraatfilo",
+      "name": "Ankara YHT Garı",
+      "province": "Ankara",
+      "airport": null,
+      "ref": {
+        "id": "911e7e8a-e384-4f4f-bc2f-6040b38e1ad2",
+        "name": "Ankara YHT Garı"
+      }
+    },
+    {
       "key": "enterprise:alanya-gazipasa-arac-kiralama",
       "firm": "enterprise",
       "name": "Alanya Gazipaşa Havalimanı",
@@ -2365,13 +2535,13 @@
       }
     },
     {
-      "key": "europcar:dWNGJxdhMUObwqFWU_FjgmYINJiv4rcPCEUyeA3Kh7Hr7OHGKooF9_eHU2zOJGVm",
+      "key": "europcar:vOVcmMBThh3UjYoLMcHV96qJpe7DURcI-Og93eUwINmLjsf-BtuK2EZkcNWj5avq",
       "firm": "europcar",
       "name": "Alanya Gazipaşa Havalimanı",
       "province": "Antalya",
       "airport": "GZP",
       "ref": {
-        "id": "dWNGJxdhMUObwqFWU_FjgmYINJiv4rcPCEUyeA3Kh7Hr7OHGKooF9_eHU2zOJGVm",
+        "id": "vOVcmMBThh3UjYoLMcHV96qJpe7DURcI-Og93eUwINmLjsf-BtuK2EZkcNWj5avq",
         "name": "Alanya Gazipaşa Havalimanı"
       }
     },
@@ -2399,13 +2569,13 @@
       }
     },
     {
-      "key": "europcar:sQ_tTtCwBQziRT_IW6yHAxfUourZ202PsXHN4wIaoz0vZm1-QOQlOXmhkofFD4Uc",
+      "key": "europcar:QQfYzW9pD1_AhWIGbsqXUj9Tsl-HWoE2wkyGdZrLuAugqyQ_c8RPl35x3vjWW9NR",
       "firm": "europcar",
       "name": "Antalya Alanya",
       "province": "Antalya",
       "airport": null,
       "ref": {
-        "id": "sQ_tTtCwBQziRT_IW6yHAxfUourZ202PsXHN4wIaoz0vZm1-QOQlOXmhkofFD4Uc",
+        "id": "QQfYzW9pD1_AhWIGbsqXUj9Tsl-HWoE2wkyGdZrLuAugqyQ_c8RPl35x3vjWW9NR",
         "name": "Antalya Alanya"
       }
     },
@@ -2418,6 +2588,17 @@
       "ref": {
         "slug": "antalya-havaalani-dis-hatlar-arac-kiralama",
         "name": "Antalya Dış Hatlar (AYT)"
+      }
+    },
+    {
+      "key": "ziraatfilo:5ca31558-a3f1-411b-9eff-3ffaea12078e",
+      "firm": "ziraatfilo",
+      "name": "Antalya Havalimanı (AYT)",
+      "province": "Antalya",
+      "airport": "AYT",
+      "ref": {
+        "id": "5ca31558-a3f1-411b-9eff-3ffaea12078e",
+        "name": "Antalya Havalimanı (AYT)"
       }
     },
     {
@@ -2434,35 +2615,35 @@
       }
     },
     {
-      "key": "europcar:N8zPQqZtUe-0PjclHRFa7H0kgk-OrU7MkcBmSKy5OZU_wAI5R2stSGPp4WIPz2ml",
+      "key": "europcar:QBGDEH79AVCakkHORGvvH78o9sWg5RpU4KYVqvXciEz4cEUaY-xlVO4rIfFhR11o",
       "firm": "europcar",
       "name": "Antalya Havalimanı Dış Hatlar T1",
       "province": "Antalya",
       "airport": "AYT",
       "ref": {
-        "id": "N8zPQqZtUe-0PjclHRFa7H0kgk-OrU7MkcBmSKy5OZU_wAI5R2stSGPp4WIPz2ml",
+        "id": "QBGDEH79AVCakkHORGvvH78o9sWg5RpU4KYVqvXciEz4cEUaY-xlVO4rIfFhR11o",
         "name": "Antalya Havalimanı Dış Hatlar T1"
       }
     },
     {
-      "key": "europcar:_5Si7ZspuQHwdCPj2qegb5o5ado5GwpAiXjkFIgYq7ocW_jVX9FD6P1VghKZlKd0",
+      "key": "europcar:sj5_eq7M7Zz7I5SMnIaD8xAxfe1UKAE4ldX-BP7LduySPGSw3e26SApGV5cCzLOS",
       "firm": "europcar",
       "name": "Antalya Havalimanı Dış Hatlar T2",
       "province": "Antalya",
       "airport": "AYT",
       "ref": {
-        "id": "_5Si7ZspuQHwdCPj2qegb5o5ado5GwpAiXjkFIgYq7ocW_jVX9FD6P1VghKZlKd0",
+        "id": "sj5_eq7M7Zz7I5SMnIaD8xAxfe1UKAE4ldX-BP7LduySPGSw3e26SApGV5cCzLOS",
         "name": "Antalya Havalimanı Dış Hatlar T2"
       }
     },
     {
-      "key": "europcar:3hi--o1dFKc16l9-mf3b7NFsi9oXeHQttqA_3I90gkC8PhxsO5B5Ce5iZ8Bg_tDW",
+      "key": "europcar:pOSd68g48wXLmmz7VeCl3a1L9fYjV114ELfZkl4wS8CUD2tLbWc8RGNBsAXOifkz",
       "firm": "europcar",
       "name": "Antalya Havalimanı İç Hatlar",
       "province": "Antalya",
       "airport": "AYT",
       "ref": {
-        "id": "3hi--o1dFKc16l9-mf3b7NFsi9oXeHQttqA_3I90gkC8PhxsO5B5Ce5iZ8Bg_tDW",
+        "id": "pOSd68g48wXLmmz7VeCl3a1L9fYjV114ELfZkl4wS8CUD2tLbWc8RGNBsAXOifkz",
         "name": "Antalya Havalimanı İç Hatlar"
       }
     },
@@ -2502,13 +2683,13 @@
       }
     },
     {
-      "key": "europcar:PVSwl4ByjuzqbG406kL00-2C3AeHQ4tCzebJ4QWfUD79OHgUBUCOcPs8KpYObLUb",
+      "key": "europcar:D5UhCqgidblhFSzEz-lR6M2POEZBr2Ao1_y5qNt9s-D5LvT9qKE6yy20WBhI6Bmc",
       "firm": "europcar",
       "name": "Antalya Kemer",
       "province": "Antalya",
       "airport": null,
       "ref": {
-        "id": "PVSwl4ByjuzqbG406kL00-2C3AeHQ4tCzebJ4QWfUD79OHgUBUCOcPs8KpYObLUb",
+        "id": "D5UhCqgidblhFSzEz-lR6M2POEZBr2Ao1_y5qNt9s-D5LvT9qKE6yy20WBhI6Bmc",
         "name": "Antalya Kemer"
       }
     },
@@ -2546,13 +2727,13 @@
       }
     },
     {
-      "key": "europcar:R9xGWmPKCyOHW5wdcWxRLuX2KAFxj8oNgoH8pFq8PMeM-x6o5ZT32d2B-2hq2wTk",
+      "key": "europcar:sAW7IlK7OueWwNXdiuLu4rB_jfLIHQ-aQdvowzmMpIUy0t5pYdPL5xEYSsbG1UIB",
       "firm": "europcar",
       "name": "Antalya Lara - Kundu",
       "province": "Antalya",
       "airport": null,
       "ref": {
-        "id": "R9xGWmPKCyOHW5wdcWxRLuX2KAFxj8oNgoH8pFq8PMeM-x6o5ZT32d2B-2hq2wTk",
+        "id": "sAW7IlK7OueWwNXdiuLu4rB_jfLIHQ-aQdvowzmMpIUy0t5pYdPL5xEYSsbG1UIB",
         "name": "Antalya Lara - Kundu"
       }
     },
@@ -2568,13 +2749,13 @@
       }
     },
     {
-      "key": "europcar:3BAl5vFJKETjCnZ8kr_uK4WRqynKiVO1UohCnBzVCE7SlETXZYX0hHCURgn1g158",
+      "key": "europcar:TC4Cvl8jOJ0rlTvONz-VKwLS0oksDtJRCuIKv8qjaD4gSmOilw9cJv2vqo31pwu1",
       "firm": "europcar",
       "name": "Aydın Didim",
       "province": "Aydın",
       "airport": null,
       "ref": {
-        "id": "3BAl5vFJKETjCnZ8kr_uK4WRqynKiVO1UohCnBzVCE7SlETXZYX0hHCURgn1g158",
+        "id": "TC4Cvl8jOJ0rlTvONz-VKwLS0oksDtJRCuIKv8qjaD4gSmOilw9cJv2vqo31pwu1",
         "name": "Aydın Didim"
       }
     },
@@ -2602,13 +2783,13 @@
       }
     },
     {
-      "key": "europcar:2UGAtKx1YJbF2IY_dUIQwmRBALXZm7RIaGgL2WeDFcEeZ2iZqVw9AHQCTgXaI-wl",
+      "key": "europcar:UdDJBMamZFMv4NsA3A1hXAbtveQsZH5G1zPhvHaHzld_Lp-xIX-HyU4J7dz5Qk4F",
       "firm": "europcar",
       "name": "Aydın Kuşadası",
       "province": "Aydın",
       "airport": null,
       "ref": {
-        "id": "2UGAtKx1YJbF2IY_dUIQwmRBALXZm7RIaGgL2WeDFcEeZ2iZqVw9AHQCTgXaI-wl",
+        "id": "UdDJBMamZFMv4NsA3A1hXAbtveQsZH5G1zPhvHaHzld_Lp-xIX-HyU4J7dz5Qk4F",
         "name": "Aydın Kuşadası"
       }
     },
@@ -2707,13 +2888,13 @@
       }
     },
     {
-      "key": "europcar:LnnTbXlTdJ3ZQaJXCRdHYmx9U1Ijgm8pLKdcIhSBjaKUX_57f9ID3XExLy5SIqYj",
+      "key": "europcar:3D-D2rGmWzQQqc0m47zUpVNHWhNTK2fmHZdJp8UHYt6t6UUTRx_H8QdHMrmGJZ2Y",
       "firm": "europcar",
       "name": "Balıkesir Edremit Koca Seyit Havalimanı",
       "province": "Balıkesir",
       "airport": "EDO",
       "ref": {
-        "id": "LnnTbXlTdJ3ZQaJXCRdHYmx9U1Ijgm8pLKdcIhSBjaKUX_57f9ID3XExLy5SIqYj",
+        "id": "3D-D2rGmWzQQqc0m47zUpVNHWhNTK2fmHZdJp8UHYt6t6UUTRx_H8QdHMrmGJZ2Y",
         "name": "Balıkesir Edremit Koca Seyit Havalimanı"
       }
     },
@@ -2742,13 +2923,13 @@
       }
     },
     {
-      "key": "europcar:glohCWJHUUba4goc8cx1iRVOZHyuF6oeI1UhafowZSrxJ4-XhtsMZiIPx50MDnQY",
+      "key": "europcar:030fTUBNizmu7ezlOGvpWHpx4bLwSsTlE5ApcjWXquHIl8JT8qQVBFb_ee7zPkvP",
       "firm": "europcar",
       "name": "Batman Havalimanı",
       "province": "Batman",
       "airport": "BAL",
       "ref": {
-        "id": "glohCWJHUUba4goc8cx1iRVOZHyuF6oeI1UhafowZSrxJ4-XhtsMZiIPx50MDnQY",
+        "id": "030fTUBNizmu7ezlOGvpWHpx4bLwSsTlE5ApcjWXquHIl8JT8qQVBFb_ee7zPkvP",
         "name": "Batman Havalimanı"
       }
     },
@@ -2765,24 +2946,24 @@
       }
     },
     {
-      "key": "europcar:9ibLfqZRpLtqhYOP8_tJsaiW54TuR6paXyvwXzQXXhUHr2tkWmTpHKHJCYK6TYdi",
+      "key": "europcar:in0mgXbHxVQ5k4UYYQjaceuBYkgcAnwFfUyH83ntETQlyuiSK_ugqKe2io-javOT",
       "firm": "europcar",
       "name": "Bingöl Havalimanı",
       "province": "Bingöl",
       "airport": "BGG",
       "ref": {
-        "id": "9ibLfqZRpLtqhYOP8_tJsaiW54TuR6paXyvwXzQXXhUHr2tkWmTpHKHJCYK6TYdi",
+        "id": "in0mgXbHxVQ5k4UYYQjaceuBYkgcAnwFfUyH83ntETQlyuiSK_ugqKe2io-javOT",
         "name": "Bingöl Havalimanı"
       }
     },
     {
-      "key": "europcar:g6und6mS6kGBbn7iDbJudlAg_vgPfHCl-4mrVI6SBTlvJAKHLfroIsa0jwlYpEHf",
+      "key": "europcar:bJAZTbidLVfZkPBAO7pyLii909PyQFk1SVArN_0DvUIOelXwYOHLChRx1_cxLE-L",
       "firm": "europcar",
       "name": "Bingöl Şehir",
       "province": "Bingöl",
       "airport": null,
       "ref": {
-        "id": "g6und6mS6kGBbn7iDbJudlAg_vgPfHCl-4mrVI6SBTlvJAKHLfroIsa0jwlYpEHf",
+        "id": "bJAZTbidLVfZkPBAO7pyLii909PyQFk1SVArN_0DvUIOelXwYOHLChRx1_cxLE-L",
         "name": "Bingöl Şehir"
       }
     },
@@ -2797,6 +2978,17 @@
         "code": "BUR43",
         "name": "Bursa",
         "country": "Türkiye"
+      }
+    },
+    {
+      "key": "ziraatfilo:7a40c11e-87b5-4c0f-8128-d983f88fc6b3",
+      "firm": "ziraatfilo",
+      "name": "Bursa",
+      "province": "Bursa",
+      "airport": null,
+      "ref": {
+        "id": "7a40c11e-87b5-4c0f-8128-d983f88fc6b3",
+        "name": "Bursa"
       }
     },
     {
@@ -2869,24 +3061,24 @@
       }
     },
     {
-      "key": "europcar:SnOdVVr3eahC6-5445x_b_YdwL1fj_-JLGVO-5N8ApXDUoxL7vqcJ3uSrSCAk-fj",
+      "key": "europcar:SMrmPsNNkG8KYnTRfrL3Si42R_uQRZxZ4MiUqI0bPHOee1uGQ4uc_OVTWXnUg0UV",
       "firm": "europcar",
       "name": "Bursa Şehir",
       "province": "Bursa",
       "airport": null,
       "ref": {
-        "id": "SnOdVVr3eahC6-5445x_b_YdwL1fj_-JLGVO-5N8ApXDUoxL7vqcJ3uSrSCAk-fj",
+        "id": "SMrmPsNNkG8KYnTRfrL3Si42R_uQRZxZ4MiUqI0bPHOee1uGQ4uc_OVTWXnUg0UV",
         "name": "Bursa Şehir"
       }
     },
     {
-      "key": "europcar:53dHPfe-xozuEd69jATSZNBjGMaB_Unp57L8E8qNy6A1yk1WJndNyfgeuUuof__w",
+      "key": "europcar:4mygrqSBkS3IFQm6e9JE7oCFWYgJfI7Kx_xTD6IsCPlq5YyDbwGLNkwXy1uSMbdp",
       "firm": "europcar",
       "name": "Çanakkale",
       "province": "Çanakkale",
       "airport": null,
       "ref": {
-        "id": "53dHPfe-xozuEd69jATSZNBjGMaB_Unp57L8E8qNy6A1yk1WJndNyfgeuUuof__w",
+        "id": "4mygrqSBkS3IFQm6e9JE7oCFWYgJfI7Kx_xTD6IsCPlq5YyDbwGLNkwXy1uSMbdp",
         "name": "Çanakkale"
       }
     },
@@ -2902,13 +3094,13 @@
       }
     },
     {
-      "key": "europcar:MyGfIrgFET982TApwq8gWj5KKlXOXueRlUXoxIzKP5ai1CQlU96qxzrSUl0v4slw",
+      "key": "europcar:NC7OfQ1i8N817ScXvsYNF3WVU79MQqrgl9RvNHttcv-E2iHp7iSCkqUr01uQO25r",
       "firm": "europcar",
       "name": "Çanakkale Havalimani",
       "province": "Çanakkale",
       "airport": "CKZ",
       "ref": {
-        "id": "MyGfIrgFET982TApwq8gWj5KKlXOXueRlUXoxIzKP5ai1CQlU96qxzrSUl0v4slw",
+        "id": "NC7OfQ1i8N817ScXvsYNF3WVU79MQqrgl9RvNHttcv-E2iHp7iSCkqUr01uQO25r",
         "name": "Çanakkale Havalimani"
       }
     },
@@ -2948,13 +3140,24 @@
       }
     },
     {
-      "key": "europcar:6jOtlG-9vGb0-KKnWfPWnYIMk4j_gdTZcS1Thg0wmh-y1QZjcDFuPcdDWkRTPtBp",
+      "key": "ziraatfilo:af68fad0-40a9-482e-bfbd-6c3dfa9017a2",
+      "firm": "ziraatfilo",
+      "name": "Denizli",
+      "province": "Denizli",
+      "airport": null,
+      "ref": {
+        "id": "af68fad0-40a9-482e-bfbd-6c3dfa9017a2",
+        "name": "Denizli"
+      }
+    },
+    {
+      "key": "europcar:ujnHW7laMGrhsdiPa942Ovuu4Qs-o3ZrM517nMth_XTUtizIVwHa4j4PlmQoeMY6",
       "firm": "europcar",
       "name": "Denizli Çardak Havalimanı",
       "province": "Denizli",
       "airport": "DNZ",
       "ref": {
-        "id": "6jOtlG-9vGb0-KKnWfPWnYIMk4j_gdTZcS1Thg0wmh-y1QZjcDFuPcdDWkRTPtBp",
+        "id": "ujnHW7laMGrhsdiPa942Ovuu4Qs-o3ZrM517nMth_XTUtizIVwHa4j4PlmQoeMY6",
         "name": "Denizli Çardak Havalimanı"
       }
     },
@@ -2994,13 +3197,13 @@
       }
     },
     {
-      "key": "europcar:G8bDhzi61cZnb3UEzr73T0Z5hu84qSUdfO4rG8z1y1KfZ3WyoUu0XcibRKhv14tz",
+      "key": "europcar:otEiwmLg9_8D1H4LrnXQghgt0hc5fxMPuw3fepGGqyv5m5oWhIZ69kY4aFmVnmJH",
       "firm": "europcar",
       "name": "Denizli Şehir",
       "province": "Denizli",
       "airport": null,
       "ref": {
-        "id": "G8bDhzi61cZnb3UEzr73T0Z5hu84qSUdfO4rG8z1y1KfZ3WyoUu0XcibRKhv14tz",
+        "id": "otEiwmLg9_8D1H4LrnXQghgt0hc5fxMPuw3fepGGqyv5m5oWhIZ69kY4aFmVnmJH",
         "name": "Denizli Şehir"
       }
     },
@@ -3017,13 +3220,13 @@
       }
     },
     {
-      "key": "europcar:dtPrt4CQtmADAfavhcjqNVY58LHFWpyNoNL_tiiyk8jFqTATRZp5tmhDvPiBIzxg",
+      "key": "europcar:N3V5ycKD83u3ro1Z7pNnT-R65ncpEcfzKwuMCIZiyWd4fZpVOahhRcmGkFPfURLf",
       "firm": "europcar",
       "name": "Diyarbakır Havalimanı",
       "province": "Diyarbakır",
       "airport": "DIY",
       "ref": {
-        "id": "dtPrt4CQtmADAfavhcjqNVY58LHFWpyNoNL_tiiyk8jFqTATRZp5tmhDvPiBIzxg",
+        "id": "N3V5ycKD83u3ro1Z7pNnT-R65ncpEcfzKwuMCIZiyWd4fZpVOahhRcmGkFPfURLf",
         "name": "Diyarbakır Havalimanı"
       }
     },
@@ -3050,6 +3253,17 @@
         "code": "DYB71",
         "name": "Diyarbakır Havalimanı",
         "country": "Türkiye"
+      }
+    },
+    {
+      "key": "ziraatfilo:fed37a5e-7576-4135-9a9d-f8acff32fd2a",
+      "firm": "ziraatfilo",
+      "name": "Diyarbakır Havalimanı",
+      "province": "Diyarbakır",
+      "airport": "DIY",
+      "ref": {
+        "id": "fed37a5e-7576-4135-9a9d-f8acff32fd2a",
+        "name": "Diyarbakır Havalimanı"
       }
     },
     {
@@ -3088,13 +3302,13 @@
       }
     },
     {
-      "key": "europcar:G77sCOXLrUp2ll21uCitdKRY7OgSIYU8Gk7OVW4ZALoFt7DUFPftd2i7gmX5PIXw",
+      "key": "europcar:APJOWe4nfAVlGfmZ0385T0UdVb-O0bi-ywe-olK0N0qD3eImAuoMhBfKZhl1Er2f",
       "firm": "europcar",
       "name": "Elazığ Havalimanı",
       "province": "Elazığ",
       "airport": "EZS",
       "ref": {
-        "id": "G77sCOXLrUp2ll21uCitdKRY7OgSIYU8Gk7OVW4ZALoFt7DUFPftd2i7gmX5PIXw",
+        "id": "APJOWe4nfAVlGfmZ0385T0UdVb-O0bi-ywe-olK0N0qD3eImAuoMhBfKZhl1Er2f",
         "name": "Elazığ Havalimanı"
       }
     },
@@ -3122,13 +3336,13 @@
       }
     },
     {
-      "key": "europcar:3kxCc7iDPjFSWt3HWmKcZpbTHJ_IZtW6WRuKKfIpstZJis0F-x2HTuPt3l9PEeo9",
+      "key": "europcar:GReQyVaDF8yhGxYeZ85NGCjRpXXmcT1zY3D-nLjiJAXuktxb_OQ8zgjfQ2IrASPa",
       "firm": "europcar",
       "name": "Erzincan Havalimanı",
       "province": "Erzincan",
       "airport": "ERC",
       "ref": {
-        "id": "3kxCc7iDPjFSWt3HWmKcZpbTHJ_IZtW6WRuKKfIpstZJis0F-x2HTuPt3l9PEeo9",
+        "id": "GReQyVaDF8yhGxYeZ85NGCjRpXXmcT1zY3D-nLjiJAXuktxb_OQ8zgjfQ2IrASPa",
         "name": "Erzincan Havalimanı"
       }
     },
@@ -3167,13 +3381,13 @@
       }
     },
     {
-      "key": "europcar:lPz6ND2itvMiO2nQ0Nq_S4p8o0sF8di20PkSYeyvgRVXxLK_83Ca-AjoCY6x7EyU",
+      "key": "europcar:KNUrJgMRjo6kS4-_Ngt6ARYeBg7VxK73sPY6t0Ozi3JS4q_1CuDetZn0OaLIkW2o",
       "firm": "europcar",
       "name": "Erzincan Şehir",
       "province": "Erzincan",
       "airport": null,
       "ref": {
-        "id": "lPz6ND2itvMiO2nQ0Nq_S4p8o0sF8di20PkSYeyvgRVXxLK_83Ca-AjoCY6x7EyU",
+        "id": "KNUrJgMRjo6kS4-_Ngt6ARYeBg7VxK73sPY6t0Ozi3JS4q_1CuDetZn0OaLIkW2o",
         "name": "Erzincan Şehir"
       }
     },
@@ -3190,13 +3404,13 @@
       }
     },
     {
-      "key": "europcar:wXhsiBcqtAh1E2Bqy4adEyhQyNruqlnofT0mLojxaTHbxYsd9Vk1TfAack8oSi1X",
+      "key": "europcar:loPLJbUHlOju6o8J3IUrr_NahQSezUJ30Ydf5B6HbU-G-AjwUiuQhg3u6DGmb6EI",
       "firm": "europcar",
       "name": "Erzurum Havalimanı",
       "province": "Erzurum",
       "airport": "ERZ",
       "ref": {
-        "id": "wXhsiBcqtAh1E2Bqy4adEyhQyNruqlnofT0mLojxaTHbxYsd9Vk1TfAack8oSi1X",
+        "id": "loPLJbUHlOju6o8J3IUrr_NahQSezUJ30Ydf5B6HbU-G-AjwUiuQhg3u6DGmb6EI",
         "name": "Erzurum Havalimanı"
       }
     },
@@ -3283,13 +3497,24 @@
       }
     },
     {
-      "key": "europcar:DBJc9seJvURs697wytI1HYjHl4epFmSoGamlqbtVahO-10gnakO64H-rQ4xwaFQY",
+      "key": "ziraatfilo:80ed594b-517b-4900-9713-846bda40b221",
+      "firm": "ziraatfilo",
+      "name": "Eskişehir",
+      "province": "Eskişehir",
+      "airport": null,
+      "ref": {
+        "id": "80ed594b-517b-4900-9713-846bda40b221",
+        "name": "Eskişehir"
+      }
+    },
+    {
+      "key": "europcar:iECz0-Qn52rlnW6bUV-fFDwoaWTo3s_cVucvmIkzT3E7U2R6WOCGObSgEWjHrGml",
       "firm": "europcar",
       "name": "Eskişehir Havalimanı",
       "province": "Eskişehir",
       "airport": "AOE",
       "ref": {
-        "id": "DBJc9seJvURs697wytI1HYjHl4epFmSoGamlqbtVahO-10gnakO64H-rQ4xwaFQY",
+        "id": "iECz0-Qn52rlnW6bUV-fFDwoaWTo3s_cVucvmIkzT3E7U2R6WOCGObSgEWjHrGml",
         "name": "Eskişehir Havalimanı"
       }
     },
@@ -3318,24 +3543,24 @@
       }
     },
     {
-      "key": "europcar:v7Q_4O5IK1wdw5wnB5FEmaSuD5v9EVVTnL9Z4dMi7wAbvI31fJCb2FqcFbckx52t",
+      "key": "europcar:74LLebucxiYQjlqUWBkx3B6DB8U02nvk_j8EpPnuI7YfwgCZu4706KnVWIDyxou0",
       "firm": "europcar",
       "name": "Eskişehir Şehir",
       "province": "Eskişehir",
       "airport": null,
       "ref": {
-        "id": "v7Q_4O5IK1wdw5wnB5FEmaSuD5v9EVVTnL9Z4dMi7wAbvI31fJCb2FqcFbckx52t",
+        "id": "74LLebucxiYQjlqUWBkx3B6DB8U02nvk_j8EpPnuI7YfwgCZu4706KnVWIDyxou0",
         "name": "Eskişehir Şehir"
       }
     },
     {
-      "key": "europcar:RvAxPrN-CeBy7ODhK2nmPIiHafkQ1Q7vJuwGo2eNom3HuCSa9RXtjuEDCIpUzF8n",
+      "key": "europcar:qAGep8RvWHgusGKdvNeK-URTRrJi76TBclsj9XlmHUTDV7H0Oj1uUfuPENIFt7ZF",
       "firm": "europcar",
       "name": "Eskişehir Tren Garı",
       "province": "Eskişehir",
       "airport": null,
       "ref": {
-        "id": "RvAxPrN-CeBy7ODhK2nmPIiHafkQ1Q7vJuwGo2eNom3HuCSa9RXtjuEDCIpUzF8n",
+        "id": "qAGep8RvWHgusGKdvNeK-URTRrJi76TBclsj9XlmHUTDV7H0Oj1uUfuPENIFt7ZF",
         "name": "Eskişehir Tren Garı"
       }
     },
@@ -3376,24 +3601,35 @@
       }
     },
     {
-      "key": "europcar:W4gRJufY9e1MDmmqvbbhSXA7ZGenZIjcH3RFfsddtH6hEqI8Q0YMH8DWvu0wnOPK",
+      "key": "ziraatfilo:c1b648b2-e3b5-4a96-9955-01471283c6bd",
+      "firm": "ziraatfilo",
+      "name": "Gaziantep Havalimanı",
+      "province": "Gaziantep",
+      "airport": "GZT",
+      "ref": {
+        "id": "c1b648b2-e3b5-4a96-9955-01471283c6bd",
+        "name": "Gaziantep Havalimanı"
+      }
+    },
+    {
+      "key": "europcar:Ocs7ikjA3PTyYowzbvrb1-8v9n9lMFZ8E8MiTn-faHEzSgyAFNgjWKW66EFP03-s",
       "firm": "europcar",
       "name": "Gaziantep Havalimanı (Dış Hatlar)",
       "province": "Gaziantep",
       "airport": "GZT",
       "ref": {
-        "id": "W4gRJufY9e1MDmmqvbbhSXA7ZGenZIjcH3RFfsddtH6hEqI8Q0YMH8DWvu0wnOPK",
+        "id": "Ocs7ikjA3PTyYowzbvrb1-8v9n9lMFZ8E8MiTn-faHEzSgyAFNgjWKW66EFP03-s",
         "name": "Gaziantep Havalimanı (Dış Hatlar)"
       }
     },
     {
-      "key": "europcar:fgI1n2zl_89ytIJ1YklDaEFzCm9r_GJ22cdI1A9dnv01Td6OfbMVUG4z21PNa0LG",
+      "key": "europcar:TO55fw_6IjICmA5njPyJBFZX6gvyoDCjLC09Er5MHAChGzmAtEnnPjT5ewoL-UZT",
       "firm": "europcar",
       "name": "Gaziantep Havalimanı (İç Hatlar)",
       "province": "Gaziantep",
       "airport": "GZT",
       "ref": {
-        "id": "fgI1n2zl_89ytIJ1YklDaEFzCm9r_GJ22cdI1A9dnv01Td6OfbMVUG4z21PNa0LG",
+        "id": "TO55fw_6IjICmA5njPyJBFZX6gvyoDCjLC09Er5MHAChGzmAtEnnPjT5ewoL-UZT",
         "name": "Gaziantep Havalimanı (İç Hatlar)"
       }
     },
@@ -3444,13 +3680,13 @@
       }
     },
     {
-      "key": "europcar:weZg23gH0opmVjXYrQM0EZ04FIjrdbXkIiNVk50qXtpjGee6NrilfQApX9FpJG2X",
+      "key": "europcar:g0AqEhPuw7DuUrm5Q5OTawzx3npUlOou-WX1-LEXLFihEEg1M174QUnkw8FrXzlr",
       "firm": "europcar",
       "name": "Hatay Havalimanı",
       "province": "Hatay",
       "airport": "HTY",
       "ref": {
-        "id": "weZg23gH0opmVjXYrQM0EZ04FIjrdbXkIiNVk50qXtpjGee6NrilfQApX9FpJG2X",
+        "id": "g0AqEhPuw7DuUrm5Q5OTawzx3npUlOou-WX1-LEXLFihEEg1M174QUnkw8FrXzlr",
         "name": "Hatay Havalimanı"
       }
     },
@@ -3478,13 +3714,13 @@
       }
     },
     {
-      "key": "europcar:dUIrarjOlbal8xtAkhqfkBvg2ob11OhEXtPupyqTY_ztrNncD19KrFrI0ecB9I2o",
+      "key": "europcar:rokWfRjLtzadOf4cAHgI56-CZkVJOWF_SsrJadl-u4epx0b1n2muVLuvbD4nTx9-",
       "firm": "europcar",
       "name": "Hatay Şehir",
       "province": "Hatay",
       "airport": null,
       "ref": {
-        "id": "dUIrarjOlbal8xtAkhqfkBvg2ob11OhEXtPupyqTY_ztrNncD19KrFrI0ecB9I2o",
+        "id": "rokWfRjLtzadOf4cAHgI56-CZkVJOWF_SsrJadl-u4epx0b1n2muVLuvbD4nTx9-",
         "name": "Hatay Şehir"
       }
     },
@@ -3522,13 +3758,24 @@
       }
     },
     {
-      "key": "europcar:XXdQn31KxzbLixPzpQeG8PV2S1_MfSnTpkYvRYqo4u-lsN6vG9OGS80BNRpu_JIl",
+      "key": "europcar:JhXxcOdQ8J4vWaBdyHQXw2u28IxqJq6OyessoAk5_IflurGAah3szKdvvW6j64PK",
       "firm": "europcar",
       "name": "İstanbul Ataşehir",
       "province": "İstanbul",
       "airport": null,
       "ref": {
-        "id": "XXdQn31KxzbLixPzpQeG8PV2S1_MfSnTpkYvRYqo4u-lsN6vG9OGS80BNRpu_JIl",
+        "id": "JhXxcOdQ8J4vWaBdyHQXw2u28IxqJq6OyessoAk5_IflurGAah3szKdvvW6j64PK",
+        "name": "İstanbul Ataşehir"
+      }
+    },
+    {
+      "key": "ziraatfilo:25c8bbda-edd2-435d-9533-5c3cc9575167",
+      "firm": "ziraatfilo",
+      "name": "İstanbul Ataşehir",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "25c8bbda-edd2-435d-9533-5c3cc9575167",
         "name": "İstanbul Ataşehir"
       }
     },
@@ -3591,13 +3838,13 @@
       }
     },
     {
-      "key": "europcar:GuPCBCgUb-gXSxltYGzLxw-4oc5XirBr1BG3zq9u6W8BAtTRXonwC4Q60JTJZXBb",
+      "key": "europcar:VK8HSk3ez_o-8Uta9BG9CnmNVQeRo0VyhOPQ3wK2_tUUHItx2UQMsEi0R3Kh8WFP",
       "firm": "europcar",
       "name": "İstanbul Bakırköy Marmara Forum AVM",
       "province": "İstanbul",
       "airport": null,
       "ref": {
-        "id": "GuPCBCgUb-gXSxltYGzLxw-4oc5XirBr1BG3zq9u6W8BAtTRXonwC4Q60JTJZXBb",
+        "id": "VK8HSk3ez_o-8Uta9BG9CnmNVQeRo0VyhOPQ3wK2_tUUHItx2UQMsEi0R3Kh8WFP",
         "name": "İstanbul Bakırköy Marmara Forum AVM"
       }
     },
@@ -3644,6 +3891,17 @@
       "ref": {
         "branchId": "4933d4d1-4812-49ff-97d6-a434d60e763a",
         "locationId": "bb556cc8-3a02-4117-651e-08dd394ce1b3",
+        "name": "İstanbul Beylikdüzü"
+      }
+    },
+    {
+      "key": "ziraatfilo:680528ad-509b-4f69-8845-a9cb08b396f9",
+      "firm": "ziraatfilo",
+      "name": "İstanbul Beylikdüzü",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "680528ad-509b-4f69-8845-a9cb08b396f9",
         "name": "İstanbul Beylikdüzü"
       }
     },
@@ -3775,13 +4033,13 @@
       }
     },
     {
-      "key": "europcar:gJlaYuU1HqhOTkzVRxJvqAUgdbhk96tNkEIjLu0Sq4lgM3rJOpgYGsG45XfC29qN",
+      "key": "europcar:2IJ8YQ0DNiINCICtdS-ZWlVYWj06l1j-Wf5sqkVArbvvaSU-x3n8yCn7ZAB9MP0F",
       "firm": "europcar",
       "name": "İstanbul Havalimanı",
       "province": "İstanbul",
       "airport": "IST",
       "ref": {
-        "id": "gJlaYuU1HqhOTkzVRxJvqAUgdbhk96tNkEIjLu0Sq4lgM3rJOpgYGsG45XfC29qN",
+        "id": "2IJ8YQ0DNiINCICtdS-ZWlVYWj06l1j-Wf5sqkVArbvvaSU-x3n8yCn7ZAB9MP0F",
         "name": "İstanbul Havalimanı"
       }
     },
@@ -3833,13 +4091,24 @@
       }
     },
     {
-      "key": "europcar:Eo1lCwD7iaqT3nVNUHvo0ZI05zMpK2t6O7AMctNdmXIBx8DzVdV3X9hxJ6LDgezH",
+      "key": "ziraatfilo:4a0cc963-1dc1-451a-9393-0ee217661bce",
+      "firm": "ziraatfilo",
+      "name": "İstanbul Havalimanı (IST)",
+      "province": "İstanbul",
+      "airport": "IST",
+      "ref": {
+        "id": "4a0cc963-1dc1-451a-9393-0ee217661bce",
+        "name": "İstanbul Havalimanı (IST)"
+      }
+    },
+    {
+      "key": "europcar:gjp7W1iVmW9reFR8UoVuXVvEfV2tLyVGXOMYXOkepiwuzhXBTK3bbywlz26EKkRa",
       "firm": "europcar",
       "name": "İstanbul Kadıköy",
       "province": "İstanbul",
       "airport": null,
       "ref": {
-        "id": "Eo1lCwD7iaqT3nVNUHvo0ZI05zMpK2t6O7AMctNdmXIBx8DzVdV3X9hxJ6LDgezH",
+        "id": "gjp7W1iVmW9reFR8UoVuXVvEfV2tLyVGXOMYXOkepiwuzhXBTK3bbywlz26EKkRa",
         "name": "İstanbul Kadıköy"
       }
     },
@@ -3854,6 +4123,17 @@
         "code": "İST44",
         "name": "İstanbul Kadıköy",
         "country": "Türkiye"
+      }
+    },
+    {
+      "key": "ziraatfilo:bc8dfddc-9a7e-4206-93c3-68db71472fcf",
+      "firm": "ziraatfilo",
+      "name": "İstanbul Kadıköy",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "bc8dfddc-9a7e-4206-93c3-68db71472fcf",
+        "name": "İstanbul Kadıköy"
       }
     },
     {
@@ -3902,13 +4182,13 @@
       }
     },
     {
-      "key": "europcar:Lvo5Xh_bLLuAll9qdjS7xsp_XU9yUt4KRagCLaa25nbELee8k6FJM7_JwXTXTXcx",
+      "key": "europcar:k6y2rYsmi8FEeZtttweQQfscuF0JuQnUni5wvYjrWfsswXBEslGR-0Hq-KNmw0Nh",
       "firm": "europcar",
       "name": "İstanbul Kartal",
       "province": "İstanbul",
       "airport": null,
       "ref": {
-        "id": "Lvo5Xh_bLLuAll9qdjS7xsp_XU9yUt4KRagCLaa25nbELee8k6FJM7_JwXTXTXcx",
+        "id": "k6y2rYsmi8FEeZtttweQQfscuF0JuQnUni5wvYjrWfsswXBEslGR-0Hq-KNmw0Nh",
         "name": "İstanbul Kartal"
       }
     },
@@ -3959,6 +4239,17 @@
       }
     },
     {
+      "key": "ziraatfilo:07c783d5-3913-4e5c-8bdf-9f692f5df07b",
+      "firm": "ziraatfilo",
+      "name": "İstanbul Levent",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "07c783d5-3913-4e5c-8bdf-9f692f5df07b",
+        "name": "İstanbul Levent"
+      }
+    },
+    {
       "key": "enterprise:maltepe-arac-kiralama",
       "firm": "enterprise",
       "name": "İstanbul Maltepe",
@@ -4004,6 +4295,17 @@
       }
     },
     {
+      "key": "ziraatfilo:5060c98f-ae0e-4de1-8f7f-bd35a4c703aa",
+      "firm": "ziraatfilo",
+      "name": "İstanbul Maslak",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "5060c98f-ae0e-4de1-8f7f-bd35a4c703aa",
+        "name": "İstanbul Maslak"
+      }
+    },
+    {
       "key": "garenta:9cfbc507-7c7a-4f8d-3130-08ded113e9a9",
       "firm": "garenta",
       "name": "İstanbul Metrocity AVM",
@@ -4039,24 +4341,24 @@
       }
     },
     {
-      "key": "europcar:YeT_CPCEHmP7Jh2XJZMosU_vn1EZqe6jWTqkob_IllLqi5BV0FE8ZVLh69lZoxpY",
+      "key": "europcar:xEHaaDC1R0L8171jb5fFTcOowsfNTNJrpKWCNL7DTWbj7vh4slgNvMHBZvVlX0I3",
       "firm": "europcar",
       "name": "İstanbul Pendik YHT",
       "province": "İstanbul",
       "airport": null,
       "ref": {
-        "id": "YeT_CPCEHmP7Jh2XJZMosU_vn1EZqe6jWTqkob_IllLqi5BV0FE8ZVLh69lZoxpY",
+        "id": "xEHaaDC1R0L8171jb5fFTcOowsfNTNJrpKWCNL7DTWbj7vh4slgNvMHBZvVlX0I3",
         "name": "İstanbul Pendik YHT"
       }
     },
     {
-      "key": "europcar:zzHemy9qr4MrQs36Gp9tRgQo9BGfB01BV750-_m2eTCr6E8TX65eQlU0WOvyrU8K",
+      "key": "europcar:zf6yczOzHtm9iu1NHUm2lqOS1aqtiCZTFxa2W-Prc1F4O6RYBTTbmud0JXDF7HzN",
       "firm": "europcar",
       "name": "İstanbul Sabiha Gökçen Havalimanı",
       "province": "İstanbul",
       "airport": "SAW",
       "ref": {
-        "id": "zzHemy9qr4MrQs36Gp9tRgQo9BGfB01BV750-_m2eTCr6E8TX65eQlU0WOvyrU8K",
+        "id": "zf6yczOzHtm9iu1NHUm2lqOS1aqtiCZTFxa2W-Prc1F4O6RYBTTbmud0JXDF7HzN",
         "name": "İstanbul Sabiha Gökçen Havalimanı"
       }
     },
@@ -4093,6 +4395,17 @@
       "airport": "SAW",
       "ref": {
         "slug": "sabiha-gokcen-havalimani-arac-kiralama",
+        "name": "İstanbul Sabiha Gökçen Havalimanı (SAW)"
+      }
+    },
+    {
+      "key": "ziraatfilo:875efa1d-a01e-418a-bc70-e0b4a2f3dee3",
+      "firm": "ziraatfilo",
+      "name": "İstanbul Sabiha Gökçen Havalimanı (SAW)",
+      "province": "İstanbul",
+      "airport": "SAW",
+      "ref": {
+        "id": "875efa1d-a01e-418a-bc70-e0b4a2f3dee3",
         "name": "İstanbul Sabiha Gökçen Havalimanı (SAW)"
       }
     },
@@ -4170,6 +4483,17 @@
       }
     },
     {
+      "key": "ziraatfilo:eb770ff9-ab4d-4485-960e-76dcd779e89a",
+      "firm": "ziraatfilo",
+      "name": "İstanbul Skyland",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "eb770ff9-ab4d-4485-960e-76dcd779e89a",
+        "name": "İstanbul Skyland"
+      }
+    },
+    {
       "key": "garenta:0b2fe799-060d-4de4-6543-08dd394ce1b3",
       "firm": "garenta",
       "name": "İstanbul Şişli Astoria AVM",
@@ -4193,13 +4517,13 @@
       }
     },
     {
-      "key": "europcar:n78a-7bFHHEtFeupLLOPBaKJGRCPhgJJjRfG3FaJMv-75wvw7YlbkGsqsFQAV97F",
+      "key": "europcar:qQTD24k5KKUZY0rKiVuiwMBfWKL95P6IXGtOQiTwDPB9jR-uKIletzQNvKRM49t2",
       "firm": "europcar",
       "name": "İstanbul Taksim",
       "province": "İstanbul",
       "airport": null,
       "ref": {
-        "id": "n78a-7bFHHEtFeupLLOPBaKJGRCPhgJJjRfG3FaJMv-75wvw7YlbkGsqsFQAV97F",
+        "id": "qQTD24k5KKUZY0rKiVuiwMBfWKL95P6IXGtOQiTwDPB9jR-uKIletzQNvKRM49t2",
         "name": "İstanbul Taksim"
       }
     },
@@ -4263,13 +4587,13 @@
       }
     },
     {
-      "key": "europcar:05lON7AwKb-K6B2-y7gaiucGZpsIQqQd0xLfDZHKGx98U31lqI-Wu-g4ENDYqi26",
+      "key": "europcar:EHhSvHqVtedmbZSPLIlwf-S9vjfPW_FfaAI-KmY7ohkoKGJr6LSD6gFpTP1ujpWw",
       "firm": "europcar",
       "name": "İstanbul Vadi",
       "province": "İstanbul",
       "airport": null,
       "ref": {
-        "id": "05lON7AwKb-K6B2-y7gaiucGZpsIQqQd0xLfDZHKGx98U31lqI-Wu-g4ENDYqi26",
+        "id": "EHhSvHqVtedmbZSPLIlwf-S9vjfPW_FfaAI-KmY7ohkoKGJr6LSD6gFpTP1ujpWw",
         "name": "İstanbul Vadi"
       }
     },
@@ -4295,6 +4619,17 @@
       "ref": {
         "slug": "eyup-vialand-avm-arac-kiralama",
         "name": "İstanbul Vialand AVM Eyüp"
+      }
+    },
+    {
+      "key": "ziraatfilo:ba9fbd21-f2d5-4b50-a699-90c47b3cf3ab",
+      "firm": "ziraatfilo",
+      "name": "İstanbul Yenibosna",
+      "province": "İstanbul",
+      "airport": null,
+      "ref": {
+        "id": "ba9fbd21-f2d5-4b50-a699-90c47b3cf3ab",
+        "name": "İstanbul Yenibosna"
       }
     },
     {
@@ -4382,24 +4717,35 @@
       }
     },
     {
-      "key": "europcar:olVgVdIeGUIc1CPf9dyA2eSPHMdCpYYRNbjb3D36Wwz5MhQ0p0WvJq7c6smjZ3v-",
+      "key": "ziraatfilo:e6c717b5-aba2-45e1-9863-598d657df074",
+      "firm": "ziraatfilo",
+      "name": "İzmir Adnan Menderes Havalimanı (ADB)",
+      "province": "İzmir",
+      "airport": "ADB",
+      "ref": {
+        "id": "e6c717b5-aba2-45e1-9863-598d657df074",
+        "name": "İzmir Adnan Menderes Havalimanı (ADB)"
+      }
+    },
+    {
+      "key": "europcar:rrjuWmjgGmU_GTjEcRrpoHgbBPT-0B71qHrlT6Pe_9VJjIxhCAVrlE_PpqEN2wu1",
       "firm": "europcar",
       "name": "İzmir Adnan Menderes Havalimanı Dış Hatlar",
       "province": "İzmir",
       "airport": "ADB",
       "ref": {
-        "id": "olVgVdIeGUIc1CPf9dyA2eSPHMdCpYYRNbjb3D36Wwz5MhQ0p0WvJq7c6smjZ3v-",
+        "id": "rrjuWmjgGmU_GTjEcRrpoHgbBPT-0B71qHrlT6Pe_9VJjIxhCAVrlE_PpqEN2wu1",
         "name": "İzmir Adnan Menderes Havalimanı Dış Hatlar"
       }
     },
     {
-      "key": "europcar:27aGxLuDFsg9zWdt1D0pLA-bW6vJY1vGhXil1amIf5EKZ0FBhscqz4zO8161UgcB",
+      "key": "europcar:EE8u5OmTF0EbDfDyqgGYyDiuqTV3shQfZuTw7I7ay-EcXaGy4doEDI2nV8QOq7rO",
       "firm": "europcar",
       "name": "İzmir Adnan Menderes Havalimanı Dış Hatlar",
       "province": "İzmir",
       "airport": "ADB",
       "ref": {
-        "id": "27aGxLuDFsg9zWdt1D0pLA-bW6vJY1vGhXil1amIf5EKZ0FBhscqz4zO8161UgcB",
+        "id": "EE8u5OmTF0EbDfDyqgGYyDiuqTV3shQfZuTw7I7ay-EcXaGy4doEDI2nV8QOq7rO",
         "name": "İzmir Adnan Menderes Havalimanı Dış Hatlar"
       }
     },
@@ -4417,13 +4763,13 @@
       }
     },
     {
-      "key": "europcar:BWA6VUE5HHWgigUAg0C_IjLq5ex5R9xkUX3tH8d0uLlDxFXXyZXmh0xtD1O6v0MS",
+      "key": "europcar:Nkj4toWlPLgiIQMBYXy-XC8IKb8QLRAZXAkXf8RJROeGZCtTrZpIJYJAbqc-1Loh",
       "firm": "europcar",
       "name": "İzmir Adnan Menderes Havalimanı İç Hatlar",
       "province": "İzmir",
       "airport": "ADB",
       "ref": {
-        "id": "BWA6VUE5HHWgigUAg0C_IjLq5ex5R9xkUX3tH8d0uLlDxFXXyZXmh0xtD1O6v0MS",
+        "id": "Nkj4toWlPLgiIQMBYXy-XC8IKb8QLRAZXAkXf8RJROeGZCtTrZpIJYJAbqc-1Loh",
         "name": "İzmir Adnan Menderes Havalimanı İç Hatlar"
       }
     },
@@ -4482,6 +4828,17 @@
       "airport": null,
       "ref": {
         "slug": "izmir-bayrakli-arac-kiralama",
+        "name": "İzmir Bayraklı"
+      }
+    },
+    {
+      "key": "ziraatfilo:203b68ed-42ba-4694-9bfc-5340f1cb1ba9",
+      "firm": "ziraatfilo",
+      "name": "İzmir Bayraklı",
+      "province": "İzmir",
+      "airport": null,
+      "ref": {
+        "id": "203b68ed-42ba-4694-9bfc-5340f1cb1ba9",
         "name": "İzmir Bayraklı"
       }
     },
@@ -4633,24 +4990,24 @@
       }
     },
     {
-      "key": "europcar:XLtpFdwA1b_EigmKwDq5rMIMC4JDX5LnyJGSGnpKnLBXB5jHIg1kooAYwDwuYmnl",
+      "key": "europcar:Z1oX3SBisZ-R26CHIrEsOA2bIIDyui30SaZAaF2PYM7wKX1x-9MAofsHkdXjv95n",
       "firm": "europcar",
       "name": "Kars",
       "province": "Kars",
       "airport": null,
       "ref": {
-        "id": "XLtpFdwA1b_EigmKwDq5rMIMC4JDX5LnyJGSGnpKnLBXB5jHIg1kooAYwDwuYmnl",
+        "id": "Z1oX3SBisZ-R26CHIrEsOA2bIIDyui30SaZAaF2PYM7wKX1x-9MAofsHkdXjv95n",
         "name": "Kars"
       }
     },
     {
-      "key": "europcar:gCmQKqVR3Z3nyIGKQAm2Ar9Q9Fz6SPNqO6ypT3Ap7gxGNWMrsBiy_LhGDIja1JBo",
+      "key": "europcar:AyFAABrkfZe2AlCZjWuD_Lc3kgKV7g1321c9zs_jugH8jYDhTL3e-WYQsMjmpCTd",
       "firm": "europcar",
       "name": "Kars Havalimanı",
       "province": "Kars",
       "airport": "KSY",
       "ref": {
-        "id": "gCmQKqVR3Z3nyIGKQAm2Ar9Q9Fz6SPNqO6ypT3Ap7gxGNWMrsBiy_LhGDIja1JBo",
+        "id": "AyFAABrkfZe2AlCZjWuD_Lc3kgKV7g1321c9zs_jugH8jYDhTL3e-WYQsMjmpCTd",
         "name": "Kars Havalimanı"
       }
     },
@@ -4691,13 +5048,13 @@
       }
     },
     {
-      "key": "europcar:vL1dxPx2QnUwO9Ofo-4UJEpUoAwVQctsehZUX6YCnrmiy6fVqCO1guhGW_s3MNj-",
+      "key": "europcar:OKTg287q28wWW6JyEJmeVGzkADstn0B9mFtq_jnSEt29Pzh9kteSwzgxOV6nfuKR",
       "firm": "europcar",
       "name": "Kayseri Erkilet Havalimanı",
       "province": "Kayseri",
       "airport": "ASR",
       "ref": {
-        "id": "vL1dxPx2QnUwO9Ofo-4UJEpUoAwVQctsehZUX6YCnrmiy6fVqCO1guhGW_s3MNj-",
+        "id": "OKTg287q28wWW6JyEJmeVGzkADstn0B9mFtq_jnSEt29Pzh9kteSwzgxOV6nfuKR",
         "name": "Kayseri Erkilet Havalimanı"
       }
     },
@@ -4724,6 +5081,17 @@
         "code": "KYS54",
         "name": "Kayseri Havalimanı",
         "country": "Türkiye"
+      }
+    },
+    {
+      "key": "ziraatfilo:b0526a9f-91d7-40b9-9700-f9ec767874ab",
+      "firm": "ziraatfilo",
+      "name": "Kayseri Havalimanı",
+      "province": "Kayseri",
+      "airport": "ASR",
+      "ref": {
+        "id": "b0526a9f-91d7-40b9-9700-f9ec767874ab",
+        "name": "Kayseri Havalimanı"
       }
     },
     {
@@ -4761,13 +5129,13 @@
       }
     },
     {
-      "key": "europcar:KPZ1cNwAdvsJkrMt-X_SNVkRFZk8CNYaBnAdUFjRG1VzcOtiodp-AjVx11EQ91-l",
+      "key": "europcar:4kFbWptLKW-65Ue4bh3vLxTo8qeyxB_AyZvjcp-K3fkCSi3wwtpz73V7rOsaicLx",
       "firm": "europcar",
       "name": "İzmit",
       "province": "Kocaeli",
       "airport": null,
       "ref": {
-        "id": "KPZ1cNwAdvsJkrMt-X_SNVkRFZk8CNYaBnAdUFjRG1VzcOtiodp-AjVx11EQ91-l",
+        "id": "4kFbWptLKW-65Ue4bh3vLxTo8qeyxB_AyZvjcp-K3fkCSi3wwtpz73V7rOsaicLx",
         "name": "İzmit"
       }
     },
@@ -4854,6 +5222,17 @@
       }
     },
     {
+      "key": "ziraatfilo:160dab56-cb22-4616-be07-cac9ae381133",
+      "firm": "ziraatfilo",
+      "name": "Konya",
+      "province": "Konya",
+      "airport": null,
+      "ref": {
+        "id": "160dab56-cb22-4616-be07-cac9ae381133",
+        "name": "Konya"
+      }
+    },
+    {
       "key": "garenta:5c6176a7-716e-44a9-6526-08dd394ce1b3",
       "firm": "garenta",
       "name": "Konya Enntepe Mall Office AVM",
@@ -4866,13 +5245,13 @@
       }
     },
     {
-      "key": "europcar:xsJ86OxuenUwgH-9enbb3UgtRV2evgyZ_C4ABX4ZI1r8u9orXoEx-O86sC16dHLo",
+      "key": "europcar:QxDi18vMDqxBuh4baNOHciy3e4QA759qCnKmRYlo9PkZVdwC--_PZSl1o9FsWHN6",
       "firm": "europcar",
       "name": "Konya Havalimanı",
       "province": "Konya",
       "airport": "KYA",
       "ref": {
-        "id": "xsJ86OxuenUwgH-9enbb3UgtRV2evgyZ_C4ABX4ZI1r8u9orXoEx-O86sC16dHLo",
+        "id": "QxDi18vMDqxBuh4baNOHciy3e4QA759qCnKmRYlo9PkZVdwC--_PZSl1o9FsWHN6",
         "name": "Konya Havalimanı"
       }
     },
@@ -4922,24 +5301,24 @@
       }
     },
     {
-      "key": "europcar:U0Typ3SFgx4HeQTJdZ_esP8HSoVeUWZ_9AAe2wAoiKwF0YVE8vYQOG1_1pJt4TwU",
+      "key": "europcar:3CZWULF3ySzC8OoCW0_Jp9sEdvQ1RNtOXuGpMq8jiH9eQK4WlGBiBSip5-x_c_x-",
       "firm": "europcar",
       "name": "Konya Şehir",
       "province": "Konya",
       "airport": null,
       "ref": {
-        "id": "U0Typ3SFgx4HeQTJdZ_esP8HSoVeUWZ_9AAe2wAoiKwF0YVE8vYQOG1_1pJt4TwU",
+        "id": "3CZWULF3ySzC8OoCW0_Jp9sEdvQ1RNtOXuGpMq8jiH9eQK4WlGBiBSip5-x_c_x-",
         "name": "Konya Şehir"
       }
     },
     {
-      "key": "europcar:KGiMKt7kNY97oYso5QPiDCZCj398AqD4Iu-cOGMffyrd2-FYw9eAq-gdth8Q-rGH",
+      "key": "europcar:hH84LoHbOLrL6dKtPKqgP10vYGp4_vSXUBMl_RXkF1l3w5t9xYhi6kfpTQpTX5Rt",
       "firm": "europcar",
       "name": "Konya Tren Garı",
       "province": "Konya",
       "airport": null,
       "ref": {
-        "id": "KGiMKt7kNY97oYso5QPiDCZCj398AqD4Iu-cOGMffyrd2-FYw9eAq-gdth8Q-rGH",
+        "id": "hH84LoHbOLrL6dKtPKqgP10vYGp4_vSXUBMl_RXkF1l3w5t9xYhi6kfpTQpTX5Rt",
         "name": "Konya Tren Garı"
       }
     },
@@ -4969,13 +5348,13 @@
       }
     },
     {
-      "key": "europcar:w8XxAQML_0s72RJA6aqSieGRSHXTZ1fuLp2XyTvG3HoLONgVuJ1IxPi5N7dxLH9f",
+      "key": "europcar:1bXKTxJv_ZRI4PwtPo3IlqSNSXZHx4q7LQQN2Og_Mc7eJClaG--rA_nD2Wk5x2Vo",
       "firm": "europcar",
       "name": "Malatya Havalimanı",
       "province": "Malatya",
       "airport": "MLX",
       "ref": {
-        "id": "w8XxAQML_0s72RJA6aqSieGRSHXTZ1fuLp2XyTvG3HoLONgVuJ1IxPi5N7dxLH9f",
+        "id": "1bXKTxJv_ZRI4PwtPo3IlqSNSXZHx4q7LQQN2Og_Mc7eJClaG--rA_nD2Wk5x2Vo",
         "name": "Malatya Havalimanı"
       }
     },
@@ -5016,13 +5395,13 @@
       }
     },
     {
-      "key": "europcar:WoOnwiJeu9xSKXsyY5dZA2yMQxWoOV3hfyl-TwhSp7jhvYeSRvBVue-KV2DmYpPO",
+      "key": "europcar:uDmbK_2lnAlc3x0GVSWZ_EHNgfycz6NffbRsjWOjQBy4rNqeBQkVBBEHPHndtTaO",
       "firm": "europcar",
       "name": "Malatya Şehir",
       "province": "Malatya",
       "airport": null,
       "ref": {
-        "id": "WoOnwiJeu9xSKXsyY5dZA2yMQxWoOV3hfyl-TwhSp7jhvYeSRvBVue-KV2DmYpPO",
+        "id": "uDmbK_2lnAlc3x0GVSWZ_EHNgfycz6NffbRsjWOjQBy4rNqeBQkVBBEHPHndtTaO",
         "name": "Malatya Şehir"
       }
     },
@@ -5095,13 +5474,13 @@
       }
     },
     {
-      "key": "europcar:6RTnnrErQoNgfNI7m6-y7nApRZk0fmmEYDf5u4pAaID-aGtkD9c8ufAm0l4rWY2U",
+      "key": "europcar:kniYi9CTM2l7hUaEWyOsNdRlAHkncsGwgBoxiSroL-SV3J9Pr3-QcAfQsH3slkrO",
       "firm": "europcar",
       "name": "Mardin Havalimanı",
       "province": "Mardin",
       "airport": "MQM",
       "ref": {
-        "id": "6RTnnrErQoNgfNI7m6-y7nApRZk0fmmEYDf5u4pAaID-aGtkD9c8ufAm0l4rWY2U",
+        "id": "kniYi9CTM2l7hUaEWyOsNdRlAHkncsGwgBoxiSroL-SV3J9Pr3-QcAfQsH3slkrO",
         "name": "Mardin Havalimanı"
       }
     },
@@ -5131,6 +5510,17 @@
       }
     },
     {
+      "key": "ziraatfilo:58b6cc8b-5ec3-484a-884f-efe1854147b5",
+      "firm": "ziraatfilo",
+      "name": "Mardin Prof. Dr. Aziz Sancar Havalimanı",
+      "province": "Mardin",
+      "airport": "MQM",
+      "ref": {
+        "id": "58b6cc8b-5ec3-484a-884f-efe1854147b5",
+        "name": "Mardin Prof. Dr. Aziz Sancar Havalimanı"
+      }
+    },
+    {
       "key": "sixt:158066f2-7019-4a71-875f-5a3351bcb213",
       "firm": "sixt",
       "name": "Adana Mersin Çukurova Havalimanı",
@@ -5144,13 +5534,13 @@
       }
     },
     {
-      "key": "europcar:4BL12SdRi8UIL93U1tLVVqGLqis3zz2O1MVQWoLBdhzHnwnvQEIimQTAvqzf_Rtj",
+      "key": "europcar:EBylkjM9Sa-NGZqoQ53imab5Zd_9OFsBPyu_aLfhxm9Or7r3QJ6cY9whyBAIgLXv",
       "firm": "europcar",
       "name": "Çukurova Havalimanı",
       "province": "Mersin",
       "airport": "COV",
       "ref": {
-        "id": "4BL12SdRi8UIL93U1tLVVqGLqis3zz2O1MVQWoLBdhzHnwnvQEIimQTAvqzf_Rtj",
+        "id": "EBylkjM9Sa-NGZqoQ53imab5Zd_9OFsBPyu_aLfhxm9Or7r3QJ6cY9whyBAIgLXv",
         "name": "Çukurova Havalimanı"
       }
     },
@@ -5167,14 +5557,25 @@
       }
     },
     {
-      "key": "europcar:VC2uQW9lefB8qG0liQNMTa5zLtaHvFmhQdke_c7Aw_9p-t4vx12z81JaQeafDxcH",
+      "key": "europcar:oEaBvAg--ltrYFylO0oyeARmXANvtiTJrcadybe-eiDMT64dlK1RoS6OkUngxuUR",
       "firm": "europcar",
       "name": "Çukurova Havalimanı (Dış Hatlar)",
       "province": "Mersin",
       "airport": "COV",
       "ref": {
-        "id": "VC2uQW9lefB8qG0liQNMTa5zLtaHvFmhQdke_c7Aw_9p-t4vx12z81JaQeafDxcH",
+        "id": "oEaBvAg--ltrYFylO0oyeARmXANvtiTJrcadybe-eiDMT64dlK1RoS6OkUngxuUR",
         "name": "Çukurova Havalimanı (Dış Hatlar)"
+      }
+    },
+    {
+      "key": "ziraatfilo:83f16ebc-89a7-4782-84d8-4588928b875c",
+      "firm": "ziraatfilo",
+      "name": "Çukurova Uluslararası Havalimanı (COV)",
+      "province": "Mersin",
+      "airport": "COV",
+      "ref": {
+        "id": "83f16ebc-89a7-4782-84d8-4588928b875c",
+        "name": "Çukurova Uluslararası Havalimanı (COV)"
       }
     },
     {
@@ -5202,13 +5603,13 @@
       }
     },
     {
-      "key": "europcar:u_9Q7EUfmuGz8zPumugkVk4XJ6cuOG3JiGBgheuLAgCpWvPeiSEXxewpSDndtZd2",
+      "key": "europcar:Unl_DsfXJBvY3MAc1hasb8224XMZItF_GkI4wE3IzFg0DmwjOgBlWKkh0BEVRimn",
       "firm": "europcar",
       "name": "Mersin Şehir",
       "province": "Mersin",
       "airport": null,
       "ref": {
-        "id": "u_9Q7EUfmuGz8zPumugkVk4XJ6cuOG3JiGBgheuLAgCpWvPeiSEXxewpSDndtZd2",
+        "id": "Unl_DsfXJBvY3MAc1hasb8224XMZItF_GkI4wE3IzFg0DmwjOgBlWKkh0BEVRimn",
         "name": "Mersin Şehir"
       }
     },
@@ -5225,13 +5626,13 @@
       }
     },
     {
-      "key": "europcar:0iKf4g6vmVCF3KxJhk4WxK-019NN0oY2_Wn6jqoerlgAlPyWF378YRBKVHrfzCCo",
+      "key": "europcar:x6HaWWVIDeABzRB-V_prs7aiGqkGfGsFWuk5OxWi8xqC2AaIgDDrVhUqNzcmzaMf",
       "firm": "europcar",
       "name": "Mersin Taşucu",
       "province": "Mersin",
       "airport": null,
       "ref": {
-        "id": "0iKf4g6vmVCF3KxJhk4WxK-019NN0oY2_Wn6jqoerlgAlPyWF378YRBKVHrfzCCo",
+        "id": "x6HaWWVIDeABzRB-V_prs7aiGqkGfGsFWuk5OxWi8xqC2AaIgDDrVhUqNzcmzaMf",
         "name": "Mersin Taşucu"
       }
     },
@@ -5249,24 +5650,24 @@
       }
     },
     {
-      "key": "europcar:mG7HZNUNKdKFmp9H4XHBoCdVZ7dMoZzn3SHLGX4bxf7qYBQs9vlIzV8VJ67A4Tv_",
+      "key": "europcar:J2OZvvIJsEaj4UsEp0x2H4x-r7YfoMHNH9bwQfereFvi_I0FT-VK031LzQ6wnd9g",
       "firm": "europcar",
       "name": "Bodrum Milas Havalimanı",
       "province": "Muğla",
       "airport": "BJV",
       "ref": {
-        "id": "mG7HZNUNKdKFmp9H4XHBoCdVZ7dMoZzn3SHLGX4bxf7qYBQs9vlIzV8VJ67A4Tv_",
+        "id": "J2OZvvIJsEaj4UsEp0x2H4x-r7YfoMHNH9bwQfereFvi_I0FT-VK031LzQ6wnd9g",
         "name": "Bodrum Milas Havalimanı"
       }
     },
     {
-      "key": "europcar:OuGjKZ6_q9xuRzzVYszGgO9VLPm1b-gflut0kPY7I2699dnL-JLYHQxKhRQRMoBf",
+      "key": "europcar:7zSiCqKab7bZ5y6DlkFkjNDZ5Aih25ej769SBKrB-beciPT9el4FMDIx8nQLnazk",
       "firm": "europcar",
       "name": "Dalaman",
       "province": "Muğla",
       "airport": null,
       "ref": {
-        "id": "OuGjKZ6_q9xuRzzVYszGgO9VLPm1b-gflut0kPY7I2699dnL-JLYHQxKhRQRMoBf",
+        "id": "7zSiCqKab7bZ5y6DlkFkjNDZ5Aih25ej769SBKrB-beciPT9el4FMDIx8nQLnazk",
         "name": "Dalaman"
       }
     },
@@ -5284,24 +5685,24 @@
       }
     },
     {
-      "key": "europcar:0pofjW9qXYjtTTQ2rUC3-wNxQedAuR9a6TyyI6wgF2wwI2mA9Ca1KCD-JUK8Ohld",
+      "key": "europcar:FzQONvc4zv0zwXFzmXx-SxHgLqpmJ8D3STCnWgE8QM5hAM3bfbvRuIIj0nRqC3GA",
       "firm": "europcar",
       "name": "Dalaman Havalimanı (Dış Hatlar)",
       "province": "Muğla",
       "airport": "DLM",
       "ref": {
-        "id": "0pofjW9qXYjtTTQ2rUC3-wNxQedAuR9a6TyyI6wgF2wwI2mA9Ca1KCD-JUK8Ohld",
+        "id": "FzQONvc4zv0zwXFzmXx-SxHgLqpmJ8D3STCnWgE8QM5hAM3bfbvRuIIj0nRqC3GA",
         "name": "Dalaman Havalimanı (Dış Hatlar)"
       }
     },
     {
-      "key": "europcar:FT2969OwYzgYxitUZbgIFBeViLFknfNVYLCRoLzgT860a4rqKaeQFoeB94n7EtCR",
+      "key": "europcar:evEbvXoZ8pdWYQrEjws2gqCQqchEgzGyH_SZy-XsLB2r7va8huarqYBXefy9FovX",
       "firm": "europcar",
       "name": "Dalaman Havalimanı (İç Hatlar)",
       "province": "Muğla",
       "airport": "DLM",
       "ref": {
-        "id": "FT2969OwYzgYxitUZbgIFBeViLFknfNVYLCRoLzgT860a4rqKaeQFoeB94n7EtCR",
+        "id": "evEbvXoZ8pdWYQrEjws2gqCQqchEgzGyH_SZy-XsLB2r7va8huarqYBXefy9FovX",
         "name": "Dalaman Havalimanı (İç Hatlar)"
       }
     },
@@ -5386,24 +5787,46 @@
       }
     },
     {
-      "key": "europcar:Nplhy0dO6m9sIUSzr3RTfibQoHbXbbB0pQmS1HMBswfaV0g8VC8M9hEM8CbavteB",
+      "key": "ziraatfilo:0fff134c-1b67-44c6-8505-b5029a32e4dc",
+      "firm": "ziraatfilo",
+      "name": "Muğla Dalaman Havalimanı (DLM)",
+      "province": "Muğla",
+      "airport": "DLM",
+      "ref": {
+        "id": "0fff134c-1b67-44c6-8505-b5029a32e4dc",
+        "name": "Muğla Dalaman Havalimanı (DLM)"
+      }
+    },
+    {
+      "key": "europcar:d0cLeByMl9kxdx2TaTKXmD9TBejGig44x8YabPwIpOZhTlLH9HRuF_KDN8j4MUtq",
       "firm": "europcar",
       "name": "Muğla Dalyan",
       "province": "Muğla",
       "airport": null,
       "ref": {
-        "id": "Nplhy0dO6m9sIUSzr3RTfibQoHbXbbB0pQmS1HMBswfaV0g8VC8M9hEM8CbavteB",
+        "id": "d0cLeByMl9kxdx2TaTKXmD9TBejGig44x8YabPwIpOZhTlLH9HRuF_KDN8j4MUtq",
         "name": "Muğla Dalyan"
       }
     },
     {
-      "key": "europcar:DhGo_wNL9a3OZ3jAUng3RKHwd6DTovu5_qmPaMMfXJc7o4Ydo3OT5STR9zWiDwSi",
+      "key": "europcar:vXi11ScLMSWJiFqzspk40kh9MI-OuAehKHJPI1yF02JJfvtEpV2YSeaXHNP4kkLU",
       "firm": "europcar",
       "name": "Muğla Fethiye",
       "province": "Muğla",
       "airport": null,
       "ref": {
-        "id": "DhGo_wNL9a3OZ3jAUng3RKHwd6DTovu5_qmPaMMfXJc7o4Ydo3OT5STR9zWiDwSi",
+        "id": "vXi11ScLMSWJiFqzspk40kh9MI-OuAehKHJPI1yF02JJfvtEpV2YSeaXHNP4kkLU",
+        "name": "Muğla Fethiye"
+      }
+    },
+    {
+      "key": "ziraatfilo:b240aac7-94b8-47d7-8a1e-98b3b79ef8f8",
+      "firm": "ziraatfilo",
+      "name": "Muğla Fethiye",
+      "province": "Muğla",
+      "airport": null,
+      "ref": {
+        "id": "b240aac7-94b8-47d7-8a1e-98b3b79ef8f8",
         "name": "Muğla Fethiye"
       }
     },
@@ -5442,13 +5865,13 @@
       }
     },
     {
-      "key": "europcar:kPT_tVlQsZHtAEvEeeF9AT8PHaOX4e8VPTx4gol3_8PA-RYjXwXz6VAAOJiZ-GbT",
+      "key": "europcar:EUWGfPluDJaFsCG1LlFPXXolsRenzD8_VJHcmh5d8W0HEtpBTda1p4QRBvGR9xxO",
       "firm": "europcar",
       "name": "Muğla Marmaris",
       "province": "Muğla",
       "airport": null,
       "ref": {
-        "id": "kPT_tVlQsZHtAEvEeeF9AT8PHaOX4e8VPTx4gol3_8PA-RYjXwXz6VAAOJiZ-GbT",
+        "id": "EUWGfPluDJaFsCG1LlFPXXolsRenzD8_VJHcmh5d8W0HEtpBTda1p4QRBvGR9xxO",
         "name": "Muğla Marmaris"
       }
     },
@@ -5465,24 +5888,35 @@
       }
     },
     {
-      "key": "europcar:4tPoWhzlYv0x-8WTRJ8PX8oPpWWJUy_1BGcrUUcOGrmW0ww6yhQpS5R8zNlAdkr7",
+      "key": "ziraatfilo:9d8a1853-d59c-43f2-8151-c2dea63dd88f",
+      "firm": "ziraatfilo",
+      "name": "Muğla Milas Bodrum Havalimanı (BJV)",
+      "province": "Muğla",
+      "airport": "BJV",
+      "ref": {
+        "id": "9d8a1853-d59c-43f2-8151-c2dea63dd88f",
+        "name": "Muğla Milas Bodrum Havalimanı (BJV)"
+      }
+    },
+    {
+      "key": "europcar:M2AQMtxHbFnsOHMWUWObugChsGcNQtx8FKW3CSRZBDYQHA_q64e7V4p01S0pra8u",
       "firm": "europcar",
       "name": "Muş",
       "province": "Muş",
       "airport": null,
       "ref": {
-        "id": "4tPoWhzlYv0x-8WTRJ8PX8oPpWWJUy_1BGcrUUcOGrmW0ww6yhQpS5R8zNlAdkr7",
+        "id": "M2AQMtxHbFnsOHMWUWObugChsGcNQtx8FKW3CSRZBDYQHA_q64e7V4p01S0pra8u",
         "name": "Muş"
       }
     },
     {
-      "key": "europcar:vCa7p-wRdE0jtQxw6t9MWFL022n1SXdbmFjCeQxU_yRAYN2OrANs3Z1-KUnv3hBn",
+      "key": "europcar:ThmaAACjt3B65TQmhERjL_vdGJC7uBDDKnAitXpS2R1XjlOABJ4DrR0gN4V3HcPi",
       "firm": "europcar",
       "name": "Muş Havalimanı",
       "province": "Muş",
       "airport": "MSR",
       "ref": {
-        "id": "vCa7p-wRdE0jtQxw6t9MWFL022n1SXdbmFjCeQxU_yRAYN2OrANs3Z1-KUnv3hBn",
+        "id": "ThmaAACjt3B65TQmhERjL_vdGJC7uBDDKnAitXpS2R1XjlOABJ4DrR0gN4V3HcPi",
         "name": "Muş Havalimanı"
       }
     },
@@ -5522,13 +5956,13 @@
       }
     },
     {
-      "key": "europcar:R1z0YnnoaSgXWUoJe_rt-8OVbIYyARLiB0V9n9jFHTPATLlSy4ZShUo_q153V86d",
+      "key": "europcar:HtLqwxgieZ4kbZhjor80T-163Bd0jJoNZ3cA1Ik8IfOpU6sRxQloRrft37FIantK",
       "firm": "europcar",
       "name": "Nevşehir Kapadokya Havalimanı",
       "province": "Nevşehir",
       "airport": "NAV",
       "ref": {
-        "id": "R1z0YnnoaSgXWUoJe_rt-8OVbIYyARLiB0V9n9jFHTPATLlSy4ZShUo_q153V86d",
+        "id": "HtLqwxgieZ4kbZhjor80T-163Bd0jJoNZ3cA1Ik8IfOpU6sRxQloRrft37FIantK",
         "name": "Nevşehir Kapadokya Havalimanı"
       }
     },
@@ -5556,13 +5990,13 @@
       }
     },
     {
-      "key": "europcar:vqT5PN5sN9v294Tq4FVYCWYFbXOdrzZ35Yox6QQAFrUPqE7VUqcVDN0XreTo250Q",
+      "key": "europcar:l3efenu-vEPt2IuoR_KVkT1khjB3gOT0NMWLE6F3mbFTWtm5XXRXgex02aS_4QEy",
       "firm": "europcar",
       "name": "Nevşehir Ürgüp",
       "province": "Nevşehir",
       "airport": null,
       "ref": {
-        "id": "vqT5PN5sN9v294Tq4FVYCWYFbXOdrzZ35Yox6QQAFrUPqE7VUqcVDN0XreTo250Q",
+        "id": "l3efenu-vEPt2IuoR_KVkT1khjB3gOT0NMWLE6F3mbFTWtm5XXRXgex02aS_4QEy",
         "name": "Nevşehir Ürgüp"
       }
     },
@@ -5672,24 +6106,24 @@
       }
     },
     {
-      "key": "europcar:M8xbWEvaKbN-ijxU15ankDHsPNqMBGgywXlQngKFSF1scXCwwrX-i0FmwKskBvyq",
+      "key": "europcar:bibFmuEt6CCvCl_qTp_m9AqXqZpwsJ14rlZsXZC0HpgvRGddImVGkNPovVdVRAEM",
       "firm": "europcar",
       "name": "Samsun Çarşamba",
       "province": "Samsun",
       "airport": null,
       "ref": {
-        "id": "M8xbWEvaKbN-ijxU15ankDHsPNqMBGgywXlQngKFSF1scXCwwrX-i0FmwKskBvyq",
+        "id": "bibFmuEt6CCvCl_qTp_m9AqXqZpwsJ14rlZsXZC0HpgvRGddImVGkNPovVdVRAEM",
         "name": "Samsun Çarşamba"
       }
     },
     {
-      "key": "europcar:awWZ87EnfTRdzyOVsu2XrzDSbHGfFnj5kGW2a2ih9_9Z1Dbj2DDsrM7Ty5BWmgY3",
+      "key": "europcar:8bvnlGrXymTLxMVoToDasK8iRB_OqlH1bvap5BDiMWwIitU5TEoo44xBbQFnaBuQ",
       "firm": "europcar",
       "name": "Samsun Çarşamba Havalimanı",
       "province": "Samsun",
       "airport": "SZF",
       "ref": {
-        "id": "awWZ87EnfTRdzyOVsu2XrzDSbHGfFnj5kGW2a2ih9_9Z1Dbj2DDsrM7Ty5BWmgY3",
+        "id": "8bvnlGrXymTLxMVoToDasK8iRB_OqlH1bvap5BDiMWwIitU5TEoo44xBbQFnaBuQ",
         "name": "Samsun Çarşamba Havalimanı"
       }
     },
@@ -5704,6 +6138,17 @@
         "code": "SAM82",
         "name": "Samsun Çarşamba Havalimanı",
         "country": "Türkiye"
+      }
+    },
+    {
+      "key": "ziraatfilo:3069581d-ae35-4fdd-8f2c-f2818aa3b2b0",
+      "firm": "ziraatfilo",
+      "name": "Samsun Çarşamba Havalimanı (SZF)",
+      "province": "Samsun",
+      "airport": "SZF",
+      "ref": {
+        "id": "3069581d-ae35-4fdd-8f2c-f2818aa3b2b0",
+        "name": "Samsun Çarşamba Havalimanı (SZF)"
       }
     },
     {
@@ -5741,13 +6186,13 @@
       }
     },
     {
-      "key": "europcar:WEA64nAypwXCus3MPDfcYD6sMj8FRhVkaQdcmqU2V7IyOCeaArtxDI657p0sLpSR",
+      "key": "europcar:cdA_LacXKIEEYloefeZ3fCrrDjPeUm-eEcFDJryqxkz5nWjyOKmuXMca66Wkh2Sg",
       "firm": "europcar",
       "name": "Samsun Şehir",
       "province": "Samsun",
       "airport": null,
       "ref": {
-        "id": "WEA64nAypwXCus3MPDfcYD6sMj8FRhVkaQdcmqU2V7IyOCeaArtxDI657p0sLpSR",
+        "id": "cdA_LacXKIEEYloefeZ3fCrrDjPeUm-eEcFDJryqxkz5nWjyOKmuXMca66Wkh2Sg",
         "name": "Samsun Şehir"
       }
     },
@@ -5775,13 +6220,13 @@
       }
     },
     {
-      "key": "europcar:CICVQUpQRZXM8upL3MwtmlnA2BDlRevmRBidhIDpaXcqEGpy-dQo7wcg4VEurxpF",
+      "key": "europcar:Y2QW0iL07202ffJd6ka5WFAaa0unjH-DB9TFrpfUou5iVvngUIh1mFnWl42mSyZe",
       "firm": "europcar",
       "name": "Sivas Havalimanı",
       "province": "Sivas",
       "airport": "VAS",
       "ref": {
-        "id": "CICVQUpQRZXM8upL3MwtmlnA2BDlRevmRBidhIDpaXcqEGpy-dQo7wcg4VEurxpF",
+        "id": "Y2QW0iL07202ffJd6ka5WFAaa0unjH-DB9TFrpfUou5iVvngUIh1mFnWl42mSyZe",
         "name": "Sivas Havalimanı"
       }
     },
@@ -5797,24 +6242,24 @@
       }
     },
     {
-      "key": "europcar:okviJINjzn2Ik_6r1PTk5BD0CCJY6Hd5nLpRq_nYFk2-4OsSd3EdVT9KkPhL_zsd",
+      "key": "europcar:aPD8iS2-_QlNRIWSLu8SUN-zVeuo425ah_VH4bOq34Db9yRbnoVTU_PAdr2cU5K2",
       "firm": "europcar",
       "name": "Sivas Şehir",
       "province": "Sivas",
       "airport": null,
       "ref": {
-        "id": "okviJINjzn2Ik_6r1PTk5BD0CCJY6Hd5nLpRq_nYFk2-4OsSd3EdVT9KkPhL_zsd",
+        "id": "aPD8iS2-_QlNRIWSLu8SUN-zVeuo425ah_VH4bOq34Db9yRbnoVTU_PAdr2cU5K2",
         "name": "Sivas Şehir"
       }
     },
     {
-      "key": "europcar:M95qjCQl7E6MkjaXwDCGmiKxXwPC3UiNFqPvqwJv-5GZkULPeGxMR91MGFekuVRK",
+      "key": "europcar:QcXM-xeiJOdtnV786kkLekqOGK-RqKpP7em53wUPfv95khLFMub1Dil9x1MQjFr5",
       "firm": "europcar",
       "name": "Sivas Tren Garı",
       "province": "Sivas",
       "airport": null,
       "ref": {
-        "id": "M95qjCQl7E6MkjaXwDCGmiKxXwPC3UiNFqPvqwJv-5GZkULPeGxMR91MGFekuVRK",
+        "id": "QcXM-xeiJOdtnV786kkLekqOGK-RqKpP7em53wUPfv95khLFMub1Dil9x1MQjFr5",
         "name": "Sivas Tren Garı"
       }
     },
@@ -5830,13 +6275,13 @@
       }
     },
     {
-      "key": "europcar:O8LXk5WFVYNgdQYXTj_xuad1OQz-Btedi_kBjUUso_tXDU_KDepmSDEv6bv2Wzfj",
+      "key": "europcar:5H4RxWaVPrJ3XPopH1HKkLIfWQfdNrtmVp33L6t2kBD6snxQJalNYZ0ncZ0RjB8X",
       "firm": "europcar",
       "name": "Şanlıurfa Gap Havalimanı",
       "province": "Şanlıurfa",
       "airport": "GNY",
       "ref": {
-        "id": "O8LXk5WFVYNgdQYXTj_xuad1OQz-Btedi_kBjUUso_tXDU_KDepmSDEv6bv2Wzfj",
+        "id": "5H4RxWaVPrJ3XPopH1HKkLIfWQfdNrtmVp33L6t2kBD6snxQJalNYZ0ncZ0RjB8X",
         "name": "Şanlıurfa Gap Havalimanı"
       }
     },
@@ -5877,13 +6322,13 @@
       }
     },
     {
-      "key": "europcar:dKlvgJCDwtPSAeJPU3p7h8ihECKdSv41mwbYRFHoNkSq90pxu4vJmXuycxiXOXX9",
+      "key": "europcar:xFU6v91E-uheAkIkuvuPhQxTrrc1tBSGPK4TN-nR79bsAoouQqqkaPPju1zbGJet",
       "firm": "europcar",
       "name": "Şanlıurfa Şehir",
       "province": "Şanlıurfa",
       "airport": null,
       "ref": {
-        "id": "dKlvgJCDwtPSAeJPU3p7h8ihECKdSv41mwbYRFHoNkSq90pxu4vJmXuycxiXOXX9",
+        "id": "xFU6v91E-uheAkIkuvuPhQxTrrc1tBSGPK4TN-nR79bsAoouQqqkaPPju1zbGJet",
         "name": "Şanlıurfa Şehir"
       }
     },
@@ -6007,24 +6452,24 @@
       }
     },
     {
-      "key": "europcar:bSZ_5IUam6R4hdRlQz75tvJ1UZLD_IbTdP-0LhyCXV0GLWiTANGQCNTe9cg0Tb30",
+      "key": "europcar:VOGAV07UsjVuxOAJzm4KzE7D1sHc_LaL16Y7TJDjr7UR7d-wHCI68G3FzE8O8FJ8",
       "firm": "europcar",
       "name": "Trabzon Havalimanı (Dış Hatlar)",
       "province": "Trabzon",
       "airport": "TZX",
       "ref": {
-        "id": "bSZ_5IUam6R4hdRlQz75tvJ1UZLD_IbTdP-0LhyCXV0GLWiTANGQCNTe9cg0Tb30",
+        "id": "VOGAV07UsjVuxOAJzm4KzE7D1sHc_LaL16Y7TJDjr7UR7d-wHCI68G3FzE8O8FJ8",
         "name": "Trabzon Havalimanı (Dış Hatlar)"
       }
     },
     {
-      "key": "europcar:hxm3-g_vYhVF-MOWdN_cWjPrOVxu-5Fi95wu5kMd-UtmKJjQNqOzSvQ2teMBEkvc",
+      "key": "europcar:tZfp3cnYBTUIXh3zpE2cJvisj81VToYV32596hk5GFf9an06mQbujcmI98O5aa3P",
       "firm": "europcar",
       "name": "Trabzon Havalimanı (İç Hatlar)",
       "province": "Trabzon",
       "airport": "TZX",
       "ref": {
-        "id": "hxm3-g_vYhVF-MOWdN_cWjPrOVxu-5Fi95wu5kMd-UtmKJjQNqOzSvQ2teMBEkvc",
+        "id": "tZfp3cnYBTUIXh3zpE2cJvisj81VToYV32596hk5GFf9an06mQbujcmI98O5aa3P",
         "name": "Trabzon Havalimanı (İç Hatlar)"
       }
     },
@@ -6037,6 +6482,17 @@
       "ref": {
         "slug": "trabzon-havalimani-arac-kiralama",
         "name": "Trabzon Havalimanı (TZX)"
+      }
+    },
+    {
+      "key": "ziraatfilo:d83316ac-3aeb-4166-9ecf-7e5b46f5b63c",
+      "firm": "ziraatfilo",
+      "name": "Trabzon Uluslararası Havalimanı (TZX)",
+      "province": "Trabzon",
+      "airport": "TZX",
+      "ref": {
+        "id": "d83316ac-3aeb-4166-9ecf-7e5b46f5b63c",
+        "name": "Trabzon Uluslararası Havalimanı (TZX)"
       }
     },
     {

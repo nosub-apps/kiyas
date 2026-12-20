@@ -1,0 +1,95 @@
+import { emptyDetails, type FirmResult, type Fuel, type Gear, type Offer, type SearchQuery } from '../../shared/offer';
+import type { SourceTarget } from '../../shared/locations';
+import { localToUtcMillis } from '../../shared/query-time';
+import { httpsUrl } from '../html';
+import type { Source, SourceContext } from './source';
+import { BROWSER_UA } from './source';
+
+export const ZIRAATFILO_SITE = 'https://www.ziraatfilo.com.tr';
+const API = 'https://api.ziraatfilo.com.tr/api';
+
+interface ZiraatVehicle {
+  code?: string;
+  driver_license_year?: number | null;
+  driver_age?: number | null;
+  fuel?: string;
+  transmission?: number;
+  provision_price?: number | null;
+  price?: { total_price?: number; total_discount?: number | null };
+  daily_max_km?: number | null;
+  km_limit?: number | null;
+  photos?: { title?: string; image?: string }[];
+  vehicle_class?: string;
+  case_type?: number;
+}
+
+// Codes and labels as the site's own booking page names them.
+const FUELS: Record<string, Fuel> = { R: 'petrol', D: 'diesel', Q: 'diesel', H: 'hybrid', I: 'hybrid', E: 'electric', C: 'electric', L: 'lpg', S: 'lpg' };
+const GEARS: Record<number, Gear> = { 1: 'manual', 2: 'automatic' };
+const CLASSES: Record<string, string> = { eco: 'Ekonomik', middle: 'Orta', upper: 'Üst', premium: 'Premium' };
+const BODIES: Record<number, string> = { 1: 'Sedan', 2: 'Hatchback', 3: 'SUV', 5: 'Station Wagon', 8: 'Crossover', 11: 'Panelvan', 12: 'MPV', 13: 'Minibüs' };
+
+function count(n: unknown): number | null {
+  return typeof n === 'number' && Number.isFinite(n) && n > 0 ? n : null;
+}
+
+export function parseZiraatVehicles(json: unknown): Offer[] {
+  const list = (json as { data?: ZiraatVehicle[] } | null)?.data;
+  if (!Array.isArray(list)) return [];
+  const offers: Offer[] = [];
+  for (const v of list) {
+    const total = count(v.price?.total_price);
+    if (total === null) continue;
+    const discount = count(v.price?.total_discount);
+    const models = (v.photos ?? []).map((p) => p.title?.trim()).filter((t): t is string => !!t);
+    const body = v.case_type !== undefined ? BODIES[v.case_type] : undefined;
+    const daily = count(v.daily_max_km);
+    const rental = count(v.km_limit);
+    offers.push({
+      ...emptyDetails(),
+      firm: 'ziraatfilo',
+      model: models.length ? `${models.slice(0, 3).join(', ')} veya benzeri` : (v.code ?? ''),
+      carClass: [CLASSES[v.vehicle_class ?? ''] ?? v.vehicle_class ?? '', body].filter(Boolean).join(' · '),
+      gear: GEARS[v.transmission ?? 0] ?? 'unknown',
+      fuel: FUELS[(v.fuel ?? '').toUpperCase()] ?? 'unknown',
+      totalPrice: total,
+      listPrice: discount !== null ? total + discount : null,
+      currency: 'TRY',
+      deposit: count(v.provision_price),
+      minDriverAge: count(v.driver_age),
+      minLicenseYears: count(v.driver_license_year),
+      mileage: daily !== null ? { km: daily, per: 'day' } : rental !== null ? { km: rental, per: 'rental' } : null,
+      imageUrl: httpsUrl(v.photos?.[0]?.image),
+      url: `${ZIRAATFILO_SITE}/`,
+      urlNeedsNewSearch: true,
+    });
+  }
+  return offers;
+}
+
+export const ziraatfiloSource: Source = {
+  firm: 'ziraatfilo',
+  async search(query: SearchQuery, target: SourceTarget, ctx: SourceContext): Promise<FirmResult> {
+    const branch = target.branches.ziraatfilo;
+    if (!branch) return { firm: 'ziraatfilo', status: 'no-branch' };
+    const res = await ctx.fetch(`${API}/booking/list`, {
+      method: 'POST',
+      headers: { 'User-Agent': BROWSER_UA, 'Content-Type': 'application/json', Origin: ZIRAATFILO_SITE },
+      body: JSON.stringify({
+        pickOffice: branch.id,
+        dropOffice: branch.id,
+        dropAnotherOffice: false,
+        pickDate: new Date(localToUtcMillis(query.pickup)).toISOString(),
+        dropDate: new Date(localToUtcMillis(query.dropoff)).toISOString(),
+        usePromoCode: false,
+        promoCode: null,
+        currency: 'TRY',
+        locale: 'tr',
+      }),
+      signal: AbortSignal.timeout(ctx.timeoutMs),
+    });
+    if (!res.ok) return { firm: 'ziraatfilo', status: 'error', message: `http-${res.status}` };
+    const offers = parseZiraatVehicles(await res.json().catch(() => null));
+    return offers.length ? { firm: 'ziraatfilo', status: 'ok', offers } : { firm: 'ziraatfilo', status: 'no-offers' };
+  },
+};

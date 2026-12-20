@@ -1,0 +1,175 @@
+{
+ "data": [
+  {
+   "id": "36c06dda-5fd7-4c89-85a5-d8691ebe6869",
+   "code": "CDMD",
+   "driver_license_year": 1,
+   "driver_age": 21,
+   "fuel": "D",
+   "transmission": 1,
+   "provision_price": 5000,
+   "price": {
+    "total_price": 4764,
+    "daily_price": 1588,
+    "total_discount": 0,
+    "campaign_error": null
+   },
+   "daily_max_km": 500,
+   "monthly_max_km": 4500,
+   "km_limit": 1500,
+   "photos": [
+    {
+     "id": "0bb28407-abde-48a2-9ae6-bed88c18d9bd",
+     "title": "Fiat Egea Sedan",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/fys_core/management/commands/sipp-photos/cdmr-Fiat_Ege.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    }
+   ],
+   "vehicle_class": "eco",
+   "case_type": 1
+  },
+  {
+   "id": "a516f054-b8e6-4519-b102-028761aa0e2c",
+   "code": "EWMD",
+   "driver_license_year": 1,
+   "driver_age": 21,
+   "fuel": "R",
+   "transmission": 1,
+   "provision_price": 5000,
+   "price": {
+    "total_price": 4767,
+    "daily_price": 1589,
+    "total_discount": 0,
+    "campaign_error": null
+   },
+   "daily_max_km": 500,
+   "monthly_max_km": 4500,
+   "km_limit": 1500,
+   "photos": [
+    {
+     "id": "5693b2ea-5f3e-4c54-80a9-c173dce90254",
+     "title": "Ford Tourneo Courier",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/Ford_Tourneo_Courier_2025.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "7dc1fe6a-5181-415a-8ec4-a21bbb739e4a",
+     "title": "Fiat Doblo Combi",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/F%C4%B0AT_DOBLO_COMB%C4%B0-EWMD.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    }
+   ],
+   "vehicle_class": "eco",
+   "case_type": 5
+  },
+  {
+   "id": "0e0f8ad7-88ac-458b-b672-2b9d4b94b756",
+   "code": "SFAR",
+   "driver_license_year": 2,
+   "driver_age": 25,
+   "fuel": "R",
+   "transmission": 2,
+   "provision_price": 7000,
+   "price": {
+    "total_price": 8229,
+    "daily_price": 2743,
+    "total_discount": 0,
+    "campaign_error": null
+   },
+   "daily_max_km": 500,
+   "monthly_max_km": 3500,
+   "km_limit": 1500,
+   "photos": [
+    {
+     "id": "301e7596-ea9d-403f-b024-2d53e5f76372",
+     "title": "Peugeot 3008",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/fys_core/management/commands/sipp-photos/sfar-Peugeot_.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "5498f6b1-492a-4877-9073-2ef59c585899",
+     "title": "Renault Boreal",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/SFAR-RENAULT_BOREAL.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "835b72b8-fbd4-442c-8f31-46b161f36071",
+     "title": "MG HS Luxury",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/fys_core/management/commands/sipp-photos/sfar-MG_HS_Lu.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "31fe5988-01ab-4fc5-87e5-5486cabf5019",
+     "title": "Suzuki Vitara",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/SFAR-SUZUK%C4%B0_V%C4%B0TARA.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "8e5ff0bf-a847-48e0-b052-45386864f76e",
+     "title": "Kia Sportage",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/fys_core/management/commands/sipp-photos/sfar-Kia_Spor.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "aae400e5-3847-4906-a442-83f029877a0e",
+     "title": "Chery Tiggo 8",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/SFAR-Chery_Tiggo_8.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "fcd4ced6-176b-4fc0-ab66-2962e027d78d",
+     "title": "Jaecoo 7",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/SFAR-JAECOO.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "a0cadbb2-6451-498e-bf76-f7e9733f77f7",
+     "title": "Opel Grandland",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/OPEL_GRANDLAND_SFAR.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "cefd1b6e-52dc-405d-8e34-485c58b466de",
+     "title": "Jeep Compass",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/SFAR-Jeep_Compass.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "54ef2560-44bb-4942-914d-ba95572b82b9",
+     "title": "Hyundai Tucson",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/SFAR-hyundai_tucson.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "045a04dd-ea3d-4ad1-a8e9-fbf2b54a32ab",
+     "title": "Skoda Karoq",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/SFAR-_Skoda_Karoq.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "08ba7482-5bcd-4b61-97ae-cf5ac7faa499",
+     "title": "Citroen C5 Aircross",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/SFAR-_Citroen_C5_Aircross.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "92b9c0e3-c939-40af-b9a8-f797c763e341",
+     "title": "Omoda 7",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/SFAR-OMODA_7.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "e9171fd5-0783-43d5-b31f-43c44741c64c",
+     "title": "Volkswagen T-Roc",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/Volkswagen_T-Roc.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "27f649b3-8eb5-41c9-bbbc-663ab85eb312",
+     "title": "Peugeot 5008",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/Peugeot_5008.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "ff822147-aca6-41b9-84d8-6a6b16c50f67",
+     "title": "Honda HR",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/SFAR-HONDA_HR.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "d037264c-428c-4fb3-b29a-3b6bc4a5e9f3",
+     "title": "Toyota Corolla Cross",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/Toyota_Corolla_Cross.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    },
+    {
+     "id": "26b3e506-6622-4614-b107-5acf8d2e7336",
+     "title": "Nissan Qashqai",
+     "image": "https://cdn.ziraatfilo.com.tr/n2-docs/2888e947-223a-4527-84ec-9172914f3acc/sipp/Nissan_Qashqai-SFAR.png?AWSAccessKeyId=KEY&Signature=SIG&Expires=1797777212"
+    }
+   ],
+   "vehicle_class": "upper",
+   "case_type": 3
+  }
+ ]
+}

@@ -5,6 +5,7 @@ import { parseSixtOffers } from '../src/worker/sources/sixt';
 import { europcarOffers, europcarSearchUrl, parseEuropcarVehicles } from '../src/worker/sources/europcar';
 import { enterpriseSearchUrl, parseEnterpriseOffers } from '../src/worker/sources/enterprise';
 import { parseHertzOffers } from '../src/worker/sources/hertz';
+import { parseZiraatVehicles } from '../src/worker/sources/ziraatfilo';
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 
@@ -143,5 +144,44 @@ describe('httpsUrl', () => {
     expect(httpsUrl('javascript:alert(1)')).toBeNull();
     expect(httpsUrl('/x.png')).toBeNull();
     expect(httpsUrl(null)).toBeNull();
+  });
+});
+
+describe('ziraatfilo', () => {
+  const offers = parseZiraatVehicles(JSON.parse(fixture('ziraatfilo-list.json')));
+
+  it('reads every car in the booking list', () => {
+    expect(offers).toHaveLength(3);
+  });
+
+  it('reads price, limits, gear, fuel and photo of a car', () => {
+    expect(offers.find((o) => o.model.startsWith('Fiat Egea'))).toMatchObject({
+      firm: 'ziraatfilo',
+      model: 'Fiat Egea Sedan veya benzeri',
+      carClass: 'Ekonomik · Sedan',
+      gear: 'manual',
+      fuel: 'diesel',
+      totalPrice: 4764,
+      listPrice: null,
+      deposit: 5000,
+      minDriverAge: 21,
+      minLicenseYears: 1,
+      mileage: { km: 500, per: 'day' },
+      urlNeedsNewSearch: true,
+    });
+    const suv = offers.find((o) => o.carClass.includes('SUV'));
+    expect(suv).toMatchObject({ gear: 'automatic', fuel: 'petrol', model: 'Peugeot 3008, Renault Boreal, MG HS Luxury veya benzeri' });
+    expect(suv?.imageUrl).toMatch(/^https:\/\/cdn\.ziraatfilo\.com\.tr\//);
+  });
+
+  it('shows the undiscounted total when the firm gives a discount', () => {
+    const [o] = parseZiraatVehicles({ data: [{ price: { total_price: 900, total_discount: 100 } }] });
+    expect(o.listPrice).toBe(1000);
+  });
+
+  it('returns nothing for an unexpected answer', () => {
+    expect(parseZiraatVehicles(null)).toEqual([]);
+    expect(parseZiraatVehicles({ error: 'x' })).toEqual([]);
+    expect(parseZiraatVehicles({ data: [{ price: { total_price: 0 } }] })).toEqual([]);
   });
 });
