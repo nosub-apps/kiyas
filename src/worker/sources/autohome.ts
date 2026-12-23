@@ -1,13 +1,15 @@
-import { emptyDetails, type FirmResult, type Offer, type SearchQuery } from '../../shared/offer';
+import { emptyDetails, type Extra, type FirmResult, type Offer, type SearchQuery } from '../../shared/offer';
 import type { SourceTarget } from '../../shared/locations';
 import { splitLocal } from '../../shared/query-time';
 import { fuelFromText, gearFromText, parseAmount } from '../../shared/vehicle-terms';
-import { cookieHeader, httpsUrl, mergeCookies } from '../html';
+import { makeExtra, sortExtras } from '../extras';
+import { attr, cookieHeader, httpsUrl, mergeCookies, text } from '../html';
 import { BROWSER_UA, type Source, type SourceContext } from './source';
 
 export const AUTOHOME_SITE = 'https://www.autohome.com.tr';
 
 interface AutoHomeCar {
+  id?: number | string;
   arac_adi?: string;
   arac_resmi?: string;
   yakit?: string;
@@ -55,6 +57,31 @@ export function parseAutoHomeCars(json: unknown): Offer[] {
     });
   }
   return offers;
+}
+
+/**
+ * The extras page lists each add-on as a checkbox carrying its daily and total price. Cover and
+ * driver fees were the same for every car class tried; winter tyres differ, but those are left out.
+ */
+export function parseAutoHomeExtras(html: string): Extra[] {
+  const extras: (Extra | null)[] = [];
+  const inputs = /<input[^>]*class="extras"[^>]*>/g;
+  let m: RegExpExecArray | null;
+  while ((m = inputs.exec(html))) {
+    const tag = m[0];
+    const card = html.slice(m.index, html.indexOf('</label>', m.index));
+    const desc = /<span style="font-size:10px;">([\s\S]*?)<\/span>/.exec(card)?.[1];
+    extras.push(
+      makeExtra({
+        name: attr(tag, 'data-productname') ?? '',
+        price: positive(parseAmount(attr(tag, 'data-totalamount'))),
+        perDay: positive(parseAmount(attr(tag, 'data-amount'))),
+        description: desc ? text(desc) : null,
+        insurance: /data-category="guvence"/.test(html.slice(html.lastIndexOf('<div', m.index - 1), m.index)),
+      }),
+    );
+  }
+  return sortExtras(extras);
 }
 
 export function autoHomeSearchForm(branch: { id: string; name: string; airport: boolean }, q: Pick<SearchQuery, 'pickup' | 'dropoff'>): FormData {
@@ -110,7 +137,24 @@ export const autohomeSource: Source = {
 
     const list = await call('/ajax/car-list', {}, { ...ajax, Cookie: cookie });
     if (!list.ok) return { firm: 'autohome', status: 'error', message: `http-${list.status}` };
-    const offers = parseAutoHomeCars(await list.json().catch(() => null));
-    return offers.length ? { firm: 'autohome', status: 'ok', offers } : { firm: 'autohome', status: 'no-offers' };
+    const json = await list.json().catch(() => null);
+    const offers = parseAutoHomeCars(json);
+    if (!offers.length) return { firm: 'autohome', status: 'no-offers' };
+
+    // Picking a car only moves the session to the extras page; nothing is booked before the driver's details.
+    const first = (json as { mesaj?: AutoHomeCar[] }).mesaj?.find((c) => c.id !== undefined)?.id;
+    if (first !== undefined) {
+      const pick = new FormData();
+      pick.append('car_id', String(first));
+      pick.append('use_discount', '1');
+      const picked = await call('/ajax/selected-car', { method: 'POST', body: pick }, { ...ajax, Cookie: cookie }).catch(() => null);
+      if (picked?.ok) {
+        cookie = mergeCookies(cookie, cookieHeader(picked.headers));
+        const page = await call('/ekstralar', {}, { Cookie: cookie }).catch(() => null);
+        const extras = page?.ok ? parseAutoHomeExtras(await page.text()) : [];
+        if (extras.length) for (const o of offers) o.extras = extras;
+      }
+    }
+    return { firm: 'autohome', status: 'ok', offers };
   },
 };

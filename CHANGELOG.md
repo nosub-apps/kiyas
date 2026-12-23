@@ -6,6 +6,7 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/), sürüm numa
 
 ### Eklenenler
 
+- Ek sürücü, genç sürücü ve ek güvence ücretleri (Ziraat Filo, Green Motion, Auto Home, Zenta Mobility): kartın Koşullar bölümünde toplam ve günlük fiyatla; ek sürücü ücreti kartın üstünde.
 - Yeni firmalar: Ziraat Filo (31 şube), WindyCar (26), Praticar (27), Green Motion (30), Auto Home (7), Zenta Mobility (2), Pandora (28 havalimanı; avro fiyat TCMB kuruyla TL'ye çevrilir). Toplam 513 şube.
 - Gar, AVM ve semt seçimi: birden çok firmanın şubesi olan her nokta (Ankara YHT Gar, İstanbul Kadıköy gibi 44 nokta) tek seçenekle bütün firmalarıyla aranır.
 - Sınıfı "Büyük" yazan araçlar (ACRISS F/G) Büyük segmentinde listelenir.

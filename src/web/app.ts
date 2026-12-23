@@ -1,7 +1,7 @@
 import { FIRMS, UNSUPPORTED_FIRMS, firmName } from '../shared/firms';
 import { GARENTA_WEBSITE, garentaSearchUrl } from '../shared/garenta';
 import { findBranch, type Branch, type GarentaBranch } from '../shared/locations';
-import type { FirmId, FirmResult, SearchQuery } from '../shared/offer';
+import type { Extra, FirmId, FirmResult, SearchQuery } from '../shared/offer';
 import { localToUtcMillis, validateQuery } from '../shared/query-time';
 import { SEGMENTS, segmentOf } from '../shared/segment';
 import { el } from './dom';
@@ -640,7 +640,50 @@ export function startApp(root: HTMLElement): void {
     return el('div', { class: 'term' }, el('dt', {}, label), el('dd', {}, value ?? t('offer.notShown')));
   }
 
+  function extraPrice(e: Extra, currency: string): string {
+    const price = money(e.price, currency);
+    return e.perDay !== null && e.perDay !== e.price ? t('offer.extraPrice', { price, perDay: money(e.perDay, currency) }) : price;
+  }
+
+  /** Cover is listed by name with what it covers; a single driver fee needs only its price. */
+  function extraTerm(label: string, list: Extra[], currency: string, withNames: boolean): HTMLElement | null {
+    if (!list.length) return null;
+    return el(
+      'div',
+      { class: 'term' },
+      el('dt', {}, label),
+      el(
+        'dd',
+        {},
+        el(
+          'ul',
+          { class: 'extras' },
+          list.map((e) =>
+            el(
+              'li',
+              {},
+              withNames || list.length > 1 ? `${e.name}: ${extraPrice(e, currency)}` : extraPrice(e, currency),
+              withNames && e.description ? el('span', { class: 'extra-desc' }, e.description) : null,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  function extrasTerms(o: ResultOffer): (HTMLElement | null)[] {
+    const extras = o.extras ?? [];
+    if (!extras.length) return [term(`${t('offer.extraCover')} · ${t('offer.additionalDriver')}`, null)];
+    const of = (kind: Extra['kind']) => extras.filter((e) => e.kind === kind);
+    return [
+      extraTerm(t('offer.additionalDriver'), of('additionalDriver'), o.currency, false),
+      extraTerm(t('offer.youngDriver'), of('youngDriver'), o.currency, false),
+      extraTerm(t('offer.extraCover'), of('insurance'), o.currency, true),
+    ];
+  }
+
   function offerCard(o: ResultOffer): HTMLElement {
+    const driver = o.extras?.find((e) => e.kind === 'additionalDriver');
     const saving = savingPercent(o);
     const branch = findBranch(o.branchKey);
     const mileage = o.mileage
@@ -676,6 +719,7 @@ export function startApp(root: HTMLElement): void {
           { class: 'facts' },
           el('li', {}, `${t('offer.mileage')}: ${mileage ?? t('offer.notShown')}`),
           extraKm ? el('li', {}, extraKm) : null,
+          driver ? el('li', {}, t('offer.additionalDriverShort', { price: money(driver.price, o.currency) })) : null,
           el('li', {}, `${t('offer.deposit')}: ${o.deposit !== null ? money(o.deposit, o.currency) : t('offer.notShown')}`),
           o.minDriverAge !== null ? el('li', {}, t('offer.minAgeShort', { age: o.minDriverAge })) : null,
           o.minLicenseYears !== null ? el('li', {}, t('offer.licenseShort', { years: o.minLicenseYears })) : null,
@@ -711,7 +755,9 @@ export function startApp(root: HTMLElement): void {
           term(t('offer.extraKm'), extraKm),
           o.included.length ? term(t('offer.included'), o.included.join(', ')) : null,
           o.notIncluded.length ? term(t('offer.notIncluded'), o.notIncluded.join(', ')) : null,
+          ...extrasTerms(o),
         ),
+        o.extras?.length ? el('p', { class: 'hint' }, t('offer.extrasNote')) : null,
         o.urlNeedsNewSearch ? el('p', { class: 'hint' }, t('offer.newSearchNote')) : null,
       ),
     );

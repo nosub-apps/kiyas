@@ -1,7 +1,8 @@
-import { emptyDetails, type FirmResult, type Offer, type SearchQuery } from '../../shared/offer';
+import { emptyDetails, type Extra, type FirmResult, type Offer, type SearchQuery } from '../../shared/offer';
 import type { SourceTarget } from '../../shared/locations';
 import { splitLocal } from '../../shared/query-time';
 import { acrissClass, fuelFromAcriss, fuelFromText, gearFromText } from '../../shared/vehicle-terms';
+import { makeExtra, sortExtras } from '../extras';
 import { cookieHeader, httpsUrl, mergeCookies } from '../html';
 import { BROWSER_UA, type Source, type SourceContext } from './source';
 
@@ -60,6 +61,32 @@ export function parseGreenMotionVehicles(json: unknown): Offer[] {
   return offers;
 }
 
+interface GreenMotionExtra {
+  name?: string;
+  description?: string;
+  category?: string;
+  price_per_day?: number;
+  total_price?: number;
+  prepay_total_price?: number;
+}
+
+/** The quote's add-ons; the booking page offers the same list with every car. */
+export function parseGreenMotionExtras(json: unknown): Extra[] {
+  const list = (json as { data?: GreenMotionExtra[] } | null)?.data;
+  if (!Array.isArray(list)) return [];
+  return sortExtras(
+    list.map((x) =>
+      makeExtra({
+        name: x.name ?? '',
+        price: positive(x.prepay_total_price) ?? positive(x.total_price),
+        perDay: positive(x.price_per_day),
+        description: x.description ?? null,
+        insurance: /insurance/i.test(x.category ?? ''),
+      }),
+    ),
+  );
+}
+
 export function greenMotionQuoteForm(locationId: string, q: Pick<SearchQuery, 'pickup' | 'dropoff'>): URLSearchParams {
   const pick = splitLocal(q.pickup);
   const drop = splitLocal(q.dropoff);
@@ -105,9 +132,15 @@ export const greenmotionSource: Source = {
     const quote = /^\/quotes\/([A-Za-z0-9_-]+)/.exec(redirect ?? '')?.[1];
     if (!quote) return { firm: 'greenmotion', status: 'no-offers' };
 
-    const list = await call(`${BOOKING}/checkout-api/quotes/${quote}/vehicles`, {}, cookie);
+    const [list, extrasRes] = await Promise.all([
+      call(`${BOOKING}/checkout-api/quotes/${quote}/vehicles`, {}, cookie),
+      call(`${BOOKING}/checkout-api/quotes/${quote}/extras`, {}, cookie).catch(() => null),
+    ]);
     if (!list.ok) return { firm: 'greenmotion', status: 'error', message: `http-${list.status}` };
     const offers = parseGreenMotionVehicles(await list.json().catch(() => null));
-    return offers.length ? { firm: 'greenmotion', status: 'ok', offers } : { firm: 'greenmotion', status: 'no-offers' };
+    if (!offers.length) return { firm: 'greenmotion', status: 'no-offers' };
+    const extras = extrasRes?.ok ? parseGreenMotionExtras(await extrasRes.json().catch(() => null)) : [];
+    if (extras.length) for (const o of offers) o.extras = extras;
+    return { firm: 'greenmotion', status: 'ok', offers };
   },
 };

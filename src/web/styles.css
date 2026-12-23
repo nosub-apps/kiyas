@@ -605,6 +605,20 @@ input[type='range'] {
   margin: 0;
 }
 
+.term .extras {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.extra-desc {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
 .empty {
   padding: 24px;
   text-align: center;

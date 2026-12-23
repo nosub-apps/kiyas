@@ -18,7 +18,7 @@ It's free, has no ads and needs no account. Your searches are not stored.
 | WindyCar | Working | 26 branches. "Open at the firm" takes you straight to the same search. |
 | Praticar | Working | 27 branches. "Open at the firm" takes you straight to the same search. |
 | Green Motion | Working | 30 branches. "Open the firm's site" opens the home page. |
-| Auto Home | Working | 7 branches. Shows the campaign price the site offers every visitor with one click. |
+| Auto Home | Working | 7 branches. Shows the campaign price the site offers every visitor with one click. Add-on fees come from the first car's page; they were the same for every car class tried. |
 | Zenta Mobility | Working | 2 branches in Ankara. "Open at the firm" takes you straight to the same search. |
 | Pandora | Working | 28 airports. The site prices only in euros; the price is converted to lira at that day's Central Bank selling rate, and the euro price is shown on the card. |
 | Garenta | Link | Its prices can't be read (its API blocks automated requests), but **Open this search at Garenta** opens Garenta's results for the same place and dates. |
@@ -34,7 +34,8 @@ It's free, has no ads and needs no account. Your searches are not stored.
 - The amount shown is the lowest total price anyone can see on the company's site, usually including its pay-now discount. If the company also shows the undiscounted price, it appears struck through.
 - Discounts that need a credit card, a membership or a promo code are not included: they're personal and need a login, so they can't be read.
 - Deposit, excess, minimum driver age, years of licence, mileage limit and what is or isn't included are shown when the company's results page gives them. Otherwise you'll see "Not shown by the firm".
-- Extra insurance and additional driver fees only appear in the company's next booking step and aren't read yet.
+- Additional driver, young driver and extra cover fees are listed under **Terms** on the card for Ziraat Filo, Green Motion, Auto Home and Zenta Mobility, as a total for the rental and per day; the additional driver fee also shows at the top of the card. These firms give the fees with the car list or on the page that opens when a car is picked. Kıyas reads that page and never makes a booking.
+- Sixt shows its cover packages on a separate page for each car, and Europcar and Praticar only after a car is added to the basket, so Kıyas doesn't read them. The other firms don't give these fees in their search results. Those cards say "Not shown by the firm".
 
 ## How to use it
 

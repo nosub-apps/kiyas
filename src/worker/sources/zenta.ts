@@ -2,6 +2,7 @@ import { emptyDetails, type FirmResult, type Offer, type SearchQuery } from '../
 import type { SourceTarget } from '../../shared/locations';
 import { splitLocal } from '../../shared/query-time';
 import { acrissClass, fuelFromAcriss, fuelFromText, gearFromAcriss, gearFromText, parseAmount } from '../../shared/vehicle-terms';
+import { makeExtra, sortExtras } from '../extras';
 import { cookieHeader } from '../html';
 import { BROWSER_UA, type Source, type SourceContext } from './source';
 
@@ -20,6 +21,41 @@ interface ZentaCar {
   driver_age?: string;
   driving_license_age?: string;
   image_path?: string;
+  days?: string | number;
+  Services?: ZentaService[] | string;
+}
+
+interface ZentaService {
+  service_name?: string;
+  service_title?: string;
+  service_desc?: string;
+  service_total_price?: string | number;
+}
+
+/** Service prices are totals for the rental; the list carries the day count next to them. */
+function zentaExtras(car: ZentaCar) {
+  let services: unknown = car.Services;
+  if (typeof services === 'string') {
+    try {
+      services = JSON.parse(services);
+    } catch {
+      return [];
+    }
+  }
+  if (!Array.isArray(services)) return [];
+  const days = positive(parseAmount(car.days));
+  return sortExtras(
+    (services as ZentaService[]).map((sv) => {
+      const price = positive(parseAmount(sv.service_total_price));
+      return makeExtra({
+        name: sv.service_title ?? '',
+        price,
+        perDay: price !== null && days !== null ? price / days : null,
+        description: sv.service_desc ?? null,
+        code: sv.service_name ?? '',
+      });
+    }),
+  );
 }
 
 function positive(n: number | null): number | null {
@@ -83,6 +119,7 @@ export function parseZentaCars(json: unknown, url: string): Offer[] {
       minLicenseYears: positive(parseAmount(car.driving_license_age)),
       mileage: km !== null ? { km, per: 'rental' } : null,
       imageUrl: image ? `${ZENTA_SITE}/Files/img/Car-Images/${image}` : null,
+      extras: zentaExtras(car),
       url,
       urlNeedsNewSearch: false,
     });

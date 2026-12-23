@@ -18,7 +18,7 @@ Kurumsal araç kiralama firmalarının fiyatlarını tek sayfada karşılaştır
 | WindyCar | Çalışıyor | 26 şube. "Firmada aç" doğrudan aynı arama sonucunu açar. |
 | Praticar | Çalışıyor | 27 şube. "Firmada aç" doğrudan aynı arama sonucunu açar. |
 | Green Motion | Çalışıyor | 30 şube. "Firmanın sitesini aç" ana sayfayı açar. |
-| Auto Home | Çalışıyor | 7 şube. Sitenin herkese tek tıkla sunduğu kampanya fiyatı gösterilir. |
+| Auto Home | Çalışıyor | 7 şube. Sitenin herkese tek tıkla sunduğu kampanya fiyatı gösterilir. Ek ücretler listedeki ilk aracın sayfasından alınır; denenen araç sınıflarında aynıydı. |
 | Zenta Mobility | Çalışıyor | Ankara'da 2 şube. "Firmada aç" doğrudan aynı arama sonucunu açar. |
 | Pandora | Çalışıyor | 28 havalimanı. Site yalnızca avro fiyat verir; fiyat o günün TCMB döviz satış kuruyla TL'ye çevrilir, avro fiyatı kartta yazar. |
 | Garenta | Bağlantı | Fiyatı okunamıyor (API'si otomatik istekleri engelliyor), ama **Bu aramayı Garenta'da aç** düğmesi aynı yer ve tarihle Garenta'nın sonuç sayfasını açar. |
@@ -34,7 +34,8 @@ Kurumsal araç kiralama firmalarının fiyatlarını tek sayfada karşılaştır
 - Gösterilen tutar, firmanın sitesinde herkese açık en düşük toplam fiyattır (çoğunlukla "şimdi öde" indirimi dahil). Firma indirimsiz fiyatı da veriyorsa üstü çizili gösterilir.
 - Kredi kartı, üyelik ya da kampanya koduyla açılan indirimler burada görünmez. Bu kodlar kişiye özel olduğu ve giriş gerektirdiği için okunamaz.
 - Depozito, muafiyet (hasar sorumluluğu), en düşük sürücü yaşı, ehliyet yılı, kilometre sınırı ve fiyata dahil olan ya da olmayan hizmetler firma sonuç sayfasında veriyorsa gösterilir; vermiyorsa "Firma göstermiyor" yazar.
-- Ek sigorta ve ek sürücü ücretleri firmaların bir sonraki rezervasyon adımında çıkar; şimdilik okunmuyor.
+- Ek sürücü, genç sürücü ve ek güvence ücretleri Ziraat Filo, Green Motion, Auto Home ve Zenta Mobility'de kartın **Koşullar** bölümünde, kiralamanın toplamı ve günlüğüyle yazar; ek sürücü ücreti kartın üstünde de görünür. Bu firmalar ücretleri araç listesiyle ya da bir araç seçilince açılan sayfada verir. Kıyas o sayfayı okur, rezervasyon oluşturmaz.
+- Sixt'te güvence paketleri her araç için ayrı bir sayfada, Europcar ve Praticar'da araç sepete eklendikten sonra çıkar; Kıyas bunları okumaz. Diğer firmalar bu ücretleri arama sonucunda vermiyor. Bu kartlarda "Firma göstermiyor" yazar.
 
 ## Nasıl kullanılır
 

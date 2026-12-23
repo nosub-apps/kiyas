@@ -1,5 +1,6 @@
-import { emptyDetails, type FirmResult, type Fuel, type Gear, type Offer, type SearchQuery } from '../../shared/offer';
+import { emptyDetails, type Extra, type FirmResult, type Fuel, type Gear, type Offer, type SearchQuery } from '../../shared/offer';
 import type { SourceTarget } from '../../shared/locations';
+import { makeExtra, sortExtras } from '../extras';
 import { httpsUrl } from '../html';
 import type { Source, SourceContext } from './source';
 import { BROWSER_UA } from './source';
@@ -8,6 +9,7 @@ export const ZIRAATFILO_SITE = 'https://www.ziraatfilo.com.tr';
 const API = 'https://api.ziraatfilo.com.tr/api';
 
 interface ZiraatVehicle {
+  id?: string;
   code?: string;
   driver_license_year?: number | null;
   driver_age?: number | null;
@@ -66,6 +68,34 @@ export function parseZiraatVehicles(json: unknown): Offer[] {
   return offers;
 }
 
+interface ZiraatService {
+  name?: string;
+  code?: string;
+  description?: string;
+  price?: number;
+  unit_price?: number;
+  is_daily?: boolean;
+  is_insurance?: boolean;
+}
+
+/** The price breakdown the booking page asks for once a car is picked; its add-ons are the branch's, not the car's. */
+export function parseZiraatExtras(json: unknown): Extra[] {
+  const list = (json as { data?: { additional_services?: ZiraatService[] } } | null)?.data?.additional_services;
+  if (!Array.isArray(list)) return [];
+  return sortExtras(
+    list.map((sv) =>
+      makeExtra({
+        name: sv.name ?? '',
+        price: count(sv.price),
+        perDay: sv.is_daily ? count(sv.unit_price) : null,
+        description: sv.description ?? null,
+        code: sv.code ?? '',
+        insurance: sv.is_insurance === true,
+      }),
+    ),
+  );
+}
+
 /** The API reads the clock time as Turkish time and ignores the zone suffix, so the local time goes in as is. */
 export function ziraatDate(local: string): string {
   return `${local}:00.000Z`;
@@ -76,24 +106,44 @@ export const ziraatfiloSource: Source = {
   async search(query: SearchQuery, target: SourceTarget, ctx: SourceContext): Promise<FirmResult> {
     const branch = target.branches.ziraatfilo;
     if (!branch) return { firm: 'ziraatfilo', status: 'no-branch' };
-    const res = await ctx.fetch(`${API}/booking/list`, {
-      method: 'POST',
-      headers: { 'User-Agent': BROWSER_UA, 'Content-Type': 'application/json', Origin: ZIRAATFILO_SITE },
-      body: JSON.stringify({
-        pickOffice: branch.id,
-        dropOffice: branch.id,
-        dropAnotherOffice: false,
-        pickDate: ziraatDate(query.pickup),
-        dropDate: ziraatDate(query.dropoff),
-        usePromoCode: false,
-        promoCode: null,
-        currency: 'TRY',
-        locale: 'tr',
-      }),
-      signal: AbortSignal.timeout(ctx.timeoutMs),
-    });
+    const filter = {
+      pickOffice: branch.id,
+      dropOffice: branch.id,
+      dropAnotherOffice: false,
+      pickDate: ziraatDate(query.pickup),
+      dropDate: ziraatDate(query.dropoff),
+      usePromoCode: false,
+      promoCode: null,
+    };
+    const post = (path: string, body: object) =>
+      ctx.fetch(`${API}${path}`, {
+        method: 'POST',
+        headers: { 'User-Agent': BROWSER_UA, 'Content-Type': 'application/json', Origin: ZIRAATFILO_SITE },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(ctx.timeoutMs),
+      });
+    const res = await post('/booking/list', { ...filter, currency: 'TRY', locale: 'tr' });
     if (!res.ok) return { firm: 'ziraatfilo', status: 'error', message: `http-${res.status}` };
-    const offers = parseZiraatVehicles(await res.json().catch(() => null));
-    return offers.length ? { firm: 'ziraatfilo', status: 'ok', offers } : { firm: 'ziraatfilo', status: 'no-offers' };
+    const json = await res.json().catch(() => null);
+    const offers = parseZiraatVehicles(json);
+    if (!offers.length) return { firm: 'ziraatfilo', status: 'no-offers' };
+
+    // Only prices the picked car; nothing is booked until the driver's details are sent.
+    const first = (json as { data?: ZiraatVehicle[] }).data?.find((v) => v.id)?.id;
+    if (first) {
+      const chart = await post('/booking/calculate-chart', {
+        ...filter,
+        selectedSippGroupId: first,
+        selectedAdditionalServices: [],
+        campaignId: null,
+        currency: 'TRY',
+        fysIdentity: null,
+        origin: null,
+        locale: 'tr',
+      }).catch(() => null);
+      const extras = chart?.ok ? parseZiraatExtras(await chart.json().catch(() => null)) : [];
+      if (extras.length) for (const o of offers) o.extras = extras;
+    }
+    return { firm: 'ziraatfilo', status: 'ok', offers };
   },
 };

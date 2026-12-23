@@ -3,6 +3,18 @@ export type FirmId = 'sixt' | 'europcar' | 'enterprise' | 'hertz' | 'ziraatfilo'
 export type Gear = 'manual' | 'automatic' | 'unknown';
 export type Fuel = 'petrol' | 'diesel' | 'hybrid' | 'electric' | 'lpg' | 'unknown';
 
+export type ExtraKind = 'insurance' | 'additionalDriver' | 'youngDriver';
+
+/** A paid add-on the firm lists for this car, priced for the whole rental in the offer's currency. */
+export interface Extra {
+  kind: ExtraKind;
+  name: string;
+  description: string | null;
+  price: number;
+  /** Daily price, when the firm charges per day. */
+  perDay: number | null;
+}
+
 export interface Offer {
   firm: FirmId;
   model: string;
@@ -30,6 +42,8 @@ export interface Offer {
   url: string;
   /** Price as the firm shows it, when it isn't in lira and totalPrice is a conversion. */
   quotedPrice?: { amount: number; currency: string };
+  /** Extra cover, additional and young driver fees, when the firm lists them with the cars. */
+  extras?: Extra[];
   /** True when the firm's page cannot be opened with the search already filled in. */
   urlNeedsNewSearch: boolean;
 }
