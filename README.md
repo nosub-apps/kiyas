@@ -27,7 +27,7 @@ Kurumsal araç kiralama firmalarının fiyatlarını tek sayfada karşılaştır
 | Rentgo | Çalışmıyor | Aynı nedenle. |
 | Everyday | Yok | Resmî bir site bulunamadı. |
 
-"Çalışıyor", 2026-12-20'de gerçek aramayla denendi demektir. Firmalar sitelerini değiştirdikçe bir kaynak bozulabilir; o zaman yalnızca o firma "Şu an alınamadı" diye görünür, diğerleri çalışmaya devam eder.
+"Çalışıyor", 2026-12-23'te gerçek aramayla denendi demektir. Firmalar sitelerini değiştirdikçe bir kaynak bozulabilir; o zaman yalnızca o firma "Şu an alınamadı" diye görünür, diğerleri çalışmaya devam eder.
 
 ## Fiyatlar hakkında
 

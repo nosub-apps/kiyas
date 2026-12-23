@@ -27,7 +27,7 @@ It's free, has no ads and needs no account. Your searches are not stored.
 | Rentgo | Not working | Same reason. |
 | Everyday | Missing | No official website could be found. |
 
-"Working" means it was tested with a real search on 20 Dec 2026. Companies change their sites, so a source can break. When that happens only that company shows "Not available right now"; the rest keep working.
+"Working" means it was tested with a real search on 23 Dec 2026. Companies change their sites, so a source can break. When that happens only that company shows "Not available right now"; the rest keep working.
 
 ## About the prices
 
