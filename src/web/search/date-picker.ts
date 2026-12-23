@@ -48,8 +48,10 @@ export function datePicker(o: DatePickerOptions): DatePicker {
   const root = el('div', { class: 'date-picker' }, trigger, popup);
 
   function showValue(): void {
-    trigger.textContent = formatDate(value, o.language);
-    trigger.setAttribute('aria-label', `${o.label}: ${longDate(value, o.language)}`);
+    const shown = formatDate(value, o.language);
+    trigger.textContent = shown;
+    // Speech users say what they see, so the spoken name starts with the visible date.
+    trigger.setAttribute('aria-label', `${shown}, ${o.label}: ${longDate(value, o.language)}`);
     trigger.dataset.value = value;
   }
 

@@ -28,6 +28,23 @@ function positive(n: number | null): number | null {
   return n !== null && n > 0 ? n : null;
 }
 
+const NOT_MODEL = /^(benz[iİI]nl[iİI]|benz[iİI]n|d[iİI]zel|otomat[iİI]k|manuel|hybr[iİI]d|h[iİI]br[iİI]t|elektr[iİI]k|lpg)$/i;
+
+/**
+ * Some names come as "HYUNDAI BAYON BENZİN OTOMATİK VEYA BENZERİ": gear and fuel have their own
+ * fields and "or similar" is added back once. Capital words longer than three letters are
+ * title-cased (brand names use the Latin I, so İ and I both lower to i); shorter ones are usually brands like BMW.
+ */
+export function autoHomeModel(name: string): string {
+  const words = name
+    .replace(/\s+veya\s+benzer[iİI]\s*$/i, '')
+    .split(/\s+/)
+    .filter((w) => w && !NOT_MODEL.test(w));
+  const shouting = !/\p{Ll}/u.test(words.join(''));
+  const model = words.map((w) => (shouting && w.length > 3 ? w[0] + w.slice(1).replace(/İ/g, 'i').toLowerCase() : w)).join(' ');
+  return model ? `${model} veya benzeri` : '';
+}
+
 // The list page offers its campaign price to every visitor with one click, so that price counts as public.
 export function parseAutoHomeCars(json: unknown): Offer[] {
   const list = (json as { mesaj?: AutoHomeCar[] } | null)?.mesaj;
@@ -37,12 +54,11 @@ export function parseAutoHomeCars(json: unknown): Offer[] {
     const total = positive(parseAmount(car.toplam_tutar));
     if (total === null) continue;
     const original = positive(parseAmount(car.toplam_tutar_orig));
-    const model = (car.arac_adi ?? '').replace(/\s+/g, ' ').trim();
     const cls = (car.sinif ?? '').trim();
     offers.push({
       ...emptyDetails(),
       firm: 'autohome',
-      model: model ? `${model} veya benzeri` : '',
+      model: autoHomeModel(car.arac_adi ?? ''),
       carClass: CLASS_NAMES[cls.toUpperCase()] ?? cls,
       gear: gearFromText(car.sanziman),
       fuel: fuelFromText(car.yakit),

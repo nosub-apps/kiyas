@@ -11,7 +11,7 @@ import { parsePraticarVehicles, praticarDate, praticarSearchUrl } from '../src/w
 import { acrissClass } from '../src/shared/vehicle-terms';
 import { greenMotionQuoteForm, parseGreenMotionVehicles } from '../src/worker/sources/greenmotion';
 
-import { autoHomeSearchForm, parseAutoHomeCars } from '../src/worker/sources/autohome';
+import { autoHomeModel, autoHomeSearchForm, parseAutoHomeCars } from '../src/worker/sources/autohome';
 import { parseZentaCars, zentaSearchUrl } from '../src/worker/sources/zenta';
 import { euroRate, pandoraSearchFields, parsePandoraVehicles } from '../src/worker/sources/pandora';
 
@@ -349,6 +349,13 @@ describe('autohome', () => {
   it('uses the plain price when the car has no campaign', () => {
     const [offer] = parseAutoHomeCars({ mesaj: [{ arac_adi: 'Fiat Egea ', sinif: 'ECONOMIC', sanziman: 'Manuel', yakit: 'Benzin', toplam_tutar: '3.000', toplam_tutar_orig: '3.300', has_discount: false }] });
     expect(offer).toMatchObject({ totalPrice: 3300, listPrice: null, carClass: 'Ekonomik', gear: 'manual', fuel: 'petrol' });
+  });
+
+  it('cleans names that repeat gear, fuel and "or similar"', () => {
+    expect(autoHomeModel('HYUNDAI BAYON BENZİN OTOMATİK VEYA BENZERİ')).toBe('Hyundai Bayon veya benzeri');
+    expect(autoHomeModel('Citroen C3 Aircross Benzin Hybrid Otomatik veya Benzeri')).toBe('Citroen C3 Aircross veya benzeri');
+    expect(autoHomeModel('BMW X1 DİZEL')).toBe('BMW X1 veya benzeri');
+    expect(autoHomeModel('')).toBe('');
   });
 
   it('returns nothing for an unexpected answer', () => {

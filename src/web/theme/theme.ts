@@ -13,7 +13,10 @@ export function currentTheme(): ThemeChoice {
 export function applyTheme(choice: ThemeChoice): void {
   const dark = choice === 'dark' || (choice === 'system' && Boolean(darkQuery?.matches));
   const root = document.documentElement;
-  for (const [name, value] of Object.entries(cssVariables(dark ? DARK : LIGHT))) root.style.setProperty(name, value);
+  const palette = dark ? DARK : LIGHT;
+  for (const [name, value] of Object.entries(cssVariables(palette))) root.style.setProperty(name, value);
+  // Mobile browsers paint their address bar with this.
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', palette.background);
   root.style.colorScheme = dark ? 'dark' : 'light';
   root.dataset.theme = dark ? 'dark' : 'light';
 }

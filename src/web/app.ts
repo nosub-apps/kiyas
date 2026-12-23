@@ -384,7 +384,7 @@ export function startApp(root: HTMLElement): void {
       el('div', { class: 'when-row' }, dateTime('pickup'), dateTime('dropoff')),
       driver,
       el('p', { class: 'hint' }, t('search.sameLocationNote')),
-      state.formError ? el('p', { class: 'form-error', role: 'alert' }, state.formError) : null,
+      state.formError ? el('p', { class: 'form-error', role: 'alert', tabindex: -1 }, state.formError) : null,
       el('button', { type: 'submit', class: 'primary', disabled: busy }, busy ? t('search.searching') : t('search.submit')),
     );
     form.addEventListener('submit', (e) => {
@@ -394,17 +394,18 @@ export function startApp(root: HTMLElement): void {
     return form;
   }
 
-  function fail(message: string): void {
+  /** The alert is read out either way; focus goes to the field to fix when there is one. */
+  function fail(message: string, field?: string): void {
     state.formError = message;
     render();
-    document.querySelector<HTMLElement>('.form-error')?.focus();
+    document.querySelector<HTMLElement>(field ?? '.form-error')?.focus();
   }
 
   async function runSearch(): Promise<void> {
     const pickup = `${state.pickupDate}T${state.pickupTime}`;
     const dropoff = `${state.dropoffDate}T${state.dropoffTime}`;
     const { keys, linkKeys } = expandPlaces(places, state.chosen);
-    if (!keys.length && !linkKeys.length) return fail(t('error.no-place'));
+    if (!keys.length && !linkKeys.length) return fail(t('error.no-place'), '#place-input');
     if (keys.length > MAX_BRANCHES) return fail(t('error.too-many-branches', { max: MAX_BRANCHES, count: keys.length }));
     const problem = validateQuery({ branch: keys[0] ?? linkKeys[0], pickup, dropoff }, Date.now());
     if (problem) return fail(t(`error.${problem}` as MessageKey));
